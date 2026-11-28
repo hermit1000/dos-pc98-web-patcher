@@ -682,5 +682,23 @@
     "mark": "M CD",
     "cover": "games/ballade-for-maria-pc98/images/screen-1.png",
     "data": "games/ballade-for-maria-cd-pc98/game.json"
+  },
+  {
+    "id": "genghis-khan-2-pc98",
+    "title": "푸른 늑대와 하얀 암사슴 - 칭기스 칸",
+    "originalTitle": "蒼き狼と白き牝鹿 チンギス=ハン",
+    "englishTitle": "Genghis Khan 2",
+    "developer": "Koei",
+    "platform": "PC-98",
+    "genre": "전략",
+    "year": "1987",
+    "release": "1987-12",
+    "version": "2026.11.28",
+    "date": "2026.11.28",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "GK II",
+    "cover": "games/genghis-khan-2-pc98/images/cover.png",
+    "data": "games/genghis-khan-2-pc98/game.json"
   }
 ]

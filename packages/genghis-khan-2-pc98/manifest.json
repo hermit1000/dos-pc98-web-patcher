@@ -1,0 +1,75 @@
+{
+  "format": "folder-patch-v1",
+  "game": "푸른 늑대와 하얀 암사슴 - 칭기스 칸",
+  "patchVersion": "2026.11.28",
+  "createdAt": "2026-11-28T00:00:00+09:00",
+  "sharedAssets": [
+    {
+      "id": "genghis-khan-2-bisco-font",
+      "type": "emulator-font",
+      "name": "gkhan2-BISCO",
+      "source": "assets/fonts/source/gkhan2-BISCO.bmp",
+      "fileName": "gkhan2-BISCO.bmp",
+      "outputPath": "_emulator-font/gkhan2-BISCO.bmp",
+      "size": 524350,
+      "sha256": "60d1f0882fb1bc1b6c5e8ebaa97db187ff3d23143a141bb9eb92cb7603de444f",
+      "required": true
+    },
+    {
+      "id": "genghis-khan-2-allblank-com",
+      "type": "game-file",
+      "name": "ALLBLANK.COM",
+      "source": "packages/genghis-khan-2-pc98/files/ALLBLANK.COM",
+      "fileName": "ALLBLANK.COM",
+      "outputPath": "ALLBLANK.COM",
+      "size": 91,
+      "sha256": "ad54cf7d384a995ffa013406dd2337a84c1a6d0b4aba0223c495994c29d75b4c",
+      "required": true
+    },
+    {
+      "id": "genghis-khan-2-empty_savedata",
+      "type": "game-file",
+      "name": "empty_SAVEDATA",
+      "source": "packages/genghis-khan-2-pc98/files/empty_SAVEDATA",
+      "fileName": "empty_SAVEDATA",
+      "outputPath": "empty_SAVEDATA",
+      "size": 75606,
+      "sha256": "1f95d66ee5fef11b79dcfd04dba2c0057415f60d00ccbfef733f42fe8965d998",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "MAIN.EXE",
+      "patch": "patches/MAIN.EXE.xdelta",
+      "originalSize": 177434,
+      "patchedSize": 177434,
+      "originalSha256": "e6d26b41b82103b77caeeaac49c2114d74823ad0c8777f92e10157dfc805df38",
+      "patchedSha256": "4f971e928a1587166307750f37d05a688f5ad26ddc17b19f62453dd08088450f"
+    },
+    {
+      "path": "MDATA.CIM",
+      "patch": "patches/MDATA.CIM.xdelta",
+      "originalSize": 7559,
+      "patchedSize": 7559,
+      "originalSha256": "0779de4795373e43654d70742014b842c4710645ac323f4573f96f23bce5d165",
+      "patchedSha256": "ac52d4642d41e79951b97cf3ef09405f4b5b063eda5555066ad58fe03d97c1d9"
+    },
+    {
+      "path": "PACDATA.DAT",
+      "patch": "patches/PACDATA.DAT.xdelta",
+      "originalSize": 58368,
+      "patchedSize": 58368,
+      "originalSha256": "25b7b6d64d0b9a8ebd032999689e644f25a3339b0007d091fe4809c2f7f0eccc",
+      "patchedSha256": "7bd30de81af2524d112bb07356297cd6bc736f406a0d2e5c7b069f575f833f7a"
+    },
+    {
+      "path": "SDATA.CIM",
+      "patch": "patches/SDATA.CIM.xdelta",
+      "originalSize": 7559,
+      "patchedSize": 7559,
+      "originalSha256": "03ecf9813c07e57cc4685691b3fb4be99bb122aabc56be8cc86e39f30dcc563a",
+      "patchedSha256": "2dca946e54954e1b2164e521a64a6c7ee850552f6811eefc6ce4943269eb12bb"
+    }
+  ]
+}
