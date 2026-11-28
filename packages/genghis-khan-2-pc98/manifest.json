@@ -22,8 +22,8 @@
       "source": "packages/genghis-khan-2-pc98/files/ALLBLANK.COM",
       "fileName": "ALLBLANK.COM",
       "outputPath": "ALLBLANK.COM",
-      "size": 91,
-      "sha256": "ad54cf7d384a995ffa013406dd2337a84c1a6d0b4aba0223c495994c29d75b4c",
+      "size": 114,
+      "sha256": "7c98246923381ccbe1a2b13b21d25297d421f976cf2594d3d4341413bddfd4fb",
       "required": true
     },
     {
@@ -45,7 +45,7 @@
       "originalSize": 177434,
       "patchedSize": 177434,
       "originalSha256": "e6d26b41b82103b77caeeaac49c2114d74823ad0c8777f92e10157dfc805df38",
-      "patchedSha256": "4f971e928a1587166307750f37d05a688f5ad26ddc17b19f62453dd08088450f"
+      "patchedSha256": "8a84d3fdc6bb291de3bc60921878bf13414e73077fd9d98d3a7fd822d61a1263"
     },
     {
       "path": "MDATA.CIM",
