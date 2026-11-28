@@ -1,0 +1,489 @@
+{
+  "format": "folder-patch-v1",
+  "game": "유혹",
+  "patchVersion": "2026.11.29",
+  "createdAt": "2026-11-29T00:00:00+09:00",
+  "optionalFolders": [
+    "YUWAKU",
+    "OMAKE"
+  ],
+  "sharedAssets": [
+    {
+      "id": "yuwaku-pc98-font",
+      "type": "emulator-font",
+      "name": "yuwaku",
+      "source": "assets/fonts/source/yuwaku.bmp",
+      "fileName": "yuwaku.bmp",
+      "outputPath": "_emulator-font/yuwaku.bmp",
+      "size": 524350,
+      "sha256": "9771b851486fd800d64f070380d0091c818589750b0e5ee5086b65f85d6c684a",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "OMAKE/D3.DA1",
+      "patch": "patches/OMAKE/D3.DA1.xdelta",
+      "originalSize": 11480,
+      "patchedSize": 22144,
+      "originalSha256": "10a92268b9e1d555b5bc65acc5acb20ff866d517c59cf72256cc42c3f126e8a1",
+      "patchedSha256": "4818b056fc59f6ea3c2183b636b44494340d277c775f6d5fa046f0a8abd44a77"
+    },
+    {
+      "path": "OMAKE/N_ASUKA1.BIN",
+      "patch": "patches/OMAKE/N_ASUKA1.BIN.xdelta",
+      "originalSize": 1705,
+      "patchedSize": 3145,
+      "originalSha256": "fc94c1a373ee91bb95072a1c40717396c372a7bd6268d2277035a1a467b5e1fc",
+      "patchedSha256": "76f3740b9f7dd7723a44f159d02dfe8e445a9de5853fe256a419715654b5bfa9"
+    },
+    {
+      "path": "OMAKE/N_ASUKA2.BIN",
+      "patch": "patches/OMAKE/N_ASUKA2.BIN.xdelta",
+      "originalSize": 4567,
+      "patchedSize": 8631,
+      "originalSha256": "8b599cc44b2220b9682b3d7e6af3ecb2f6d9ea8c8cebd4bf247cb35cffee1669",
+      "patchedSha256": "f3ed6344a54bb62d1bd43585e952c80a777e064921746789a0ae798de67231f7"
+    },
+    {
+      "path": "OMAKE/N_ERI.BIN",
+      "patch": "patches/OMAKE/N_ERI.BIN.xdelta",
+      "originalSize": 3139,
+      "patchedSize": 5822,
+      "originalSha256": "c147140d44c4e2a9defbd332099307c95073c311e25eae454a47d6002176cb8e",
+      "patchedSha256": "0d8703815b38b86fc218f3da1d2597114162b8f7e8da9f442cb70a4af97b9f77"
+    },
+    {
+      "path": "OMAKE/N_KANAME.BIN",
+      "patch": "patches/OMAKE/N_KANAME.BIN.xdelta",
+      "originalSize": 3151,
+      "patchedSize": 6006,
+      "originalSha256": "6c3cc1e214d7d948e53d2e40ab38562264b7d0954983b612c88183e81439d537",
+      "patchedSha256": "792e000878b2d45c393d480c22f6e6e8a91a4a049c6ac0a01dd91169394fbc8e"
+    },
+    {
+      "path": "OMAKE/N_MAO.BIN",
+      "patch": "patches/OMAKE/N_MAO.BIN.xdelta",
+      "originalSize": 2865,
+      "patchedSize": 5423,
+      "originalSha256": "391e080964a9bfd2ac6f505817d010d773fb723fcb033eba47c3ecb436778910",
+      "patchedSha256": "bd5e53494914848fa5036867bafed48bf2fec933957447aad48596c754c49925"
+    },
+    {
+      "path": "OMAKE/N_MIKI.BIN",
+      "patch": "patches/OMAKE/N_MIKI.BIN.xdelta",
+      "originalSize": 5556,
+      "patchedSize": 10699,
+      "originalSha256": "c2bde83aa66144ee90ad788c002c4d1048919bdc3be4558120247bafe4127a19",
+      "patchedSha256": "5314ebdb5daa018f9c1b7152db4a016936ca07fdd247e7882364b7fdd70591a1"
+    },
+    {
+      "path": "OMAKE/N_OMAKE_.BIN",
+      "patch": "patches/OMAKE/N_OMAKE_.BIN.xdelta",
+      "originalSize": 1158,
+      "patchedSize": 1468,
+      "originalSha256": "54cb1795df5bceea088d3f9bdfd33367122bf05c2b8213fe9c56c3673ae3642e",
+      "patchedSha256": "6586a618fbeac97655b37f121c3947c30ff90af97f6d01a7abc8853f797f0b1d"
+    },
+    {
+      "path": "YUWAKU/D3.DA1",
+      "patch": "patches/YUWAKU/D3.DA1.xdelta",
+      "originalSize": 11092,
+      "patchedSize": 29184,
+      "originalSha256": "293e6683adccf340244fca005264100401c1420ebe2684e97a2b74e1f79b9b97",
+      "patchedSha256": "d93b0f3edf1912ddb2129d1be12fb7506cd8289c2079e366d8ab30f4ccdbebe3"
+    },
+    {
+      "path": "YUWAKU/ED_2.DA1",
+      "patch": "patches/YUWAKU/ED_2.DA1.xdelta",
+      "originalSize": 8582,
+      "patchedSize": 25848,
+      "originalSha256": "133d0ede21aba3c673d45fc47416e36fae45c7161bc124a29d156825b2862c5b",
+      "patchedSha256": "eb8e89a637a275a7ec051d916080b62f1b16008c8fce4d703095a8f48c0949d8"
+    },
+    {
+      "path": "YUWAKU/F2_5.DA1",
+      "patch": "patches/YUWAKU/F2_5.DA1.xdelta",
+      "originalSize": 11648,
+      "patchedSize": 13848,
+      "originalSha256": "ec35dc3bc9e62dec47d8e3afa7e03bfad8ff0fd37054cfe8e85fb195ed5dad5a",
+      "patchedSha256": "52c1ac69126380283891836a017d914af44c706e07900ebb76b0149d74d49cc2"
+    },
+    {
+      "path": "YUWAKU/G_001.DA1",
+      "patch": "patches/YUWAKU/G_001.DA1.xdelta",
+      "originalSize": 43952,
+      "patchedSize": 54988,
+      "originalSha256": "83238b64479eda1e2fe5cba4ec2af6d7464a0b305eb71106b7abd098dd833918",
+      "patchedSha256": "3e20c6f8454285bb82d0a78243bee90018023676be7349947aee5af2ce0af4e5"
+    },
+    {
+      "path": "YUWAKU/G_002.DA1",
+      "patch": "patches/YUWAKU/G_002.DA1.xdelta",
+      "originalSize": 44584,
+      "patchedSize": 57630,
+      "originalSha256": "2e8082038aae78e708291eb6245e1b313e2234630caed967d28b068e184da1c8",
+      "patchedSha256": "4f3ea892a324443034c8b471468097b22ae9019a8a7ba817152e03bb45e6a9bc"
+    },
+    {
+      "path": "YUWAKU/N_BBAR_7.BIN",
+      "patch": "patches/YUWAKU/N_BBAR_7.BIN.xdelta",
+      "originalSize": 11905,
+      "patchedSize": 21654,
+      "originalSha256": "409f538a89159986f5f36def055706b1c374cf9facb8c28a8fe7a0b4d1031675",
+      "patchedSha256": "14fbfff7f6ae650c04d6b22054d234c212d03e712397ab78cc336fb82aca5e87"
+    },
+    {
+      "path": "YUWAKU/N_BBAR_8.BIN",
+      "patch": "patches/YUWAKU/N_BBAR_8.BIN.xdelta",
+      "originalSize": 11027,
+      "patchedSize": 20482,
+      "originalSha256": "eeddd388445b7db0c2df125b87ec4b3ca765ee3d66182232fc79170080ed057a",
+      "patchedSha256": "9c91f17e98271adf4e7f3c664bcf51add37ff2b971b1a4228ed0a88bdf1aed91"
+    },
+    {
+      "path": "YUWAKU/N_BDAI_6.BIN",
+      "patch": "patches/YUWAKU/N_BDAI_6.BIN.xdelta",
+      "originalSize": 6355,
+      "patchedSize": 11807,
+      "originalSha256": "083e217b2d2a244164571722b23ad1083e795d0ec626cffde3715a21ee14265e",
+      "patchedSha256": "3435575b68ee238ee420c462621babb7cf26426eec505d25d01edd760d3bd283"
+    },
+    {
+      "path": "YUWAKU/N_CITY_1.BIN",
+      "patch": "patches/YUWAKU/N_CITY_1.BIN.xdelta",
+      "originalSize": 5589,
+      "patchedSize": 10087,
+      "originalSha256": "77c419c1e2b01d192382a07edd28da0d51efaf53a1f9cbede14f09ce0079c362",
+      "patchedSha256": "3bb16d8d34d07b66a865a19920ba35aa5acd7f88840413b402eb71cd01f45054"
+    },
+    {
+      "path": "YUWAKU/N_CITY_4.BIN",
+      "patch": "patches/YUWAKU/N_CITY_4.BIN.xdelta",
+      "originalSize": 12605,
+      "patchedSize": 23630,
+      "originalSha256": "56359b7ede6e3169dd1e4e8b37d8839d67908fcfbef998ca9b03f546b0d23b5b",
+      "patchedSha256": "b77b177e1f4e07d2cc7179369a7f5c8f7da3b0cf3ca747cf077239ed9ecdb58a"
+    },
+    {
+      "path": "YUWAKU/N_CLUB_0.BIN",
+      "patch": "patches/YUWAKU/N_CLUB_0.BIN.xdelta",
+      "originalSize": 1047,
+      "patchedSize": 1965,
+      "originalSha256": "cf20eda755a62fbca910c4ea9eaacb7742dab8f9f057e0fdfad0ff4e7d37dd5a",
+      "patchedSha256": "3bdd9e88a99286a55295b253be559f52fcd52bdcb445eb20a3e51b6df019e38b"
+    },
+    {
+      "path": "YUWAKU/N_CLUB_1.BIN",
+      "patch": "patches/YUWAKU/N_CLUB_1.BIN.xdelta",
+      "originalSize": 6010,
+      "patchedSize": 11021,
+      "originalSha256": "084f1f87ea5cb79f544410cb3c08f721e6a7dbca7e6666a04f5dbb1a3b61094b",
+      "patchedSha256": "bd6614e79ddeb43e66c7f2556f87c269001cc4c0c7e9f2ae280dda720e9b37b6"
+    },
+    {
+      "path": "YUWAKU/N_CLUB_2.BIN",
+      "patch": "patches/YUWAKU/N_CLUB_2.BIN.xdelta",
+      "originalSize": 4435,
+      "patchedSize": 7500,
+      "originalSha256": "dce3b29614d8498dc6943d64b9c465a7493b2a8c53f4aace648442a46ed70c50",
+      "patchedSha256": "e945076b1391e5946ed9be61befaf6308f6fa31b164158a4707992130f25037f"
+    },
+    {
+      "path": "YUWAKU/N_ED1_1.BIN",
+      "patch": "patches/YUWAKU/N_ED1_1.BIN.xdelta",
+      "originalSize": 8660,
+      "patchedSize": 15497,
+      "originalSha256": "ab2e639f54ac40dc88c716acab4223975438d3a979bc43a81297f78bf343e0eb",
+      "patchedSha256": "1f005ecbd37dc5966a8eb611bcd4ffeba2d3310b54b83167b495d5df69d9d7eb"
+    },
+    {
+      "path": "YUWAKU/N_ETC_2.BIN",
+      "patch": "patches/YUWAKU/N_ETC_2.BIN.xdelta",
+      "originalSize": 11681,
+      "patchedSize": 19353,
+      "originalSha256": "e542202b18e24d4eb8c02b7f5cb18a7692e6d2e53dad4ab4e3c8c6165ebed2bb",
+      "patchedSha256": "e9eb86a3a136e60e7816f2cb019be3c257aa7be6ba6244e28f2883bbdd107c79"
+    },
+    {
+      "path": "YUWAKU/N_ETC_3.BIN",
+      "patch": "patches/YUWAKU/N_ETC_3.BIN.xdelta",
+      "originalSize": 12396,
+      "patchedSize": 21748,
+      "originalSha256": "73a954e25ff77a7cbe94cbd6c5332decafebc987de6d74ac65b696c1ee82cb43",
+      "patchedSha256": "c38ac3bd954a604a38f5e57da508f26881e505ff329eb16f91cbc2149aa924f2"
+    },
+    {
+      "path": "YUWAKU/N_ETC_4.BIN",
+      "patch": "patches/YUWAKU/N_ETC_4.BIN.xdelta",
+      "originalSize": 12401,
+      "patchedSize": 21753,
+      "originalSha256": "0acba09c9832e84682048183c234702b4bf2e4cf3bf7605fc85ee9cc214f774f",
+      "patchedSha256": "e32e3e5f15115789fb3f0f092564dd91ca0dd9fecbb436aff06ef3bb7bc0f493"
+    },
+    {
+      "path": "YUWAKU/N_ETC_6.BIN",
+      "patch": "patches/YUWAKU/N_ETC_6.BIN.xdelta",
+      "originalSize": 14690,
+      "patchedSize": 24924,
+      "originalSha256": "b2c308cffce0c4e1eaab62d39d3ac8157f61d7e08f29602c416813ef317438ab",
+      "patchedSha256": "4303939210f3854b142996c2b72f9690abf175274bfd69117c9b972a55959750"
+    },
+    {
+      "path": "YUWAKU/N_ETC_7.BIN",
+      "patch": "patches/YUWAKU/N_ETC_7.BIN.xdelta",
+      "originalSize": 14686,
+      "patchedSize": 25901,
+      "originalSha256": "87126eba61fc39ae25e0260b6cf181ceb95adb80c4b9e1c9838747a78de38a43",
+      "patchedSha256": "50a769133f222b1d7e02ac50ac6de58dafd2e0ce80756d6c4648fef0a76eb0e2"
+    },
+    {
+      "path": "YUWAKU/N_ETC_8.BIN",
+      "patch": "patches/YUWAKU/N_ETC_8.BIN.xdelta",
+      "originalSize": 14674,
+      "patchedSize": 25876,
+      "originalSha256": "041ac154d4f987dd9edbbdbb03eb6d77e82cb5bcfedefcad9c8139d8f57090ba",
+      "patchedSha256": "69b2c0e082fcd3207ac5d182e6a7a6cfce1365482bfc533675efa774262bb0af"
+    },
+    {
+      "path": "YUWAKU/N_ETC_A.BIN",
+      "patch": "patches/YUWAKU/N_ETC_A.BIN.xdelta",
+      "originalSize": 14695,
+      "patchedSize": 25897,
+      "originalSha256": "57a8ae11433f49078866059874fe314b201f1e31c8932164b4dd44b35f087378",
+      "patchedSha256": "71df73d8b960497597cc556a8e1e97aaf8f7248c12b846fddeaf1eb57de6b185"
+    },
+    {
+      "path": "YUWAKU/N_EX1_1.BIN",
+      "patch": "patches/YUWAKU/N_EX1_1.BIN.xdelta",
+      "originalSize": 6324,
+      "patchedSize": 11403,
+      "originalSha256": "073f0f24f0856e06afa942fc7821a808511fb2d1c56c8177fde1f012d56e9a80",
+      "patchedSha256": "46c760a8e5d86f45a20cebf6ed3e1530ea0770e0f170b4a01e8bba1ebc00499c"
+    },
+    {
+      "path": "YUWAKU/N_EX1_2.BIN",
+      "patch": "patches/YUWAKU/N_EX1_2.BIN.xdelta",
+      "originalSize": 5722,
+      "patchedSize": 10351,
+      "originalSha256": "85c67ff7dfdc011fabcc7fc02bf42a57fe6af3e4aa7332444f95bd2a311723e2",
+      "patchedSha256": "e3f42264aa601e1d60cff3fb25d2ac27629e1b96b460512a740ba9d99ab9b1e7"
+    },
+    {
+      "path": "YUWAKU/N_EX1_3.BIN",
+      "patch": "patches/YUWAKU/N_EX1_3.BIN.xdelta",
+      "originalSize": 6920,
+      "patchedSize": 12558,
+      "originalSha256": "51e1fda60465cc50f578e2ce3998f24adbb06dfa1e5e0e3c47cd39998ccc7312",
+      "patchedSha256": "90c3dc7db2d19a3e2a3f094fb2f723ac26d8638c42abff9d81d725fb30dd7edf"
+    },
+    {
+      "path": "YUWAKU/N_EX1_5.BIN",
+      "patch": "patches/YUWAKU/N_EX1_5.BIN.xdelta",
+      "originalSize": 6696,
+      "patchedSize": 11374,
+      "originalSha256": "569328890063c6bc558346ff330fc62d04e31939f45066499b6d61efe4d13769",
+      "patchedSha256": "eec3029c473d7faef6ddb166cc791535860d7e07156250c537e633f250303bd4"
+    },
+    {
+      "path": "YUWAKU/N_EX1_6.BIN",
+      "patch": "patches/YUWAKU/N_EX1_6.BIN.xdelta",
+      "originalSize": 6114,
+      "patchedSize": 11236,
+      "originalSha256": "6bd50669d5f0db3975cb8754d21e81f9e61040fb98fc087746cc73a751b19824",
+      "patchedSha256": "2766e27fc114c8adda1b6bbd4261c5a93d47b0fde02a3e2d7de8cefe083cc3dd"
+    },
+    {
+      "path": "YUWAKU/N_EX1_7.BIN",
+      "patch": "patches/YUWAKU/N_EX1_7.BIN.xdelta",
+      "originalSize": 3604,
+      "patchedSize": 6174,
+      "originalSha256": "8c10371f3763d008df377717fcaef4e8850729d4431032eb124084395a5a6137",
+      "patchedSha256": "4e0b710aa4ea5880fd7dee88709212721943a255611f7d35ef0ed0dc3499920b"
+    },
+    {
+      "path": "YUWAKU/N_EX1_9.BIN",
+      "patch": "patches/YUWAKU/N_EX1_9.BIN.xdelta",
+      "originalSize": 6605,
+      "patchedSize": 6643,
+      "originalSha256": "0dc4a791e33c7798310d83083eb2c25b3df5816a5d6e022ed7bd6931c63c81f2",
+      "patchedSha256": "0e9fae6c38f9545ccd7a4325d75641dd11dbc37fd46ff272dbcc2d8526f54f3f"
+    },
+    {
+      "path": "YUWAKU/N_GAME_1.BIN",
+      "patch": "patches/YUWAKU/N_GAME_1.BIN.xdelta",
+      "originalSize": 11390,
+      "patchedSize": 20632,
+      "originalSha256": "1d7df43bfc1ab6762e86c4b10ff1bc8fe74a515fed3731bc02201ab7ea3c52dc",
+      "patchedSha256": "76f0208aaad1c20f126e23bc722007a7882a113fad4b838fbda59ef54c8032e6"
+    },
+    {
+      "path": "YUWAKU/N_GAME_3.BIN",
+      "patch": "patches/YUWAKU/N_GAME_3.BIN.xdelta",
+      "originalSize": 5282,
+      "patchedSize": 9206,
+      "originalSha256": "4cf876128d5f217626b3f53578ce3448b1268cc9464563fc1e8ec927289dafca",
+      "patchedSha256": "0d6343dbbe7a418afbad1d100f6a80b227409c70ee5d2f5d57ce5d63584caec2"
+    },
+    {
+      "path": "YUWAKU/N_HOTE_1.BIN",
+      "patch": "patches/YUWAKU/N_HOTE_1.BIN.xdelta",
+      "originalSize": 8136,
+      "patchedSize": 14893,
+      "originalSha256": "ec756763c3c1683c1bc11e5f36cb36f06e4287630026b24f0eebbe7679127c9d",
+      "patchedSha256": "3d703957db2bc19ca945707067df8372dca50d8c9328a063e266b1914687400d"
+    },
+    {
+      "path": "YUWAKU/N_HOTE_A.BIN",
+      "patch": "patches/YUWAKU/N_HOTE_A.BIN.xdelta",
+      "originalSize": 5756,
+      "patchedSize": 10668,
+      "originalSha256": "e0d9d2ffbb1017c0b1afee46ef56377b0324e1d3931e15e37c156ab222890b04",
+      "patchedSha256": "43db36bc767915251dc486ca0d5671c5a6baa1f774851077ff711a1247ebf262"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_0.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_0.BIN.xdelta",
+      "originalSize": 5749,
+      "patchedSize": 9587,
+      "originalSha256": "fdfa8a4a7bc6e19af90c14c952d50437e49055661f60ab7a1077f804f3e64b47",
+      "patchedSha256": "5a7121e266a967f9e73a141b5197c80e19d02762648859c1a437d7af712fb074"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_1.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_1.BIN.xdelta",
+      "originalSize": 5769,
+      "patchedSize": 10559,
+      "originalSha256": "531ef5addaa9e6400312747bdd423129317a3fb2d81418ee924497fef04dafa6",
+      "patchedSha256": "8208766c194ff22f4ab3c384cb85ec3e97d83eb285f798895760d61a8567aa17"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_2.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_2.BIN.xdelta",
+      "originalSize": 5876,
+      "patchedSize": 10755,
+      "originalSha256": "8972aab6f3f006ef46f0d77c64967f4aecb9b2eec79b07ff2745494007d3a601",
+      "patchedSha256": "ec098ce9f5f329e436af1308f796f5732f7934added2af3ecea1c39a42a17558"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_3.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_3.BIN.xdelta",
+      "originalSize": 5651,
+      "patchedSize": 10182,
+      "originalSha256": "e0964256d4efdcf537749c9820d0c93e35db94d235b46eb919c4ed11f98f7565",
+      "patchedSha256": "97cfe41f554462ac46a5c6e37fc6c7dc71687522feb12d782b56116a5abf9cbf"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_4.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_4.BIN.xdelta",
+      "originalSize": 5851,
+      "patchedSize": 9725,
+      "originalSha256": "afc20cff8138b58fd8eaa3657aed8f5eec09544965dbf87161363b0141036f2e",
+      "patchedSha256": "d627d3aecdda1789dae0dc8be8856c4c7e226c10ffdbf41fdb5bf66f468b2473"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_5.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_5.BIN.xdelta",
+      "originalSize": 4420,
+      "patchedSize": 7813,
+      "originalSha256": "c1e5682a7118be718748f16bda5c27f5f438bad9226df8008da7666b7065a037",
+      "patchedSha256": "ed82e6d8e312ca008b94d6d67879ab7603e334d6b4ec7f3db8354873793057bc"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_6.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_6.BIN.xdelta",
+      "originalSize": 4370,
+      "patchedSize": 7271,
+      "originalSha256": "bce767f5e960b97e8f38d9b25d2ccfe9372f6e91ce0811626d75f0976e778e9d",
+      "patchedSha256": "766378a1142e7c09a438ca7b4de9a0ec214302b58d88ae9550f8fee6187aeb6b"
+    },
+    {
+      "path": "YUWAKU/N_JIMU_7.BIN",
+      "patch": "patches/YUWAKU/N_JIMU_7.BIN.xdelta",
+      "originalSize": 5602,
+      "patchedSize": 10205,
+      "originalSha256": "928cbf73b24455f2b06fe2c3cb968b35e68ae33ab8fd2e9d4f7b4f32ca43a164",
+      "patchedSha256": "176cbb16aee3bb64d980a6b78fdb83ada1e198d28fb7dc5ddd38eaec45dd7fa8"
+    },
+    {
+      "path": "YUWAKU/N_KOEN_1.BIN",
+      "patch": "patches/YUWAKU/N_KOEN_1.BIN.xdelta",
+      "originalSize": 16360,
+      "patchedSize": 29798,
+      "originalSha256": "3b9353178cae0cd0e71ad9ebd58ea0c510cf7a085edef512875119e04f4f38d6",
+      "patchedSha256": "44db0b4155f33938c7b9022d49bbc5e28136164722294db58d7804952d427744"
+    },
+    {
+      "path": "YUWAKU/N_LOAD_.BIN",
+      "patch": "patches/YUWAKU/N_LOAD_.BIN.xdelta",
+      "originalSize": 1095,
+      "patchedSize": 1436,
+      "originalSha256": "c60faa68d6c7e21942d3cb503b6081cddd0ae89edd768308ef0baba05142dd1e",
+      "patchedSha256": "cbeeb8051adbfee1cb49b58a0a8b8da01c49d2548998eb0d0a15c18f7821cc1b"
+    },
+    {
+      "path": "YUWAKU/N_NOMI_1.BIN",
+      "patch": "patches/YUWAKU/N_NOMI_1.BIN.xdelta",
+      "originalSize": 9862,
+      "patchedSize": 17970,
+      "originalSha256": "be5dce2a24c36c0d4f0f36bc4e764535f512fc984b347c67dea60918aabe2524",
+      "patchedSha256": "e4b085da0b504a376181bd4872b205fbe9d5e7cac6029e492b2f064d88b5c4fe"
+    },
+    {
+      "path": "YUWAKU/N_OPEN_.BIN",
+      "patch": "patches/YUWAKU/N_OPEN_.BIN.xdelta",
+      "originalSize": 12736,
+      "patchedSize": 24027,
+      "originalSha256": "fec036e52cbe8d94cd1efcaa4639f2853f642a39f76ec7e71acec65abd9ea888",
+      "patchedSha256": "8398bfcc7cf2c873fa49870bd58712f2722a2a970334ff92fb28939292f3a344"
+    },
+    {
+      "path": "YUWAKU/N_OPEN_1.BIN",
+      "patch": "patches/YUWAKU/N_OPEN_1.BIN.xdelta",
+      "originalSize": 12614,
+      "patchedSize": 22238,
+      "originalSha256": "45923ac7f00e37ab27174a4f277db31c4a3acccb776ee62286663613afdab5fa",
+      "patchedSha256": "c8bb7dce3bac031149e9ce3e56403c7d1e020da3e07d032fc99e320de38d734e"
+    },
+    {
+      "path": "YUWAKU/N_OPEN_2.BIN",
+      "patch": "patches/YUWAKU/N_OPEN_2.BIN.xdelta",
+      "originalSize": 12478,
+      "patchedSize": 23464,
+      "originalSha256": "4e0f14724be1a57be734ea9c8b9e5ba5cce60d28b4cdff67cfb18d18ccdbac69",
+      "patchedSha256": "06a807b8bc750547a57257f23ef36c26eecd93e6c9c62a28ec0c3800d1f9a3c2"
+    },
+    {
+      "path": "YUWAKU/N_POLI_1.BIN",
+      "patch": "patches/YUWAKU/N_POLI_1.BIN.xdelta",
+      "originalSize": 2487,
+      "patchedSize": 4632,
+      "originalSha256": "1cd113e8f3af54ab1fe4f034c84caebe49a1bada71e6f270bb158de79833aa74",
+      "patchedSha256": "2b47fe146577aa7c1c1583e6bc5b8df896ee3012cef9407546b0f86ac282a157"
+    },
+    {
+      "path": "YUWAKU/N_START.BIN",
+      "patch": "patches/YUWAKU/N_START.BIN.xdelta",
+      "originalSize": 382,
+      "patchedSize": 458,
+      "originalSha256": "cfb219044c23e9483516fd4a96d96cd8e95d32d5c1c99801a744855658aec4ba",
+      "patchedSha256": "09a870ea4a01b7a0a96cda624f0226c843a865a0c896de4ddff2287e1e3b22e9"
+    },
+    {
+      "path": "YUWAKU/N_YASI_A.BIN",
+      "patch": "patches/YUWAKU/N_YASI_A.BIN.xdelta",
+      "originalSize": 3447,
+      "patchedSize": 5829,
+      "originalSha256": "a8b313e48dd4525083b0ea8d6df8ab34d254f6b99c854285f8a3f8159f1bffe6",
+      "patchedSha256": "d6d4412a2a129e76d1c53664cc58a28d93eb95a2306c73b958c7bdd723a72950"
+    },
+    {
+      "path": "YUWAKU/N_YASI_B.BIN",
+      "patch": "patches/YUWAKU/N_YASI_B.BIN.xdelta",
+      "originalSize": 9653,
+      "patchedSize": 18319,
+      "originalSha256": "92dbb78b7523a084cec63ca48a8abfae283f02ba5821d16883e54d5a5159b1e7",
+      "patchedSha256": "33ab1268cc9908237a7933d16388b7256ac28f620dd13387079c05236ee6da16"
+    }
+  ]
+}

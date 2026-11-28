@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const { applyVcdiff } = require('../src/vcdiff');
 const { createZip, crc32 } = require('../src/zip');
 const { matchMissingTargetsByHash } = require('../src/file-match');
+require('./folder-selection');
 
 const encoder = new TextEncoder();
 const source = encoder.encode('abc');

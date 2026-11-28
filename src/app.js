@@ -86,6 +86,11 @@ async function sha256(input) {
 function validateManifest(manifest) {
   if (!manifest || manifest.format !== 'folder-patch-v1' || !Array.isArray(manifest.targets)) throw new Error('지원하지 않는 패치 manifest입니다.');
   if (manifest.matchByHash !== undefined && typeof manifest.matchByHash !== 'boolean') throw new Error('파일 해시 검색 설정이 잘못되었습니다.');
+  if (manifest.optionalFolders !== undefined) {
+    if (!Array.isArray(manifest.optionalFolders) || !manifest.optionalFolders.length || manifest.optionalFolders.some((name) => typeof name !== 'string' || !/^[A-Za-z0-9_-]+$/.test(name))) throw new Error('선택 폴더 설정이 잘못되었습니다.');
+    if (new Set(manifest.optionalFolders.map((name) => name.toLocaleUpperCase('en-US'))).size !== manifest.optionalFolders.length) throw new Error('선택 폴더 이름이 중복되었습니다.');
+    if (manifest.targets.some((target) => !manifest.optionalFolders.some((name) => target.path.split('/')[0].toLocaleUpperCase('en-US') === name.toLocaleUpperCase('en-US')))) throw new Error('선택 폴더 밖에 패치 대상이 있습니다.');
+  }
   const paths = new Set();
   for (const target of manifest.targets) {
     target.path = normalizeRelativePath(target.path);
@@ -322,8 +327,18 @@ async function initializeDetail() {
       return;
     }
 
-    selectedTargets = manifest.targets.map((target) => {
-      const targetKey = (target.sourcePath || target.path).toLocaleUpperCase('en-US');
+    const { targets: activeTargets, directFolder } = window.FolderSelection.selectAvailableTargets(manifest, fileEntries, folderName);
+    if (!activeTargets.length) {
+      selectedTargets = [];
+      setResult('폴더 오류', folderName, `패치 대상 폴더(${manifest.optionalFolders.join(', ')})를 찾지 못했습니다.`);
+      patchButton.textContent = '폴더를 다시 선택해 주세요';
+      return;
+    }
+    selectedTargets = activeTargets.map((target) => {
+      const sourcePath = target.sourcePath || target.path;
+      const relativeSource = directFolder && sourcePath.toLocaleUpperCase('en-US').startsWith(`${directFolder}/`)
+        ? sourcePath.slice(directFolder.length + 1) : sourcePath;
+      const targetKey = relativeSource.toLocaleUpperCase('en-US');
       let file = fileMap.get(targetKey);
       if (!file) {
         const suffix = `/${targetKey}`;

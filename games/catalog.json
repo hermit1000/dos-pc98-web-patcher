@@ -700,5 +700,23 @@
     "mark": "GK II",
     "cover": "games/genghis-khan-2-pc98/images/cover.png",
     "data": "games/genghis-khan-2-pc98/game.json"
+  },
+  {
+    "id": "yuwaku-pc98",
+    "title": "유혹",
+    "originalTitle": "誘惑",
+    "englishTitle": "Yuuwaku",
+    "developer": "T2",
+    "platform": "PC-98",
+    "genre": "어드벤처",
+    "year": "1995",
+    "release": "1995-04-14",
+    "version": "2026.11.29",
+    "date": "2026.11.29",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "Y",
+    "cover": "games/yuwaku-pc98/images/cover.png",
+    "data": "games/yuwaku-pc98/game.json"
   }
 ]

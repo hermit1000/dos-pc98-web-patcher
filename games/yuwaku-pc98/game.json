@@ -1,0 +1,83 @@
+{
+  "id": "yuwaku-pc98",
+  "title": "유혹",
+  "koreanTitle": "유혹",
+  "originalTitle": "誘惑",
+  "englishTitle": "Yuuwaku",
+  "developer": "T2",
+  "platform": "PC-98",
+  "genre": "어드벤처",
+  "year": "1995",
+  "release": "1995-04-14",
+  "version": "2026.11.29",
+  "date": "2026.11.29",
+  "original": "일본어 HD 및 OMAKE FD",
+  "status": "배포 중",
+  "files": 58,
+  "description": "PC-98용 유혹 한글 패치입니다.",
+  "story": "FM Towns판 한글 번역을 바탕으로 PC-98판 본편과 OMAKE 디스크를 한글화했습니다. FM Towns판에는 더 많은 대사와 장면이 포함되어 있습니다. 정상적인 한글 표시를 위해 함께 제공되는 yuwaku 폰트를 사용하세요.",
+  "folderGuide": "YUWAKU와 OMAKE 중 하나 또는 둘 다 준비하세요. 두 폴더가 있으면 상위 폴더를, 하나만 있으면 해당 폴더 또는 상위 폴더를 선택하세요.",
+  "installSteps": [
+    "원본 HD의 YUWAKU 폴더와 OMAKE 디스크의 OMAKE 폴더 중 패치할 폴더를 준비합니다.",
+    "두 폴더가 있으면 상위 폴더를, 하나만 있으면 해당 폴더 또는 상위 폴더를 선택합니다.",
+    "결과 ZIP에서 패치된 폴더만 원본의 해당 폴더에 적용합니다."
+  ],
+  "outputGuide": "원본을 백업한 뒤 결과 ZIP에 들어 있는 YUWAKU 폴더는 HD 본편에, OMAKE 폴더는 OMAKE 디스크에 각각 적용하세요. 선택하지 않은 폴더의 파일은 ZIP에 포함되지 않습니다.",
+  "verifiedOriginals": [
+    {
+      "label": "T2/Yuuwaku/Yuuwaku [HD]",
+      "hashVerified": true
+    },
+    {
+      "label": "T2/Yuuwaku/Yuuwaku (Omake disk) [FD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "games/yuwaku-pc98/images/cover.png",
+      "alt": "PC-98 유혹 한글 화면",
+      "caption": "한글화된 유혹 화면"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026.11.28",
+      "version": "초기판",
+      "note": "유혹 PC-98 한글 패치 공개"
+    },
+    {
+      "date": "2026.11.29",
+      "version": "업데이트",
+      "note": "유혹 PC-98 한글 패치 갱신"
+    }
+  ],
+  "credits": [
+    {
+      "role": "FM Towns판 한글화",
+      "name": "로솔, 자외선"
+    },
+    {
+      "role": "PC-98 컨버전",
+      "name": "천수도인"
+    }
+  ],
+  "references": [
+    {
+      "type": "legacy-post",
+      "url": "https://cafe.naver.com/koeimod/990"
+    },
+    {
+      "type": "translation-source",
+      "url": "https://cafe.naver.com/koeimod/925"
+    },
+    {
+      "type": "code-reference",
+      "url": "https://github.com/DerekPascarella/Temptation-EnglishPatchFMTowns"
+    }
+  ],
+  "palette": "navy",
+  "mark": "Y",
+  "cover": "games/yuwaku-pc98/images/cover.png",
+  "package": "packages/yuwaku-pc98/manifest.json"
+}
