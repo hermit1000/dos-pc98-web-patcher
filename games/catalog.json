@@ -718,5 +718,23 @@
     "mark": "Y",
     "cover": "games/yuwaku-pc98/images/cover.png",
     "data": "games/yuwaku-pc98/game.json"
+  },
+  {
+    "id": "nobunaga-5-haouden-pk-pc98",
+    "title": "노부나가의 야망 5 - 패왕전 PK",
+    "originalTitle": "信長の野望 ～ 覇王伝 パワーアップキット",
+    "englishTitle": "Nobunaga no Yabou - Haouden Power Up Kit",
+    "developer": "Koei",
+    "platform": "PC-98",
+    "genre": "전략",
+    "year": "1992",
+    "release": "1992-12-04",
+    "version": "2026.12.06",
+    "date": "2026.12.06",
+    "status": "배포 중",
+    "palette": "amber",
+    "mark": "V PK",
+    "cover": "games/nobunaga-5-haouden-pk-pc98/images/cover.png",
+    "data": "games/nobunaga-5-haouden-pk-pc98/game.json"
   }
 ]
