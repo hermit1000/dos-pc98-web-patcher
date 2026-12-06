@@ -34,7 +34,7 @@
     { "date": "2025.12.13", "version": "초기판", "note": "첫 한글 패치 공개" }
   ],
   "credits": [
-    { "role": "한글화", "name": "천수도인, 낭만엘리" }
+    { "role": "한글화", "name": "천수도인, 낭만엘리, 로솔" }
   ],
   "references": [
     { "type": "legacy-post", "url": "https://hyunxx.tistory.com/37" }
