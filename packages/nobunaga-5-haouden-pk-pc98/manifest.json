@@ -1,8 +1,8 @@
 {
   "format": "folder-patch-v1",
   "game": "노부나가의 야망 5 - 패왕전 PK",
-  "patchVersion": "2026.12.06",
-  "createdAt": "2026-12-06T00:00:00+09:00",
+  "patchVersion": "2026.12.07",
+  "createdAt": "2026-12-07T00:00:00+09:00",
   "sharedAssets": [
     {
       "id": "nobunaga-5-pk-bisco-font",
@@ -71,7 +71,7 @@
       "originalSize": 416161,
       "patchedSize": 421616,
       "originalSha256": "d42832bf7b92ed80a34150190679c8e64c747f8adb17efcf7023be3fb62a1c90",
-      "patchedSha256": "a04d6644031832e12be9011d9f57e69c9f3b2aa873863ec233dec8396d5b3dc7"
+      "patchedSha256": "97c97fb263617b237df7b676627e9f951c01e0962cf3bf0b964ca273fa49f7ae"
     },
     {
       "path": "PACK.NB5",
@@ -199,7 +199,7 @@
       "originalSize": 22080,
       "patchedSize": 22080,
       "originalSha256": "9035c3e62129f9afe7d8531b53fd80314141d5a39edb00c3a1bfdd75354bcc3f",
-      "patchedSha256": "3defef272585a2056d2ada8a1bc305756268b21032da959a5fe87c12e545c6a5"
+      "patchedSha256": "93ffc2c585adfe4d0f20b417a0a13d6c9d454d85129c4ad78a3c2ec81d8e922b"
     }
   ]
 }

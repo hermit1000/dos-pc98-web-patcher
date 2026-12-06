@@ -9,8 +9,8 @@
   "genre": "전략",
   "year": "1992",
   "release": "1992-12-04",
-  "version": "2026.12.06",
-  "date": "2026.12.06",
+  "version": "2026.12.07",
+  "date": "2026.12.07",
   "original": "일본어 PK HD",
   "status": "배포 중",
   "files": 23,
@@ -51,6 +51,11 @@
   ],
   "history": [
     {
+      "date": "2026.12.07",
+      "version": "업데이트",
+      "note": "MAIN.EXE 및 STR2.NB5 패치 갱신"
+    },
+    {
       "date": "2026.12.06",
       "version": "초기판",
       "note": "노부나가의 야망 5 - 패왕전 PK PC-98 한글 패치 공개"
@@ -59,7 +64,7 @@
   "credits": [
     {
       "role": "한글화",
-      "name": "천수도인"
+      "name": "천수도인, 다크소울"
     }
   ],
   "references": [
