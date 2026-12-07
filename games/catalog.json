@@ -736,5 +736,23 @@
     "mark": "V PK",
     "cover": "games/nobunaga-5-haouden-pk-pc98/images/cover.png",
     "data": "games/nobunaga-5-haouden-pk-pc98/game.json"
+  },
+  {
+    "id": "steam-hearts-pc98",
+    "title": "스팀 하츠",
+    "originalTitle": "スチームハーツ",
+    "englishTitle": "Steam Hearts",
+    "developer": "Giga",
+    "platform": "PC-98",
+    "genre": "슈팅",
+    "year": "1994",
+    "release": "1994-03-15",
+    "version": "2026.12.07",
+    "date": "2026.12.07",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "SH",
+    "cover": "games/steam-hearts-pc98/images/cover.png",
+    "data": "games/steam-hearts-pc98/game.json"
   }
 ]
