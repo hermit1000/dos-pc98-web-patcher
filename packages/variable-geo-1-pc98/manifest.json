@@ -1,0 +1,237 @@
+{
+  "format": "folder-patch-v1",
+  "game": "배리어블 지오 1",
+  "patchVersion": "2026.12.11",
+  "createdAt": "2026-12-11T00:00:00+09:00",
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "A_TITLE.GEM",
+      "patch": "patches/A_TITLE.GEM.xdelta",
+      "originalSize": 17950,
+      "patchedSize": 12022,
+      "originalSha256": "2f492ee49e98b1bb8e82b2a48897b65d18ea7d5668f5fd7a2898c85bf4f64a8f",
+      "patchedSha256": "859f39590c122602b2684b6094c3b2d29fd35c004f88aeba0769d9ff9fd28393"
+    },
+    {
+      "path": "CHIHO.TXT",
+      "patch": "patches/CHIHO.TXT.xdelta",
+      "originalSize": 2414,
+      "patchedSize": 2414,
+      "originalSha256": "c16c19a7611d2bb29bbcac560cae6ac7b25fb9499280b3405ff781f9177c942e",
+      "patchedSha256": "5ebe1ed39ee19e7d32bae16208571078e7c3ffe33484a8aba29bee7d3038bc88"
+    },
+    {
+      "path": "CONFIG.GEM",
+      "patch": "patches/CONFIG.GEM.xdelta",
+      "originalSize": 10869,
+      "patchedSize": 10174,
+      "originalSha256": "475dd660af44b84191f682d58c989de0786bcf0338ed6583b60dd22a43d1ae32",
+      "patchedSha256": "15dfc209448a396f3a6076e95500254b3563c5983ebb06a3db9768694394fa2d"
+    },
+    {
+      "path": "CONFIGC.HEM",
+      "patch": "patches/CONFIGC.HEM.xdelta",
+      "originalSize": 4565,
+      "patchedSize": 4018,
+      "originalSha256": "11d83e8a346c30d841269e1bcf4a214148c21fa147597a3e1540b7f85f7c3881",
+      "patchedSha256": "26925ee147b23ff51f4fa5d5f81f570e4fad42a9a57628ffa33f4a1d31c1b255"
+    },
+    {
+      "path": "CONFIGC.SP2",
+      "patch": "patches/CONFIGC.SP2.xdelta",
+      "originalSize": 1415,
+      "patchedSize": 1430,
+      "originalSha256": "9d6d2b65ac25622f3eceeab1fafb75089eba4b90f2940a076e3136ebd3c5b158",
+      "patchedSha256": "aa6077107ac0fb87c5c3c3c71beeb37c9fd18f916259317debdc8debb03cb6de"
+    },
+    {
+      "path": "FMP3.COM",
+      "patch": "patches/FMP3.COM.xdelta",
+      "originalSize": 25039,
+      "patchedSize": 25039,
+      "originalSha256": "16d076b49808a15587f955e2f12f20d6fc1210b59fb5c7e2f610dd2488bc16c8",
+      "patchedSha256": "d3c56244c4a44b90f1b0ff8e7f5b91d5894a4bb3d23be31fc05d0001a95cc423"
+    },
+    {
+      "path": "FMP3OP.COM",
+      "patch": "patches/FMP3OP.COM.xdelta",
+      "originalSize": 25039,
+      "patchedSize": 25039,
+      "originalSha256": "16d076b49808a15587f955e2f12f20d6fc1210b59fb5c7e2f610dd2488bc16c8",
+      "patchedSha256": "d3c56244c4a44b90f1b0ff8e7f5b91d5894a4bb3d23be31fc05d0001a95cc423"
+    },
+    {
+      "path": "HDVG.BAT",
+      "patch": "patches/HDVG.BAT.xdelta",
+      "originalSize": 71,
+      "patchedSize": 88,
+      "originalSha256": "221a8a9935ecfcea1c91c9e4ef981e948106a5ebe657bbea684682b7048c2b2c",
+      "patchedSha256": "50e3cc191d6144d48fef4ec0e1641e973fa6673ed03d0d32651f752e9d749902"
+    },
+    {
+      "path": "JUN.TXT",
+      "patch": "patches/JUN.TXT.xdelta",
+      "originalSize": 2466,
+      "patchedSize": 2466,
+      "originalSha256": "39ed4a07ded6f76d7f7e1d9906b29ab554b37f407a26e921d46e3adeff4b0083",
+      "patchedSha256": "0024b570695343ac0451b146e8f33a72aecb74f33c65edb59cf932ee146d8c0e"
+    },
+    {
+      "path": "KAORI.TXT",
+      "patch": "patches/KAORI.TXT.xdelta",
+      "originalSize": 2452,
+      "patchedSize": 2452,
+      "originalSha256": "35262eb5b447b6484294c670e9a1b5467c3b23bc0c967230c1d466e1f565bd97",
+      "patchedSha256": "ba3f281e5d8206341cfe0e88f9da9105998bc3a0260f5508453fbe9d96f9f878"
+    },
+    {
+      "path": "MANAMI.TXT",
+      "patch": "patches/MANAMI.TXT.xdelta",
+      "originalSize": 2426,
+      "patchedSize": 2426,
+      "originalSha256": "bf7b75060bc498bd234913dbce6ba2bfbf8f68813c13f7856e524d6112541e0e",
+      "patchedSha256": "83d4173a7b2692564562fa858ce6558bd0d24467135f4d1db7db39a0f9df1aee"
+    },
+    {
+      "path": "OP.EXE",
+      "patch": "patches/OP.EXE.xdelta",
+      "originalSize": 15880,
+      "patchedSize": 16715,
+      "originalSha256": "81cfcef98cb8ece03f54737a379f444bc93ac4f2cff40ef0a8895257335b109e",
+      "patchedSha256": "1e12c51a1eaa2beff0338d3bc6ba736298e5d8960ce55758a627b87418941dc3"
+    },
+    {
+      "path": "PCMDRV.COM",
+      "patch": "patches/PCMDRV.COM.xdelta",
+      "originalSize": 1864,
+      "patchedSize": 1864,
+      "originalSha256": "43dc87c085d59434d36d2f5785dc43b16977cee32cd5095cedfcbddd8ac7bafc",
+      "patchedSha256": "093f1468eafc2b0491e4f68a8fef88e9ff5b8d6a4e790bfcf4cd5f038dbc4509"
+    },
+    {
+      "path": "REIMI.TXT",
+      "patch": "patches/REIMI.TXT.xdelta",
+      "originalSize": 2426,
+      "patchedSize": 2426,
+      "originalSha256": "9051dbbebe26fcbd9892c5e80bf4c01bea99cad8faf16590d2e3e7b6c0f1a92c",
+      "patchedSha256": "af21a67455e8bdce62f11135511887920ecdd25abbabace963c041ac1811a889"
+    },
+    {
+      "path": "ROUND3.HEM",
+      "patch": "patches/ROUND3.HEM.xdelta",
+      "originalSize": 16948,
+      "patchedSize": 17082,
+      "originalSha256": "15c09018e08c7d2e7cb942ed7d635c650fc93a01549684e399313faae0ffedae",
+      "patchedSha256": "22252071f16d088aee0d266505b4b02ce3d2d77ecac964c89a5d7b4ffc626f3e"
+    },
+    {
+      "path": "ROUND4.HEM",
+      "patch": "patches/ROUND4.HEM.xdelta",
+      "originalSize": 15654,
+      "patchedSize": 15893,
+      "originalSha256": "516e21a6feedc3eabd01ddadc6ca889d1a473ca13f0a00e0487848b21b4449d7",
+      "patchedSha256": "227379495d5b2a6576ae6a6b5990f683a7fee9c0222ac9e0273ca27d448e27ac"
+    },
+    {
+      "path": "S_REIMI.GEM",
+      "patch": "patches/S_REIMI.GEM.xdelta",
+      "originalSize": 13653,
+      "patchedSize": 14586,
+      "originalSha256": "07e1b74cbd196d6e75227d1d92587a4ce5541170c89ae08e13a8789844bf14b7",
+      "patchedSha256": "9934793bf86e4fec2f3e28284647f5e47915fd1179468d5f4196abde8b3dd8f8"
+    },
+    {
+      "path": "SELCHR.HEM",
+      "patch": "patches/SELCHR.HEM.xdelta",
+      "originalSize": 20328,
+      "patchedSize": 20890,
+      "originalSha256": "814565e8f0f34d06455276ebdef1eae6029913899331f97aae1e908668d5a0fd",
+      "patchedSha256": "8039cc38b46980962d1b6c292555451be70e40fcd7d253c7cd88076d65837a41"
+    },
+    {
+      "path": "SSEL.EXE",
+      "patch": "patches/SSEL.EXE.xdelta",
+      "originalSize": 1458,
+      "patchedSize": 1458,
+      "originalSha256": "6b4db46d80a00739aba6e5a5f3d4ec4b267250424bafeac1982850020447aafb",
+      "patchedSha256": "9e80ddddf2bef93d67de6efd9262cab97be40b0cce327f8640447cb0993df64d"
+    },
+    {
+      "path": "TITLE.GEM",
+      "patch": "patches/TITLE.GEM.xdelta",
+      "originalSize": 45037,
+      "patchedSize": 47827,
+      "originalSha256": "cfaf1bdd1c24d389d7dd48cfbd52ff09df451112237bd7db6c79266fadecf0d9",
+      "patchedSha256": "fdcee6bff8faa52de6198f9c94d2a55d79c0d6e304016f9b240bccc036052f50"
+    },
+    {
+      "path": "UNCHI.COM",
+      "patch": "patches/UNCHI.COM.xdelta",
+      "originalSize": 5762,
+      "patchedSize": 5762,
+      "originalSha256": "e7fad91506162f4f2804848164d5e1ecf38c8d7bb24013c0390c5e6bf3aab586",
+      "patchedSha256": "76becaa6bde9efb5fbfa9ffac9891aaf23118f2bacb39b5773a4e4fecc4e9cb2"
+    },
+    {
+      "path": "UNCHIOP.COM",
+      "patch": "patches/UNCHIOP.COM.xdelta",
+      "originalSize": 5762,
+      "patchedSize": 5762,
+      "originalSha256": "e7fad91506162f4f2804848164d5e1ecf38c8d7bb24013c0390c5e6bf3aab586",
+      "patchedSha256": "76becaa6bde9efb5fbfa9ffac9891aaf23118f2bacb39b5773a4e4fecc4e9cb2"
+    },
+    {
+      "path": "VG.EXE",
+      "patch": "patches/VG.EXE.xdelta",
+      "originalSize": 125760,
+      "patchedSize": 125760,
+      "originalSha256": "557f1d8ad782b9a0223e3d992defd411598e6adf747097732e9b0e24e160c348",
+      "patchedSha256": "b0372d303a792d6a7cdd2818968a156382785eaf7fcddbe9c59be338141395c1"
+    },
+    {
+      "path": "VGOPSW.EXE",
+      "patch": "patches/VGOPSW.EXE.xdelta",
+      "originalSize": 3538,
+      "patchedSize": 3538,
+      "originalSha256": "e140045874f3a4006719b814f6464885efcc901404ee8c945a9b2922b3d699eb",
+      "patchedSha256": "92f050df2a9456320407985acdaef6ff16638738c962fdded0e77f741467011a"
+    },
+    {
+      "path": "VGSW.EXE",
+      "patch": "patches/VGSW.EXE.xdelta",
+      "originalSize": 3634,
+      "patchedSize": 3634,
+      "originalSha256": "dd798fc8a6b29823bd67c15613092377c3edd1a4c713fae3fed078e63e4c6e5b",
+      "patchedSha256": "4b55cd2e57735d3266d779afd7508020529bbd6a4b2a9aac890bc4dea2478aca"
+    },
+    {
+      "path": "VS.GEM",
+      "patch": "patches/VS.GEM.xdelta",
+      "originalSize": 19169,
+      "patchedSize": 21898,
+      "originalSha256": "f3dadcd7c8aa0bc980d1fd70c8ab7c4d6a2d87c6c4aae503c2918d7b97acf25b",
+      "patchedSha256": "0df5ecdce49487dae8441d0a861448d4a1dde03f38fc23c278ce25c4b3425379"
+    },
+    {
+      "path": "YUKA.TXT",
+      "patch": "patches/YUKA.TXT.xdelta",
+      "originalSize": 2240,
+      "patchedSize": 2240,
+      "originalSha256": "d0348ad6b04da414e8ab298a7161ea36db1a120af087f8527d80c2d763ee812a",
+      "patchedSha256": "e78fca5f78bc1324c808864331800197a08f138088ffa0aff3890a862b792c28"
+    }
+  ]
+}

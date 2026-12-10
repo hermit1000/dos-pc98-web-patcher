@@ -754,5 +754,23 @@
     "mark": "SH",
     "cover": "games/steam-hearts-pc98/images/cover.png",
     "data": "games/steam-hearts-pc98/game.json"
+  },
+  {
+    "id": "variable-geo-1-pc98",
+    "title": "배리어블 지오 1",
+    "originalTitle": "ヴァリアブル･ジオ",
+    "englishTitle": "Variable Geo",
+    "developer": "Giga",
+    "platform": "PC-98",
+    "genre": "대전",
+    "year": "1993",
+    "release": "1993-07-09",
+    "version": "2026.12.11",
+    "date": "2026.12.11",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "VG",
+    "cover": "games/variable-geo-1-pc98/images/cover.png",
+    "data": "games/variable-geo-1-pc98/game.json"
   }
 ]
