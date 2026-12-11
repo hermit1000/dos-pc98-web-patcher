@@ -1,7 +1,7 @@
 {
   "format": "folder-patch-v1",
   "game": "배리어블 지오 1",
-  "patchVersion": "2026.12.11",
+  "patchVersion": "2026.12.11a",
   "createdAt": "2026-12-11T00:00:00+09:00",
   "sharedAssets": [
     {
@@ -31,7 +31,7 @@
       "originalSize": 2414,
       "patchedSize": 2414,
       "originalSha256": "c16c19a7611d2bb29bbcac560cae6ac7b25fb9499280b3405ff781f9177c942e",
-      "patchedSha256": "5ebe1ed39ee19e7d32bae16208571078e7c3ffe33484a8aba29bee7d3038bc88"
+      "patchedSha256": "24ea9469e519915c358c46977d3d65c399c4291d717782ebf21b61d5dbde6675"
     },
     {
       "path": "CONFIG.GEM",
@@ -87,7 +87,7 @@
       "originalSize": 2466,
       "patchedSize": 2466,
       "originalSha256": "39ed4a07ded6f76d7f7e1d9906b29ab554b37f407a26e921d46e3adeff4b0083",
-      "patchedSha256": "0024b570695343ac0451b146e8f33a72aecb74f33c65edb59cf932ee146d8c0e"
+      "patchedSha256": "a7b2eae066b8b649c9cb2bb2f6a7720a6dbc57a412b3c132132de94639fb4fe8"
     },
     {
       "path": "KAORI.TXT",
@@ -95,7 +95,7 @@
       "originalSize": 2452,
       "patchedSize": 2452,
       "originalSha256": "35262eb5b447b6484294c670e9a1b5467c3b23bc0c967230c1d466e1f565bd97",
-      "patchedSha256": "ba3f281e5d8206341cfe0e88f9da9105998bc3a0260f5508453fbe9d96f9f878"
+      "patchedSha256": "716042aad665a7d08a2a6345cf56a5a38edb19ae819c3f54a6f6ae06450e2058"
     },
     {
       "path": "MANAMI.TXT",
@@ -103,7 +103,7 @@
       "originalSize": 2426,
       "patchedSize": 2426,
       "originalSha256": "bf7b75060bc498bd234913dbce6ba2bfbf8f68813c13f7856e524d6112541e0e",
-      "patchedSha256": "83d4173a7b2692564562fa858ce6558bd0d24467135f4d1db7db39a0f9df1aee"
+      "patchedSha256": "e58dfe0f0840533d535dd50b385cccca270e0dd36b98acf1f798e20a950104c1"
     },
     {
       "path": "OP.EXE",
@@ -111,7 +111,7 @@
       "originalSize": 15880,
       "patchedSize": 16715,
       "originalSha256": "81cfcef98cb8ece03f54737a379f444bc93ac4f2cff40ef0a8895257335b109e",
-      "patchedSha256": "1e12c51a1eaa2beff0338d3bc6ba736298e5d8960ce55758a627b87418941dc3"
+      "patchedSha256": "09664a16781b3dc49fac2b0c91789ef4905620b23fca78554a476d202035fb89"
     },
     {
       "path": "PCMDRV.COM",
@@ -127,7 +127,7 @@
       "originalSize": 2426,
       "patchedSize": 2426,
       "originalSha256": "9051dbbebe26fcbd9892c5e80bf4c01bea99cad8faf16590d2e3e7b6c0f1a92c",
-      "patchedSha256": "af21a67455e8bdce62f11135511887920ecdd25abbabace963c041ac1811a889"
+      "patchedSha256": "1355a4feccf41fea18450a6b6e7a2496d9edba2b0916730c2c5165a030fea21d"
     },
     {
       "path": "ROUND3.HEM",
@@ -199,7 +199,7 @@
       "originalSize": 125760,
       "patchedSize": 125760,
       "originalSha256": "557f1d8ad782b9a0223e3d992defd411598e6adf747097732e9b0e24e160c348",
-      "patchedSha256": "b0372d303a792d6a7cdd2818968a156382785eaf7fcddbe9c59be338141395c1"
+      "patchedSha256": "ca4d45795014d1f603a17d8e60b1ea29d4f375d6d5b2b614b235592e1ec459fe"
     },
     {
       "path": "VGOPSW.EXE",
@@ -231,7 +231,7 @@
       "originalSize": 2240,
       "patchedSize": 2240,
       "originalSha256": "d0348ad6b04da414e8ab298a7161ea36db1a120af087f8527d80c2d763ee812a",
-      "patchedSha256": "e78fca5f78bc1324c808864331800197a08f138088ffa0aff3890a862b792c28"
+      "patchedSha256": "cabcc86777d088e9e68801e5790076de26ab6435232a2b910ad4c2f33cb6c251"
     }
   ]
 }

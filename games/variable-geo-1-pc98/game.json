@@ -9,7 +9,7 @@
   "genre": "대전",
   "year": "1993",
   "release": "1993-07-09",
-  "version": "2026.12.11",
+  "version": "2026.12.11a",
   "date": "2026.12.11",
   "original": "일본어 HD",
   "status": "배포 중",
@@ -34,11 +34,6 @@
       "caption": "한글화된 게임 화면"
     },
     {
-      "src": "games/variable-geo-1-pc98/images/screen-3.png",
-      "alt": "PC-98 배리어블 지오 1 한글 화면 3",
-      "caption": "한글화된 게임 화면"
-    },
-    {
       "src": "games/variable-geo-1-pc98/images/screen-4.png",
       "alt": "PC-98 배리어블 지오 1 한글 화면 4",
       "caption": "한글화된 게임 화면"
@@ -55,6 +50,11 @@
     }
   ],
   "history": [
+    {
+      "date": "2026.12.11",
+      "version": "2026.12.11a",
+      "note": "레이미 자하나 이름 수정"
+    },
     {
       "date": "2026.12.11",
       "version": "초기판",
