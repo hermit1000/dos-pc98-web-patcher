@@ -9,8 +9,8 @@
   "genre": "전략",
   "year": "1992",
   "release": "1992-12-04",
-  "version": "2026.12.07",
-  "date": "2026.12.07",
+  "version": "2026.12.12",
+  "date": "2026.12.12",
   "original": "일본어 PK HD",
   "status": "배포 중",
   "files": 23,
@@ -50,6 +50,11 @@
     }
   ],
   "history": [
+    {
+      "date": "2026.12.12",
+      "version": "업데이트",
+      "note": "BFILE.NB5, MAIN.EXE, SOPEN.EXE, STR1.NB5, STR2.NB5 갱신"
+    },
     {
       "date": "2026.12.07",
       "version": "업데이트",

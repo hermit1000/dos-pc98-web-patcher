@@ -1,8 +1,8 @@
 {
   "format": "folder-patch-v1",
   "game": "노부나가의 야망 5 - 패왕전 PK",
-  "patchVersion": "2026.12.07",
-  "createdAt": "2026-12-07T00:00:00+09:00",
+  "patchVersion": "2026.12.12",
+  "createdAt": "2026-12-12T00:00:00+09:00",
   "sharedAssets": [
     {
       "id": "nobunaga-5-pk-bisco-font",
@@ -23,7 +23,7 @@
       "originalSize": 180400,
       "patchedSize": 180400,
       "originalSha256": "5e4d8c04eacb7709afb78494fc6e47a5076181b057dc21cb409be87673508a00",
-      "patchedSha256": "f6c1b58652b4443da0b0a8808c1d7697d04b567272131156c18a0e4bf0280a47"
+      "patchedSha256": "4e30e8bf85c1fc415b6170177bb6628a78096fc5c10bc3e49d6f74d4029c1d66"
     },
     {
       "path": "END.DAT",
@@ -71,7 +71,7 @@
       "originalSize": 416161,
       "patchedSize": 421616,
       "originalSha256": "d42832bf7b92ed80a34150190679c8e64c747f8adb17efcf7023be3fb62a1c90",
-      "patchedSha256": "97c97fb263617b237df7b676627e9f951c01e0962cf3bf0b964ca273fa49f7ae"
+      "patchedSha256": "9aff1106613190da3bca7ba98386e0f8fc44b873b7c34f09ea7c62d65be7c699"
     },
     {
       "path": "PACK.NB5",
@@ -175,7 +175,7 @@
       "originalSize": 55769,
       "patchedSize": 55769,
       "originalSha256": "d79b796cdca958254c641395b345ac61f7a08144f80efa3430ad45e18e0826bf",
-      "patchedSha256": "64ddaf6a55a568cb0be7ae377c0c826a2d596850ab4a67f39852618ef2f15a9f"
+      "patchedSha256": "f108e331352533fb401f1807d86eb16aa06857866d2521ac92dd44eeb0dcb736"
     },
     {
       "path": "SOPEN.NB5",
@@ -191,7 +191,7 @@
       "originalSize": 23154,
       "patchedSize": 23154,
       "originalSha256": "842828004b9116d5a0140935d6b43d18c6dfa3ed013578b5044f119599bd1eed",
-      "patchedSha256": "0dbfd9ee6821f5864f49e8d55fc9483e3c3a13055edeed6be4504ed468500b7e"
+      "patchedSha256": "f3838bfe26ffdbaa05733361b5845c3aebf197ccc61fbc80bfff57e5d547eedd"
     },
     {
       "path": "STR2.NB5",
@@ -199,7 +199,7 @@
       "originalSize": 22080,
       "patchedSize": 22080,
       "originalSha256": "9035c3e62129f9afe7d8531b53fd80314141d5a39edb00c3a1bfdd75354bcc3f",
-      "patchedSha256": "93ffc2c585adfe4d0f20b417a0a13d6c9d454d85129c4ad78a3c2ec81d8e922b"
+      "patchedSha256": "17098f758f4a1ae62e52fea65bd3fa796cf7de850f5557f8bcbf07ea7cfb87f9"
     }
   ]
 }
