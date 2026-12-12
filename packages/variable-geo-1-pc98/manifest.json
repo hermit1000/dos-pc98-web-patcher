@@ -1,8 +1,8 @@
 {
   "format": "folder-patch-v1",
   "game": "배리어블 지오 1",
-  "patchVersion": "2026.12.11a",
-  "createdAt": "2026-12-11T00:00:00+09:00",
+  "patchVersion": "2026.12.12",
+  "createdAt": "2026-12-12T00:00:00+09:00",
   "sharedAssets": [
     {
       "id": "thin-dunggeunmo-font",
@@ -87,7 +87,7 @@
       "originalSize": 2466,
       "patchedSize": 2466,
       "originalSha256": "39ed4a07ded6f76d7f7e1d9906b29ab554b37f407a26e921d46e3adeff4b0083",
-      "patchedSha256": "a7b2eae066b8b649c9cb2bb2f6a7720a6dbc57a412b3c132132de94639fb4fe8"
+      "patchedSha256": "dd503809dd94fb5ffca1c28e201fd4721c3a5d29e5be71d75be39afdd5e4dcf7"
     },
     {
       "path": "KAORI.TXT",
@@ -95,7 +95,7 @@
       "originalSize": 2452,
       "patchedSize": 2452,
       "originalSha256": "35262eb5b447b6484294c670e9a1b5467c3b23bc0c967230c1d466e1f565bd97",
-      "patchedSha256": "716042aad665a7d08a2a6345cf56a5a38edb19ae819c3f54a6f6ae06450e2058"
+      "patchedSha256": "e90210bb1769f43c143af56d28360107e28f6af5270d72f1f3466ca52c26e139"
     },
     {
       "path": "MANAMI.TXT",
@@ -127,7 +127,7 @@
       "originalSize": 2426,
       "patchedSize": 2426,
       "originalSha256": "9051dbbebe26fcbd9892c5e80bf4c01bea99cad8faf16590d2e3e7b6c0f1a92c",
-      "patchedSha256": "1355a4feccf41fea18450a6b6e7a2496d9edba2b0916730c2c5165a030fea21d"
+      "patchedSha256": "6a476c2331eec6c63cf1dad52e580089bcc0a4ecff7a631b68863d689a06edff"
     },
     {
       "path": "ROUND3.HEM",
@@ -199,7 +199,7 @@
       "originalSize": 125760,
       "patchedSize": 125760,
       "originalSha256": "557f1d8ad782b9a0223e3d992defd411598e6adf747097732e9b0e24e160c348",
-      "patchedSha256": "ca4d45795014d1f603a17d8e60b1ea29d4f375d6d5b2b614b235592e1ec459fe"
+      "patchedSha256": "123e48ccf33fbe18b243b6b336a6a7d1bd3b003dace034f88e9c02983eea0450"
     },
     {
       "path": "VGOPSW.EXE",
@@ -231,7 +231,7 @@
       "originalSize": 2240,
       "patchedSize": 2240,
       "originalSha256": "d0348ad6b04da414e8ab298a7161ea36db1a120af087f8527d80c2d763ee812a",
-      "patchedSha256": "cabcc86777d088e9e68801e5790076de26ab6435232a2b910ad4c2f33cb6c251"
+      "patchedSha256": "e76370abc76b3ddb99c976df8d050535b009239cfdf7a8a5906da572a24637c3"
     }
   ]
 }
