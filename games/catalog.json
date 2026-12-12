@@ -772,5 +772,23 @@
     "mark": "VG",
     "cover": "games/variable-geo-1-pc98/images/cover.png",
     "data": "games/variable-geo-1-pc98/game.json"
+  },
+  {
+    "id": "variable-geo-2-pc98",
+    "title": "배리어블 지오 2 - 희신무투담",
+    "originalTitle": "ヴァリアブル･ジオ2 ～ 姫神舞闘譚",
+    "englishTitle": "Variable Geo 2",
+    "developer": "Giga",
+    "platform": "PC-98",
+    "genre": "대전",
+    "year": "1994",
+    "release": "1994-11-25",
+    "version": "2026.12.12",
+    "date": "2026.12.12",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "VG II",
+    "cover": "games/variable-geo-2-pc98/images/cover.png",
+    "data": "games/variable-geo-2-pc98/game.json"
   }
 ]

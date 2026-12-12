@@ -1,0 +1,317 @@
+{
+  "format": "folder-patch-v1",
+  "game": "배리어블 지오 2 - 희신무투담",
+  "patchVersion": "2026.12.12",
+  "createdAt": "2026-12-12T00:00:00+09:00",
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "EDC02.HEM",
+      "patch": "patches/EDC02.HEM.xdelta",
+      "originalSize": 23826,
+      "patchedSize": 24079,
+      "originalSha256": "b1f98f6e99bb5fc09565c439bfff79eeddac42b24478863336aaa001417a4c39",
+      "patchedSha256": "70e7649df80849e0507a1927bd9932bccb8468caf5666d185d8c6b891c3890e2"
+    },
+    {
+      "path": "PRIN5.TOY",
+      "patch": "patches/PRIN5.TOY.xdelta",
+      "originalSize": 13347,
+      "patchedSize": 10462,
+      "originalSha256": "a06dde8ef354142dead5e45a0e347caad148fcbd6198957435e3c87440569c54",
+      "patchedSha256": "a3953d62ab82259bb7e8397beb84f23d32ce67c85d6869859f52ff84a3d3e017"
+    },
+    {
+      "path": "ROUND2.HEM",
+      "patch": "patches/ROUND2.HEM.xdelta",
+      "originalSize": 35390,
+      "patchedSize": 36439,
+      "originalSha256": "9e0a2f5fcdbf7188166907d3adcfe743dd76800b8ebe5dba8d6a127d941f1bc4",
+      "patchedSha256": "47c99a5bfa59b3dbe57e70fdd74560141d235164a33f335b555926b5b759ef9a"
+    },
+    {
+      "path": "ROUND4.HEM",
+      "patch": "patches/ROUND4.HEM.xdelta",
+      "originalSize": 23092,
+      "patchedSize": 23333,
+      "originalSha256": "3bc9d15953cb85f87cdedeb4ebd3b595b0292f07c6793b19de60540563b80a55",
+      "patchedSha256": "f8b93a3e78a86d6405169dbc43b0ee77037e677649c36226aafe0670da1755f3"
+    },
+    {
+      "path": "SDGCFG.HEM",
+      "patch": "patches/SDGCFG.HEM.xdelta",
+      "originalSize": 10208,
+      "patchedSize": 9378,
+      "originalSha256": "c67e389ca423352e2b52622785b658d70b16b6904b666110ae5af9636735d507",
+      "patchedSha256": "d39931848f04cf216642ae797e1785736f999da10dda68501298fb7e8ca78bce"
+    },
+    {
+      "path": "SDGCFGC.HEM",
+      "patch": "patches/SDGCFGC.HEM.xdelta",
+      "originalSize": 2889,
+      "patchedSize": 2593,
+      "originalSha256": "1e127d573b8ac10b5fb9580adb845e17778f6a1d21ab40903b033f0a49a5b963",
+      "patchedSha256": "bcd3070105b56de506eb4081806d80bb885c2a36d2acacf3d02986c830cd05fe"
+    },
+    {
+      "path": "SDGCFGC.SP2",
+      "patch": "patches/SDGCFGC.SP2.xdelta",
+      "originalSize": 890,
+      "patchedSize": 908,
+      "originalSha256": "fd06fc860e710c9a4385a23b2d6e837d6090f4d382907ec05afcc8ea1822c137",
+      "patchedSha256": "d248da5bfd56b39bc410e6c8ec583dc74c7f3e82baa60a3f7c50c62077cdb688"
+    },
+    {
+      "path": "SHSW.EXE",
+      "patch": "patches/SHSW.EXE.xdelta",
+      "originalSize": 3762,
+      "patchedSize": 3762,
+      "originalSha256": "b637f9c0a7739d190cf48a78ff889e58df5c7d91d916f542dbd519c8f3496191",
+      "patchedSha256": "4dd1a0750c487c08e014fb6eb19857069e850f2b8f3dbd40a5d6118db9c7e489"
+    },
+    {
+      "path": "SHSWB.EXE",
+      "patch": "patches/SHSWB.EXE.xdelta",
+      "originalSize": 3346,
+      "patchedSize": 3346,
+      "originalSha256": "2949619dca4d4d7c614a861202cb4c8b23151011667cbe085ed2fc6f76d7b7d5",
+      "patchedSha256": "a2b622f42d05267b073a94cd8681f24ea3a2547fe2c32c1107c2470326abf949"
+    },
+    {
+      "path": "TITLE.TOY",
+      "patch": "patches/TITLE.TOY.xdelta",
+      "originalSize": 13882,
+      "patchedSize": 13886,
+      "originalSha256": "889ae27e41efeabed168ccb239253ef1285247c18ecd42c962e1c6d72c0671e4",
+      "patchedSha256": "1b3a1d8434f1e6b02442bd839cdf8964c8b86693b4c7e88b27404d07bb682016"
+    },
+    {
+      "path": "TO02_C.TOY",
+      "patch": "patches/TO02_C.TOY.xdelta",
+      "originalSize": 3014,
+      "patchedSize": 2982,
+      "originalSha256": "c7da0d0e215349025653eec1dbfa636dffc55c26bdd90950e5c7d3af686c11f3",
+      "patchedSha256": "ceb192224e10223ad2c0958642122a3b1906adb539c512a3320feb2fea09cf8b"
+    },
+    {
+      "path": "TO02_D.TOY",
+      "patch": "patches/TO02_D.TOY.xdelta",
+      "originalSize": 31143,
+      "patchedSize": 34513,
+      "originalSha256": "f1cb37140fe659e2208f6ad461dca6ba5f90cb5eb8561de49f4c0fbba4dc0eee",
+      "patchedSha256": "99da6de83fc30ecd482bf9526d5bd16b18214bb645bad589d2ed3f03db16aa73"
+    },
+    {
+      "path": "TO03_C.TOY",
+      "patch": "patches/TO03_C.TOY.xdelta",
+      "originalSize": 3127,
+      "patchedSize": 2393,
+      "originalSha256": "9c532952de938683bf0aef3e4ef2902e0850940ad108d08ae6a0bd01d113aded",
+      "patchedSha256": "4924abd65cb64c9b9399fc89e24cf4bffdcbf5d976bed5a8df48562a3a9ffc8a"
+    },
+    {
+      "path": "TO03_D.TOY",
+      "patch": "patches/TO03_D.TOY.xdelta",
+      "originalSize": 28567,
+      "patchedSize": 30284,
+      "originalSha256": "19c8db7f4eb75910c9f6710dd20fb22b3d4cbf05dda35881df4271c26d0e7785",
+      "patchedSha256": "707badf2fa7ef0d90e5881214e78c32a9dedfd13b6d082d1fc893a031c56291f"
+    },
+    {
+      "path": "TO04_C.TOY",
+      "patch": "patches/TO04_C.TOY.xdelta",
+      "originalSize": 3210,
+      "patchedSize": 3786,
+      "originalSha256": "3cc261e4a266197ef02a92d3f0c756809e807ac51b8b5566548889bc867c6f14",
+      "patchedSha256": "0f3466a8e18edb77ae754407f7b00562c36057780ddbba0f349f2cd3e1090f52"
+    },
+    {
+      "path": "TO04_D.TOY",
+      "patch": "patches/TO04_D.TOY.xdelta",
+      "originalSize": 35120,
+      "patchedSize": 38229,
+      "originalSha256": "b7e27061054ee2939dcb5e58b7249a219b9417862fd343941d5c06e50e66092c",
+      "patchedSha256": "bfa6a2efd74d19ad7a96fd09fc41f191ff32bad3d2acbad24a6d091f2751ff8e"
+    },
+    {
+      "path": "TO05_C.TOY",
+      "patch": "patches/TO05_C.TOY.xdelta",
+      "originalSize": 4261,
+      "patchedSize": 3935,
+      "originalSha256": "407ef16565a3f74b93333804b7460cc3bd2323b3a6ad17746ac680fe11cf04d2",
+      "patchedSha256": "569493807f21ff0bc03523f1795c7e07fdd597ad76917f8e1102699205da29f3"
+    },
+    {
+      "path": "TO05_D.TOY",
+      "patch": "patches/TO05_D.TOY.xdelta",
+      "originalSize": 34442,
+      "patchedSize": 35404,
+      "originalSha256": "e28b207136477f853b3485d1881e19dc5bc552424921309ccc593c5eee3e5102",
+      "patchedSha256": "d295e87f37981e6a343997ebb9684d2867dee966ebf6388c77b191f662f36d7a"
+    },
+    {
+      "path": "TO06_C.TOY",
+      "patch": "patches/TO06_C.TOY.xdelta",
+      "originalSize": 3071,
+      "patchedSize": 3961,
+      "originalSha256": "6d8beab04d44748755be4ce47e9ad9451e9967370c6ef98af515c7353cdcd62b",
+      "patchedSha256": "821f023c95f25b467f87438408907d0819195851030d623162a5e920123b75bb"
+    },
+    {
+      "path": "TO06_D.TOY",
+      "patch": "patches/TO06_D.TOY.xdelta",
+      "originalSize": 31156,
+      "patchedSize": 35111,
+      "originalSha256": "d920d93bf9d79e8bfdd5ee7fcbcd0b2f12948fefd8ff575e9556f946686f863a",
+      "patchedSha256": "12475b5bc6a5aac1e68350d5f66ae7eb3d184d04a3a74400e90227558b68af99"
+    },
+    {
+      "path": "TO07_C.TOY",
+      "patch": "patches/TO07_C.TOY.xdelta",
+      "originalSize": 3283,
+      "patchedSize": 3791,
+      "originalSha256": "9cab72843cfda5847767220abae562e59bf118fa7951512b0a05fb07e6f03330",
+      "patchedSha256": "c475fa7293cd4ab2d3942f1896e82a388b22c9d402018cc22b15f5472e02cabd"
+    },
+    {
+      "path": "TO07_D.TOY",
+      "patch": "patches/TO07_D.TOY.xdelta",
+      "originalSize": 30338,
+      "patchedSize": 33501,
+      "originalSha256": "93fa1b482fb462888e75c381640348d73f74fe48106a6d7b48634573fc380f82",
+      "patchedSha256": "73ee2220f17e15cdef4a14fe80a99b564c66425d04c0a9cc8fb1a066a78cc607"
+    },
+    {
+      "path": "TO08_C.TOY",
+      "patch": "patches/TO08_C.TOY.xdelta",
+      "originalSize": 3862,
+      "patchedSize": 3271,
+      "originalSha256": "6d2609a085717d0d1068a4ef7abe882fd361460755ac8c5cb900f27a5dc8f16c",
+      "patchedSha256": "6e8938951bdca896e024997a5039c01da12149131f8b24f83888a38f5a6a74fb"
+    },
+    {
+      "path": "TO08_D.TOY",
+      "patch": "patches/TO08_D.TOY.xdelta",
+      "originalSize": 31395,
+      "patchedSize": 33258,
+      "originalSha256": "c65626f4cb97387d51aa3948b4537d72afbb6ca1048332a48bafaf2253422f01",
+      "patchedSha256": "8b3413d1d8deacda9d9648d55bb443ffe886316d1b3110e0c487aacf6b7f0134"
+    },
+    {
+      "path": "TO09_C.TOY",
+      "patch": "patches/TO09_C.TOY.xdelta",
+      "originalSize": 2306,
+      "patchedSize": 2859,
+      "originalSha256": "f0314ba9d727ce864fa1bd515438ee5a539df07ad0126fe4c2bb99404a43bd04",
+      "patchedSha256": "743586994e985e5e3b00e742b9804727e9a3b877244b8fc5285169e51ee01c4a"
+    },
+    {
+      "path": "TO09_D.TOY",
+      "patch": "patches/TO09_D.TOY.xdelta",
+      "originalSize": 25376,
+      "patchedSize": 29541,
+      "originalSha256": "d56a7bd83bbcff24f5b22bf5a691a5fc44983acfc3e234e3b802211b761caa90",
+      "patchedSha256": "66aca8c28411c8caddd6ecd00f4178b897541398fb51fac4d11a7b211d542408"
+    },
+    {
+      "path": "TO0A_C.TOY",
+      "patch": "patches/TO0A_C.TOY.xdelta",
+      "originalSize": 4121,
+      "patchedSize": 4140,
+      "originalSha256": "ba7ba22761e6e4d20dded261c94bda97463cec468246badefd47c3ce74c20b28",
+      "patchedSha256": "cf9f0e80c0b380b74783e901e2ec066fa1a0f121a6a22e870f1b3777f1b854ee"
+    },
+    {
+      "path": "TO0A_D.TOY",
+      "patch": "patches/TO0A_D.TOY.xdelta",
+      "originalSize": 21223,
+      "patchedSize": 23190,
+      "originalSha256": "2b77fcf03098779b85e9cbfdec954f29eed0a90e2bf67f6d8379d65342c744bf",
+      "patchedSha256": "f96f12ee29281ad61597f627300b06b409683d72186f9b5397634b7081bbd1d5"
+    },
+    {
+      "path": "TO0B_C.TOY",
+      "patch": "patches/TO0B_C.TOY.xdelta",
+      "originalSize": 2898,
+      "patchedSize": 4081,
+      "originalSha256": "eb7deabf70a891af5d35a90e3ae48237994beb605d63abd736688fd720a3481b",
+      "patchedSha256": "891a5b119bd4f7d0e068e05245b9addc68f609bcc725134711bf353bffea97a3"
+    },
+    {
+      "path": "TO0B_D.TOY",
+      "patch": "patches/TO0B_D.TOY.xdelta",
+      "originalSize": 28731,
+      "patchedSize": 32917,
+      "originalSha256": "7ac17075bcf7f02cb606e7a9cd689d4fca6982202c23683c5bc392da505cc25b",
+      "patchedSha256": "1a1d56830b9bc5f08ecc1783365265f0e5fe28674ca21b97fdcf0ae15bd80fb0"
+    },
+    {
+      "path": "VG2ED.EXE",
+      "patch": "patches/VG2ED.EXE.xdelta",
+      "originalSize": 14536,
+      "patchedSize": 14536,
+      "originalSha256": "3f270c2975e9ba7c7d8f77567071e9b48c95118d15912ab654b54f97be07387e",
+      "patchedSha256": "84b930c029376f8529317cd59bb9d0163f4c66d1a9dc3539d96bede8cdf3c228"
+    },
+    {
+      "path": "VG2OP.EXE",
+      "patch": "patches/VG2OP.EXE.xdelta",
+      "originalSize": 27578,
+      "patchedSize": 27578,
+      "originalSha256": "223a1dae7bde624f51bc02c42eed31eee543c8fdfa44e995ef2285505be68ce9",
+      "patchedSha256": "3dad737036bac6b2554b9b84ea3d9c55b7089e33bbf09e468215031a0ef15822"
+    },
+    {
+      "path": "VG2TI.HEM",
+      "patch": "patches/VG2TI.HEM.xdelta",
+      "originalSize": 23824,
+      "patchedSize": 23969,
+      "originalSha256": "721b4906436b1d4e35553af0ab5d2d7f4f0306645c809a4d90213b6d6e8b2cae",
+      "patchedSha256": "1c6cbbff978f69fde1538b78e28410bb93c40627867c78c38a31e4d97024ef3c"
+    },
+    {
+      "path": "VG_CS.EXE",
+      "patch": "patches/VG_CS.EXE.xdelta",
+      "originalSize": 48714,
+      "patchedSize": 48714,
+      "originalSha256": "8f093825b7b3354efb09a9d6fde26c394b6a0327c79950f2663fcbc33a9a8814",
+      "patchedSha256": "11c2858aea8ffdd3a9038e24d738136f5daf0108d33e32ca09f2795417496d5a"
+    },
+    {
+      "path": "VG_KAO.EXE",
+      "patch": "patches/VG_KAO.EXE.xdelta",
+      "originalSize": 109856,
+      "patchedSize": 109856,
+      "originalSha256": "116cb64fb29378f40d113bfc39fee1ba03cb82cd25afcf6abf6fee9965b5bed7",
+      "patchedSha256": "44e9cc5b36ea6e4277228df03d58209ad564ed48626875950b7c7ba6c51b97e1"
+    },
+    {
+      "path": "VG_MENU.EXE",
+      "patch": "patches/VG_MENU.EXE.xdelta",
+      "originalSize": 36184,
+      "patchedSize": 36184,
+      "originalSha256": "dd7dd932ea72d20e259c4156a63a86f0ffdac839134b518522051b49c66d96dd",
+      "patchedSha256": "d4932be8070bc8e78acd6cd77334c99377c1893b6287e5cd20121e2fb17e35b8"
+    },
+    {
+      "path": "VG_VS.EXE",
+      "patch": "patches/VG_VS.EXE.xdelta",
+      "originalSize": 171186,
+      "patchedSize": 171186,
+      "originalSha256": "b3b871f8439b1262c58d98f7ff2c3774a3f59e9f15c033fe01da5a184821339f",
+      "patchedSha256": "b6453505bb991b907aec06ab9eeef3ad4aee2a7c3635a90f5d311437d7aea4cb"
+    }
+  ]
+}
