@@ -1,8 +1,8 @@
 {
   "format": "folder-patch-v1",
   "game": "프로제니터",
-  "patchVersion": "2026.08.04",
-  "createdAt": "2026-08-14T16:38:03.415Z",
+  "patchVersion": "2026.12.14",
+  "createdAt": "2026-12-14T00:00:00+09:00",
   "sharedAssets": [
     {
       "id": "bisco-font",
@@ -39,7 +39,7 @@
       "originalSize": 273047,
       "patchedSize": 273047,
       "originalSha256": "298b16364a81d018b666aa5fbc499279a4fd86f81786425419b551517514e860",
-      "patchedSha256": "97b521e02780135d46ca15b08ccb837320a35e49c38c16e51900fccf5a5555fc"
+      "patchedSha256": "84b72a32eb4ba12113274f98fcb6e2d56d929948e5f8ded66a620d3ebf00a02e"
     },
     {
       "path": "MENU.DAT",
@@ -55,7 +55,7 @@
       "originalSize": 75725,
       "patchedSize": 75725,
       "originalSha256": "37914b4296c756f089cc997cedfb2d2e8d426d00e954a93c1e3b72d985e2cb8a",
-      "patchedSha256": "c9e0265d77458d868cc5757afa0c9561bae392d03832a0505db32fec8187c07a"
+      "patchedSha256": "5530e1663402afbde08aa81fce03f37b2886988e1d9a26f281a20e8671465b33"
     },
     {
       "path": "NAME.BMD",

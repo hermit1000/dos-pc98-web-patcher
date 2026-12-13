@@ -463,13 +463,16 @@ async function initializeDetail() {
         assets.some((asset) => asset.type === 'game-font') ? '_font-options 폴더의 FNT는 게임용 선택 글꼴입니다. 사용할 파일을 JIS.FNT로 이름을 바꾸어 게임 폴더에 덮어쓰세요.' : ''
       ].filter(Boolean).join('\r\n');
       const placementGuide = game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
-      const guide = new TextEncoder().encode(`${game.title} 한국어 패치 ${manifest.patchVersion}\r\n\r\n[상업적 이용 금지]\r\n본 한글 패치와 이를 적용한 결과물을 판매, 유료 배포하거나 영리 목적으로 이용하지 마십시오.\r\n이를 위반하여 발생하는 법적·금전적 책임은 이용자 본인에게 있습니다.\r\n\r\n${placementGuide}${fontGuide ? `\r\n${fontGuide}` : ''}\r\n`);
+      const versionGuide = '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
+      const versionRecord = new TextEncoder().encode(`게임: ${game.title}\r\n한글 패치 버전: ${manifest.patchVersion}\r\n`);
+      zipEntries.push({ name: 'KPATCH.TXT', data: versionRecord });
+      const guide = new TextEncoder().encode(`${game.title} 한국어 패치 ${manifest.patchVersion}\r\n\r\n[상업적 이용 금지]\r\n본 한글 패치와 이를 적용한 결과물을 판매, 유료 배포하거나 영리 목적으로 이용하지 마십시오.\r\n이를 위반하여 발생하는 법적·금전적 책임은 이용자 본인에게 있습니다.\r\n\r\n${placementGuide}\r\n${versionGuide}${fontGuide ? `\r\n${fontGuide}` : ''}\r\n`);
       zipEntries.push({ name: 'PATCH-README.txt', data: guide });
       updateProgress(total, total, 'ZIP 생성 완료');
       const zip = window.SimpleZip.createZip(zipEntries);
       lastZip = zip;
       downloadBytes(zip, `${game.id}-${manifest.patchVersion}.zip`, 'application/zip');
-      setResult('패치 완료', `${ready.length}개 파일 · 공용 폰트 포함`, '검증된 결과 ZIP 다운로드를 시작했습니다. 원본을 백업한 뒤 압축을 해제해 주세요.');
+      setResult('패치 완료', `${ready.length}개 파일 · 공용 폰트 포함`, `검증된 결과 ZIP 다운로드를 시작했습니다. 원본을 백업한 뒤 압축을 해제해 주세요. ${versionGuide}`);
       patchButton.textContent = 'ZIP 다시 다운로드';
       patchButton.disabled = false;
     } catch (error) {
