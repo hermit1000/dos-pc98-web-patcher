@@ -1,0 +1,75 @@
+{
+  "id": "nobunaga-5-haouden-pc98",
+  "title": "노부나가의 야망 5 - 패왕전",
+  "koreanTitle": "노부나가의 야망 5 - 패왕전",
+  "originalTitle": "信長の野望 ～ 覇王伝",
+  "englishTitle": "Nobunaga no Yabou - Haouden",
+  "developer": "Koei",
+  "platform": "PC-98",
+  "genre": "전략",
+  "year": "1992",
+  "release": "1992-12-04",
+  "version": "2026.12.13",
+  "date": "2026.12.13",
+  "original": "일본어 HD",
+  "status": "배포 중",
+  "files": 18,
+  "description": "PC-98용 노부나가의 야망 5 - 패왕전 일반판 한글 패치입니다.",
+  "story": "PK판 한글화 자료를 활용해 일반판을 한글화했습니다. 원본에 없는 PK판의 추가 요소는 포함되지 않습니다. 인명과 지명을 정상적으로 표시하려면 함께 제공되는 전용 nobu5-BISCO 폰트를 사용하세요.",
+  "verifiedOriginals": [
+    {
+      "label": "Koei/Nobunaga no Yabou - Haouden/Nobunaga no Yabou - Haouden [HD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "games/nobunaga-5-haouden-pc98/images/cover.png",
+      "alt": "PC-98 노부나가의 야망 5 패왕전 한글 화면 1",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/nobunaga-5-haouden-pc98/images/screen-2.png",
+      "alt": "PC-98 노부나가의 야망 5 패왕전 한글 화면 2",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/nobunaga-5-haouden-pc98/images/screen-3.png",
+      "alt": "PC-98 노부나가의 야망 5 패왕전 한글 화면 3",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/nobunaga-5-haouden-pc98/images/screen-4.png",
+      "alt": "PC-98 노부나가의 야망 5 패왕전 한글 화면 4",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/nobunaga-5-haouden-pc98/images/screen-5.png",
+      "alt": "PC-98 노부나가의 야망 5 패왕전 한글 화면 5",
+      "caption": "한글화된 게임 화면"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026.12.13",
+      "version": "초기판",
+      "note": "노부나가의 야망 5 - 패왕전 PC-98 일반판 한글 패치 공개"
+    }
+  ],
+  "credits": [
+    {
+      "role": "한글화",
+      "name": "천수도인"
+    }
+  ],
+  "references": [
+    {
+      "type": "legacy-post",
+      "url": "https://cafe.naver.com/koeimod/1013"
+    }
+  ],
+  "palette": "amber",
+  "mark": "V",
+  "cover": "games/nobunaga-5-haouden-pc98/images/cover.png",
+  "package": "packages/nobunaga-5-haouden-pc98/manifest.json"
+}

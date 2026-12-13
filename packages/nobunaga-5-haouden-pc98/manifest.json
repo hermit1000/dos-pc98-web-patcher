@@ -1,0 +1,165 @@
+{
+  "format": "folder-patch-v1",
+  "game": "노부나가의 야망 5 - 패왕전",
+  "patchVersion": "2026.12.13",
+  "createdAt": "2026-12-13T00:00:00+09:00",
+  "sharedAssets": [
+    {
+      "id": "nobunaga-5-bisco-font",
+      "type": "emulator-font",
+      "name": "nobu5-BISCO",
+      "source": "assets/fonts/source/nobu5-BISCO.bmp",
+      "fileName": "nobu5-BISCO.bmp",
+      "outputPath": "_emulator-font/nobu5-BISCO.bmp",
+      "size": 524350,
+      "sha256": "3fa7678763a9e269752cc3a99079c6e0e5af8bfb63305f8e9cdc751d758d4356",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "END.DAT",
+      "patch": "patches/END.DAT.xdelta",
+      "originalSize": 754176,
+      "patchedSize": 754176,
+      "originalSha256": "f8652f4bf9226a9838bccbfe2fca15d26f414c24770aaeb448c43d88ce53373d",
+      "patchedSha256": "f97d02c1d59a13893b423a49d36d89d7beb3e9c2b0326ffb73b14a4725db37f6"
+    },
+    {
+      "path": "END.EXE",
+      "patch": "patches/END.EXE.xdelta",
+      "originalSize": 86465,
+      "patchedSize": 86465,
+      "originalSha256": "02c730a1f7fb46b12266caeb565c61b60e47fbcba9bbc731bad6a5b98601634f",
+      "patchedSha256": "9d472a1333813148e7084aeb68cac2a3ce3eeeb8da4fe296428273eba8f88a14"
+    },
+    {
+      "path": "GRAPH.NB5",
+      "patch": "patches/GRAPH.NB5.xdelta",
+      "originalSize": 16850,
+      "patchedSize": 16850,
+      "originalSha256": "2a7fb355b69bd70548e51281aa3cc1a1ff8c91a84d99d6598ea8796a11209584",
+      "patchedSha256": "b224dbc54f20f53621550777db66b6f9635d253d37e6624240361161125135a5"
+    },
+    {
+      "path": "KAN.NB5",
+      "patch": "patches/KAN.NB5.xdelta",
+      "originalSize": 4261,
+      "patchedSize": 4261,
+      "originalSha256": "87bfce80d9b2eb792fd3f2abc42a0fd6852e53fa36bf4ce3ea299279ac920821",
+      "patchedSha256": "cfd96ebd8e40a41ee55e4a79b896400b96c91bb3d7e59510dcd64b508a46d97c"
+    },
+    {
+      "path": "KOEI.DAT",
+      "patch": "patches/KOEI.DAT.xdelta",
+      "originalSize": 8704,
+      "patchedSize": 8704,
+      "originalSha256": "300037aef15c508fa0d0061be55e0c75cd2b4c7ef304301f035d6264d6208f74",
+      "patchedSha256": "b253ddeec18a9fb5ff07df6cdf8d9fe52e3f9205f0b48fd3f14b3aa6527eebe1"
+    },
+    {
+      "path": "M_CHIKEI.NB5",
+      "patch": "patches/M_CHIKEI.NB5.xdelta",
+      "originalSize": 45920,
+      "patchedSize": 45920,
+      "originalSha256": "e5f0c2db916635cc36fbf7305918efe2ee3e30a4be79ac8e5ce3d5ce9d170461",
+      "patchedSha256": "1f4b868f8da77a58702d375a91fdacce3d922cbc4bbccbf1a1e1cb33213b0cd9"
+    },
+    {
+      "path": "MAIN.EXE",
+      "patch": "patches/MAIN.EXE.xdelta",
+      "originalSize": 385905,
+      "patchedSize": 391229,
+      "originalSha256": "f274151a1fd25091bfabaf4fbc791ddd18cc16a08df5d6a538215fe48b75b7ab",
+      "patchedSha256": "84329d347dad7a0af8d575f703d07119b4882df3a3fa3f73cde6b644e5c6131a"
+    },
+    {
+      "path": "OPEN.DAT",
+      "patch": "patches/OPEN.DAT.xdelta",
+      "originalSize": 594944,
+      "patchedSize": 594944,
+      "originalSha256": "c1c455974dc25e31c1102422cb6321e931bab2779ad5291effc13905824d9e81",
+      "patchedSha256": "6b27ee2118bc9bb87a5cd8811224003cde028e5d4f57afc430ed3815001dc433"
+    },
+    {
+      "path": "OPEN.EXE",
+      "patch": "patches/OPEN.EXE.xdelta",
+      "originalSize": 88335,
+      "patchedSize": 88335,
+      "originalSha256": "5fa9ebe430b1a2cdb29b291160bff5f97e99a81b8b358eb7fb03f607af0ca6b3",
+      "patchedSha256": "73215cd2fa2426c8abe4cd623037298e48134423fa98e7ffc0d3103dcbca2046"
+    },
+    {
+      "path": "PACK.NB5",
+      "patch": "patches/PACK.NB5.xdelta",
+      "originalSize": 228864,
+      "patchedSize": 228864,
+      "originalSha256": "a5bae06ff51127feb438f563121dd33f1202740243847d081d3b1fc99f725b74",
+      "patchedSha256": "d7795b3d9399dc60c3a34b9a2558491d254df44fcb9379f9e28c46596c223997"
+    },
+    {
+      "path": "S1T.NB5",
+      "patch": "patches/S1T.NB5.xdelta",
+      "originalSize": 8550,
+      "patchedSize": 8550,
+      "originalSha256": "0dfe5324089a6f524d756a3c08134038ae97b36e3cb72dbe48bc7c8f132cc324",
+      "patchedSha256": "2727af9395adb5d1f97b509d37ac12551b1f3aa1cc45c76499fd3900b07c2d26"
+    },
+    {
+      "path": "S2T.NB5",
+      "patch": "patches/S2T.NB5.xdelta",
+      "originalSize": 4020,
+      "patchedSize": 4020,
+      "originalSha256": "7b0ea26375b1fe2a29b1bc2a6a8cc31a05f60dded8ec7de6b3f3f76a3323f274",
+      "patchedSha256": "7f2da5d353bb82153499108c59baa1d6776ef241dae2b45b9cf9f9cc36f5f1e0"
+    },
+    {
+      "path": "S3T.NB5",
+      "patch": "patches/S3T.NB5.xdelta",
+      "originalSize": 1800,
+      "patchedSize": 1800,
+      "originalSha256": "bf27063e245abe35a9b1b10f68da81e575c8d5c8ba83a2e7161cbcf17730a5f2",
+      "patchedSha256": "fd1fef9de4548bc6b64a99f86016e2967a5d77d70b13c6f0eafc8c2e60ea9fc3"
+    },
+    {
+      "path": "SN1.NB5",
+      "patch": "patches/SN1.NB5.xdelta",
+      "originalSize": 28940,
+      "patchedSize": 28940,
+      "originalSha256": "d88480ded3e944696d6b7df7535c9ae57f03411b9fdc9054820dcd38a587c65f",
+      "patchedSha256": "65433f3fcad9b81067c639d70c7aff724d651591e98a831281c45f658f9b3688"
+    },
+    {
+      "path": "SN2.NB5",
+      "patch": "patches/SN2.NB5.xdelta",
+      "originalSize": 28940,
+      "patchedSize": 28940,
+      "originalSha256": "56b7a8a335abc0f28f577fabcc0327ab6a0eb751fe0676b64cf290064a3f4a8d",
+      "patchedSha256": "ca172e8b3bdbb5e158b1c37686b6f3e9ab8188ea61ac07662fb77b90bc1b63c6"
+    },
+    {
+      "path": "SN3.NB5",
+      "patch": "patches/SN3.NB5.xdelta",
+      "originalSize": 28940,
+      "patchedSize": 28940,
+      "originalSha256": "3f8ac2b9566e835f9f865bc78fc06a1ce1be3c160f2e499acf86f24ca90ad24b",
+      "patchedSha256": "03117c8f3bdd46b2d452ab908543ea7973eefb3f567429131c32500b877badf1"
+    },
+    {
+      "path": "STR1.NB5",
+      "patch": "patches/STR1.NB5.xdelta",
+      "originalSize": 12853,
+      "patchedSize": 12853,
+      "originalSha256": "3947f90c28ed008fe5ad3e2121e83de6a13313943e32aacfe93efcda5e1bae04",
+      "patchedSha256": "45b72c580f2781d1632f025425d687c97f5ede0790191c9fd179bb74e61ba205"
+    },
+    {
+      "path": "STR2.NB5",
+      "patch": "patches/STR2.NB5.xdelta",
+      "originalSize": 22080,
+      "patchedSize": 22080,
+      "originalSha256": "9035c3e62129f9afe7d8531b53fd80314141d5a39edb00c3a1bfdd75354bcc3f",
+      "patchedSha256": "17098f758f4a1ae62e52fea65bd3fa796cf7de850f5557f8bcbf07ea7cfb87f9"
+    }
+  ]
+}
