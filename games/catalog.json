@@ -808,5 +808,23 @@
     "mark": "V",
     "cover": "games/nobunaga-5-haouden-pc98/images/cover.png",
     "data": "games/nobunaga-5-haouden-pc98/game.json"
+  },
+  {
+    "id": "briganty-pc98",
+    "title": "브리간티 - 어둠의 뿌리",
+    "originalTitle": "ブリガンティ ~ The roots of darkness",
+    "englishTitle": "Briganty - The root of darkness",
+    "developer": "Giga",
+    "platform": "PC-98",
+    "genre": "액션 RPG",
+    "year": "1995",
+    "release": "1995-10-27",
+    "version": "2026.12.18",
+    "date": "2026.12.18",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "B",
+    "cover": "games/briganty-pc98/images/cover.png",
+    "data": "games/briganty-pc98/game.json"
   }
 ]

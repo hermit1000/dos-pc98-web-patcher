@@ -1,0 +1,75 @@
+{
+  "id": "briganty-pc98",
+  "title": "브리간티 - 어둠의 뿌리",
+  "koreanTitle": "브리간티 - 어둠의 뿌리",
+  "originalTitle": "ブリガンティ ~ The roots of darkness",
+  "englishTitle": "Briganty - The root of darkness",
+  "developer": "Giga",
+  "platform": "PC-98",
+  "genre": "액션 RPG",
+  "year": "1995",
+  "release": "1995-10-27",
+  "version": "2026.12.18",
+  "date": "2026.12.18",
+  "original": "일본어 HD",
+  "status": "배포 중",
+  "files": 63,
+  "description": "PC-98용 브리간티 - 어둠의 뿌리 한글 패치입니다.",
+  "story": "게임의 대사와 화면 문구를 한글화했습니다. 한글 표시를 위해 함께 제공되는 PC-98 공용 폰트를 사용하세요.",
+  "verifiedOriginals": [
+    {
+      "label": "Giga/Briganty/Briganty [HD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "games/briganty-pc98/images/cover.png",
+      "alt": "PC-98 브리간티 - 어둠의 뿌리 한글 화면 1",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/briganty-pc98/images/screen-2.png",
+      "alt": "PC-98 브리간티 - 어둠의 뿌리 한글 화면 2",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/briganty-pc98/images/screen-3.png",
+      "alt": "PC-98 브리간티 - 어둠의 뿌리 한글 화면 3",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/briganty-pc98/images/screen-4.png",
+      "alt": "PC-98 브리간티 - 어둠의 뿌리 한글 화면 4",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/briganty-pc98/images/screen-5.png",
+      "alt": "PC-98 브리간티 - 어둠의 뿌리 한글 화면 5",
+      "caption": "한글화된 게임 화면"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026.12.18",
+      "version": "초기판",
+      "note": "브리간티 PC-98 한글 패치 공개"
+    }
+  ],
+  "credits": [
+    {
+      "role": "한글화",
+      "name": "천수도인"
+    }
+  ],
+  "references": [
+    {
+      "type": "legacy-post",
+      "url": "https://cafe.naver.com/koeimod/1016"
+    }
+  ],
+  "palette": "navy",
+  "mark": "B",
+  "cover": "games/briganty-pc98/images/cover.png",
+  "package": "packages/briganty-pc98/manifest.json"
+}
