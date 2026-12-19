@@ -826,5 +826,23 @@
     "mark": "B",
     "cover": "games/briganty-pc98/images/cover.png",
     "data": "games/briganty-pc98/game.json"
+  },
+  {
+    "id": "votoms-the-real-battle-pc98",
+    "title": "장갑기병 보톰즈 - The Real Battle",
+    "originalTitle": "装甲騎兵ボトムズ リアルバトル",
+    "englishTitle": "Armored Trooper Votoms - The Real Battle",
+    "developer": "Family Soft",
+    "platform": "PC-98",
+    "genre": "시뮬레이션",
+    "year": "1996",
+    "release": "1996-11-22",
+    "version": "2026.12.19",
+    "date": "2026.12.19",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "V",
+    "cover": "games/votoms-the-real-battle-pc98/images/cover.png",
+    "data": "games/votoms-the-real-battle-pc98/game.json"
   }
 ]
