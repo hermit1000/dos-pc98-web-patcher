@@ -1,0 +1,75 @@
+{
+  "id": "mobile-suit-gundam-0083-pc98",
+  "title": "기동전사 건담 0083 스타더스트 오퍼레이션",
+  "koreanTitle": "기동전사 건담 0083 스타더스트 오퍼레이션",
+  "originalTitle": "機動戦士ガンダム0083 スターダストオペレーション",
+  "englishTitle": "Mobile Suit Gundam 0083 Stardust Operation",
+  "developer": "Family Soft",
+  "platform": "PC-98",
+  "genre": "전략",
+  "year": "1996",
+  "release": "1996-12-20",
+  "version": "2026.12.20",
+  "date": "2026.12.20",
+  "original": "일본어 HD",
+  "status": "배포 중",
+  "files": 48,
+  "description": "PC-98용 기동전사 건담 0083 스타더스트 오퍼레이션 한글 패치입니다.",
+  "story": "게임의 대사와 화면 문구를 한글화했습니다. 한글 표시를 위해 함께 제공되는 PC-98 공용 폰트를 사용하세요.",
+  "verifiedOriginals": [
+    {
+      "label": "Family Soft/Mobile Suit Gundam 0083 - Stardust Operation/Mobile Suit Gundam 0083 - Stardust Operation [HD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "games/mobile-suit-gundam-0083-pc98/images/cover.png",
+      "alt": "PC-98 기동전사 건담 0083 스타더스트 오퍼레이션 한글 화면 1",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/mobile-suit-gundam-0083-pc98/images/screen-2.png",
+      "alt": "PC-98 기동전사 건담 0083 스타더스트 오퍼레이션 한글 화면 2",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/mobile-suit-gundam-0083-pc98/images/screen-3.png",
+      "alt": "PC-98 기동전사 건담 0083 스타더스트 오퍼레이션 한글 화면 3",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/mobile-suit-gundam-0083-pc98/images/screen-4.png",
+      "alt": "PC-98 기동전사 건담 0083 스타더스트 오퍼레이션 한글 화면 4",
+      "caption": "한글화된 게임 화면"
+    },
+    {
+      "src": "games/mobile-suit-gundam-0083-pc98/images/screen-5.png",
+      "alt": "PC-98 기동전사 건담 0083 스타더스트 오퍼레이션 한글 화면 5",
+      "caption": "한글화된 게임 화면"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026.12.20",
+      "version": "초기판",
+      "note": "기동전사 건담 0083 PC-98 한글 패치 공개"
+    }
+  ],
+  "credits": [
+    {
+      "role": "한글화",
+      "name": "천수도인"
+    }
+  ],
+  "references": [
+    {
+      "type": "legacy-post",
+      "url": "https://cafe.naver.com/koeimod/1022"
+    }
+  ],
+  "palette": "navy",
+  "mark": "0083",
+  "cover": "games/mobile-suit-gundam-0083-pc98/images/cover.png",
+  "package": "packages/mobile-suit-gundam-0083-pc98/manifest.json"
+}

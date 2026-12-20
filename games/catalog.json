@@ -844,5 +844,23 @@
     "mark": "V",
     "cover": "games/votoms-the-real-battle-pc98/images/cover.png",
     "data": "games/votoms-the-real-battle-pc98/game.json"
+  },
+  {
+    "id": "mobile-suit-gundam-0083-pc98",
+    "title": "기동전사 건담 0083 스타더스트 오퍼레이션",
+    "originalTitle": "機動戦士ガンダム0083 スターダストオペレーション",
+    "englishTitle": "Mobile Suit Gundam 0083 Stardust Operation",
+    "developer": "Family Soft",
+    "platform": "PC-98",
+    "genre": "전략",
+    "year": "1996",
+    "release": "1996-12-20",
+    "version": "2026.12.20",
+    "date": "2026.12.20",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "0083",
+    "cover": "games/mobile-suit-gundam-0083-pc98/images/cover.png",
+    "data": "games/mobile-suit-gundam-0083-pc98/game.json"
   }
 ]
