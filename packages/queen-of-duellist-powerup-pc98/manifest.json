@@ -1,0 +1,85 @@
+{
+  "format": "folder-patch-v1",
+  "game": "퀸 오브 듀얼 리스트 (파워업)",
+  "patchVersion": "2026.12.22",
+  "createdAt": "2026-12-21T20:40:47.114Z",
+  "targets": [
+    {
+      "path": "D_M_OP1.PX",
+      "patch": "patches/D_M_OP1.PX.xdelta",
+      "originalSize": 14563,
+      "patchedSize": 13350,
+      "originalSha256": "cfce68450e1d9a8dbfc875363d3c624ce38fad148303c194c2021fd5d6c457a1",
+      "patchedSha256": "5eed0bdea88342b8b192d557a6f196d04f848bc6f263891c7c8e167073f7dbc1"
+    },
+    {
+      "path": "D_N_OP1.PX",
+      "patch": "patches/D_N_OP1.PX.xdelta",
+      "originalSize": 11343,
+      "patchedSize": 10042,
+      "originalSha256": "1387d32ccd474a6eec83a8bb23033381b528ac83c82b42eeb875c608f3eb3116",
+      "patchedSha256": "9a5394be6200bc2217cad8f70979284147a66f27f9fccb8eecf1f10fbb5e6ed2"
+    },
+    {
+      "path": "D_O_OP1.PX",
+      "patch": "patches/D_O_OP1.PX.xdelta",
+      "originalSize": 9517,
+      "patchedSize": 8266,
+      "originalSha256": "f2652e5a6ccdaab6315cde35e9620daac27200759cb4f49c5843182e8d3618d2",
+      "patchedSha256": "a93ba25794cc93b34e85d4b8e247ebe64455a00089f64656ba55f662b0d4e0f2"
+    },
+    {
+      "path": "D_R_OP1.PX",
+      "patch": "patches/D_R_OP1.PX.xdelta",
+      "originalSize": 8428,
+      "patchedSize": 7968,
+      "originalSha256": "ffa5e33843a6cedbc88330081f5004f10f12bf0b1b545c91fcec7eb7cc880487",
+      "patchedSha256": "51528a753b973bcd339a194335526f8fcd9a451af7a7fd37c64b3861b4882a7b"
+    },
+    {
+      "path": "D_U_B_S.PX",
+      "patch": "patches/D_U_B_S.PX.xdelta",
+      "originalSize": 9189,
+      "patchedSize": 9730,
+      "originalSha256": "a6565f64a3ff8727b5de77a39424e975c5f7d4b2f51e3f86f4077bd7e4271693",
+      "patchedSha256": "f4f2c1bb28c095fc58f80391bd146be84a587af50fc9cc86613b1afb3a5aef5a"
+    },
+    {
+      "path": "D_U_OP1.PX",
+      "patch": "patches/D_U_OP1.PX.xdelta",
+      "originalSize": 15004,
+      "patchedSize": 14098,
+      "originalSha256": "a688202e91c8734d047195a1458ce0be3007b31acf4789efa5cc762a85a1d132",
+      "patchedSha256": "24ba60162874be92a95bb6fbb9bd8a61e638b9f6b9c407b756e526830097def9"
+    },
+    {
+      "path": "D_Z_OP1.PX",
+      "patch": "patches/D_Z_OP1.PX.xdelta",
+      "originalSize": 12148,
+      "patchedSize": 11298,
+      "originalSha256": "2f95a88ce1372d6718aa54f99cc5f0c388aa6707177c13425d6590cf122ea1d5",
+      "patchedSha256": "1ac146208fcce1cbc655a3308f5302a2677e8a708d9e2ac7f05c9c4f5df9dd44"
+    },
+    {
+      "path": "DUEL.EXE",
+      "patch": "patches/DUEL.EXE.xdelta",
+      "originalSize": 42142,
+      "patchedSize": 42142,
+      "originalSha256": "d9cbc6c36a8acba20c9b54f9e9b157df80188552a24c0eef1f861dff48411e89",
+      "patchedSha256": "ac5d2fcbad270660b466c997087f6b7e123dc35c59cb8a9a2232627ede565e18"
+    }
+  ],
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ]
+}

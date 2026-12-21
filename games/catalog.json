@@ -862,5 +862,23 @@
     "mark": "0083",
     "cover": "games/mobile-suit-gundam-0083-pc98/images/cover.png",
     "data": "games/mobile-suit-gundam-0083-pc98/game.json"
+  },
+  {
+    "id": "queen-of-duellist-powerup-pc98",
+    "title": "퀸 오브 듀얼 리스트 (파워업)",
+    "originalTitle": "クィーン オブ デュエリスト パワーアップディスク",
+    "englishTitle": "The Queen of Duellist Power Up Disk",
+    "developer": "Agumix",
+    "platform": "PC-98",
+    "genre": "대전",
+    "year": "1993",
+    "release": "1993-03-26",
+    "version": "2026.12.22",
+    "date": "2026.12.22",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "QD",
+    "cover": "games/queen-of-duellist-powerup-pc98/images/cover.png",
+    "data": "games/queen-of-duellist-powerup-pc98/game.json"
   }
 ]
