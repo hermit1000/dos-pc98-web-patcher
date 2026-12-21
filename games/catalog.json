@@ -880,5 +880,23 @@
     "mark": "QD",
     "cover": "games/queen-of-duellist-powerup-pc98/images/cover.png",
     "data": "games/queen-of-duellist-powerup-pc98/game.json"
+  },
+  {
+    "id": "queen-of-duellist-gaiden-alpha-pc98",
+    "title": "퀸 오브 듀얼 리스트 외전 (알파)",
+    "originalTitle": "クィーン オブ デュエリスト外伝α",
+    "englishTitle": "The Queen of Duellist Gaiden Alpha",
+    "developer": "Agumix",
+    "platform": "PC-98",
+    "genre": "대전",
+    "year": "1994",
+    "release": "1994-01-29",
+    "version": "2026.12.22",
+    "date": "2026.12.22",
+    "status": "배포 중",
+    "palette": "navy",
+    "mark": "Qα",
+    "cover": "games/queen-of-duellist-gaiden-alpha-pc98/images/cover.png",
+    "data": "games/queen-of-duellist-gaiden-alpha-pc98/game.json"
   }
 ]

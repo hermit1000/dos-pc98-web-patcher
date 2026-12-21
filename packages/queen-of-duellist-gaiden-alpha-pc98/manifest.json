@@ -1,0 +1,128 @@
+{
+  "format": "folder-patch-v1",
+  "game": "퀸 오브 듀얼 리스트 외전 (알파)",
+  "patchVersion": "2026.12.22",
+  "createdAt": "2026-12-21T20:45:16.381Z",
+  "targets": [
+    {
+      "path": "DEMO.TXL",
+      "patch": "patches/DEMO.TXL.xdelta",
+      "originalSize": 2096,
+      "patchedSize": 2096,
+      "originalSha256": "457b440a24cc8ae583d174fb9c34e00e845286a2b3b22009803a980f4432b20d",
+      "patchedSha256": "560ad3bcd17f8a55644d339b985093533cb39dbee322c3e847b70d0a5fc40050"
+    },
+    {
+      "path": "DGA.EXE",
+      "patch": "patches/DGA.EXE.xdelta",
+      "originalSize": 50540,
+      "patchedSize": 50540,
+      "originalSha256": "892a5d40f32449450fb75d389bb38742bf6ce9ad40f6aa7164fb2ffacf8cd428",
+      "patchedSha256": "2f8c8f52d6e78d33ab67484b7cbf33d1b19c85db7b38daafd0f47db0b1ffe227"
+    },
+    {
+      "path": "DGLOGO1.BIN",
+      "patch": "patches/DGLOGO1.BIN.xdelta",
+      "originalSize": 4096,
+      "patchedSize": 4096,
+      "originalSha256": "053ea4df6638d1b5f500d2d22d12a01c932d8cb1761ed3f4b73198186abcc195",
+      "patchedSha256": "2b47b49316388d56bfd4c28bdc011b9709f362fd2d00f8bcdc0214f12f4597bb"
+    },
+    {
+      "path": "DM5_09_Z.PX",
+      "patch": "patches/DM5_09_Z.PX.xdelta",
+      "originalSize": 27339,
+      "patchedSize": 28932,
+      "originalSha256": "80cf42b8a611562c423313d938c3a9b6a30cb29d08a3153d1f70243383191e2c",
+      "patchedSha256": "b6113cd2889eaf636f57745aec2de247f108871b0f0a7a695537707fdec1a2f8"
+    },
+    {
+      "path": "DR5_09_Z.PX",
+      "patch": "patches/DR5_09_Z.PX.xdelta",
+      "originalSize": 19619,
+      "patchedSize": 20084,
+      "originalSha256": "b4e32b094567ac7943f67212f481a0d83d5c5e174e510155467b94b59b5014c4",
+      "patchedSha256": "7dc21b8f79ff30dfe192638f3b0d66a97a90cc30a83bb391d9e234bd99390d54"
+    },
+    {
+      "path": "DU5_09_Z.PX",
+      "patch": "patches/DU5_09_Z.PX.xdelta",
+      "originalSize": 26843,
+      "patchedSize": 28032,
+      "originalSha256": "8ad70eb7a11e9174c1593001374170b3b21bbaa04ebbddeec2fc323b0b635451",
+      "patchedSha256": "6427d2d3e13b3e6c51b3d35582e17bf11fc250ab68db40524a6d489ba4cd559f"
+    },
+    {
+      "path": "MSG.BIN",
+      "patch": "patches/MSG.BIN.xdelta",
+      "originalSize": 3249,
+      "patchedSize": 12389,
+      "originalSha256": "32a4377c9d4f56fc222ce277ef4b347376d192f74cecf3c2866e759bd1c37604",
+      "patchedSha256": "19383cc72f047a76173d608d605c6e431ccea9887eccce0564e90821836a80d4"
+    },
+    {
+      "path": "STAFF.TXT",
+      "patch": "patches/STAFF.TXT.xdelta",
+      "originalSize": 1317,
+      "patchedSize": 1317,
+      "originalSha256": "ac4a3d28ad9995499b8ad11bb183f2ead6f88796e0cd08497123ff36a7debe93",
+      "patchedSha256": "5bb234ee8005670eb9a47bcaa46fef4db16f8543d9b19a7b634b9505ce24b4d1"
+    },
+    {
+      "path": "STAMP.PX",
+      "patch": "patches/STAMP.PX.xdelta",
+      "originalSize": 947,
+      "patchedSize": 912,
+      "originalSha256": "7abd8711f810f6967d7b29a77f6847fae4d90a523dc947624b912db890843cfc",
+      "patchedSha256": "808f5deb0a554a15b8035b42657c319f2f5338640e4e0570f15f1a41e14644b4"
+    },
+    {
+      "path": "TITLE.PXL",
+      "patch": "patches/TITLE.PXL.xdelta",
+      "originalSize": 9296,
+      "patchedSize": 9616,
+      "originalSha256": "af58927e3451f1571440c4e3027d1c26310f6f009da9e0b871923443c2b7e1e5",
+      "patchedSha256": "c4b063b9e53d895647e19873468a8f9b8e51e3b1c55f4343575792a7a6993cf0"
+    },
+    {
+      "path": "VS3P.PX",
+      "patch": "patches/VS3P.PX.xdelta",
+      "originalSize": 22405,
+      "patchedSize": 23534,
+      "originalSha256": "af2ab0c0ed46617dfdaac0352c742bf3c4a194dae6cf1c736df138c979b04606",
+      "patchedSha256": "6a3de94a96f7bb60dc513b10a26fa3fef6fbbcfab6548e9715c5e9a76f646bf8"
+    },
+    {
+      "path": "WALL.PX",
+      "patch": "patches/WALL.PX.xdelta",
+      "originalSize": 437,
+      "patchedSize": 398,
+      "originalSha256": "c7a11652e16513264248cfc7f678d89bdb38584b01ae0dfea699750a37a60277",
+      "patchedSha256": "191c853a3a3401a807c9d03af0da911b37b91964ea44f1c6458c921ba3579ee4"
+    }
+  ],
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    },
+    {
+      "id": "translated-readme",
+      "type": "supplement",
+      "name": "README_A.DOC",
+      "source": "games/queen-of-duellist-gaiden-alpha-pc98/README_A.DOC",
+      "fileName": "README_A.DOC",
+      "outputPath": "README_A.DOC",
+      "size": 8074,
+      "sha256": "96f057cead66e55fd85541d726856e9404830764accc1f8f059a09b4d8ce054e",
+      "required": true
+    }
+  ]
+}
