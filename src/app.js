@@ -255,6 +255,38 @@ async function initializeDetail() {
   let selectionId = 0;
   let busy = false;
   const hdiInput = document.querySelector('#hdi-input');
+  const modes = game.patchModes || ['files', ...(game.platform === 'PC-98' ? ['hdi'] : []), ...(game.installRecipe ? ['image-install'] : [])];
+  document.querySelector('#existing-hdi-option').hidden = !modes.includes('hdi');
+  document.querySelector('#direct-file-option').hidden = !modes.includes('files');
+  const installInputs = [document.querySelector('#install-folder-input')];
+  let installRecipe;
+  if (game.installRecipe && modes.includes('image-install')) {
+    installRecipe = await loadJson(game.installRecipe);
+    document.querySelector('#install-description').textContent = installRecipe.description || `원본 이미지 또는 필요한 파일이 담긴 폴더를 선택하세요. 공통 DOS HDI 사본의 ${installRecipe.folder} 폴더에 설치하고 자동 실행을 설정합니다. 새 HDI와 폰트를 ZIP으로 제공합니다.`;
+    document.querySelector('#image-install-option').hidden = false;
+  }
+  let modeNumber = 0;
+  for (const id of ['image-install-option', 'existing-hdi-option', 'direct-file-option']) {
+    const section = document.querySelector(`#${id}`);
+    if (!section.hidden) {
+      const heading = section.querySelector('.patch-mode-title');
+      heading.textContent = `${++modeNumber}. ${heading.textContent}`;
+    }
+  }
+  for (const picker of installInputs) picker.addEventListener('change', () => {
+    showSelection(picker.files, false, true).catch(error => setResult('설치 원본 오류', game.title, error.message));
+  });
+  const installDropZone = document.querySelector('#install-drop-zone');
+  installDropZone.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); installInputs[0].click(); }
+  });
+  for (const name of ['dragenter', 'dragover', 'dragleave', 'drop']) installDropZone.addEventListener(name, event => {
+    event.preventDefault();
+    installDropZone.classList.toggle('dragging', name === 'dragenter' || name === 'dragover');
+    if (name === 'drop' && installRecipe && !busy) collectDroppedFiles(event.dataTransfer)
+      .then(files => showSelection(files, false, true))
+      .catch(error => setResult('설치 원본 오류', game.title, error.message));
+  });
 
   function setResult(label, summary, message) {
     document.querySelector('#result-label').textContent = label;
@@ -298,24 +330,33 @@ async function initializeDetail() {
       if (!response.ok) throw new Error(`manifest 다운로드 실패 (${response.status})`);
       manifest = validateManifest(await response.json());
       document.querySelector('#requirement-files').textContent = `${manifest.targets.length}개`;
-      input.disabled = false;
-      hdiInput.disabled = game.platform !== 'PC-98';
+      input.disabled = !modes.includes('files');
+      hdiInput.disabled = !modes.includes('hdi');
+      installInputs.forEach(picker => { picker.disabled = !installRecipe; });
     } catch (error) {
       input.disabled = true;
       setResult('패키지 오류', game.title, error.message);
     }
   }
 
-  async function showSelection(fileList, imageOnly = false) {
+  async function showSelection(fileList, imageOnly = false, installMode = false) {
     if (busy) return;
     const currentSelection = ++selectionId;
     selectedHdi = null;
     patchButton.disabled = true;
     lastZip = null;
+    if (!fileList.length || !manifest) return;
+    let hdi = null;
+    if (installMode) {
+      setResult('설치 원본 검사', game.title, '디스크를 확인하고 HDI 사본에 게임 파일을 설치하고 있습니다.');
+      hdi = await window.ImageInstall.prepare([...fileList], installRecipe, sha256);
+      if (currentSelection !== selectionId) return;
+      const image = hdi.image;
+      fileList = image.files.map(entry => ({ name: entry.name, size: entry.size, webkitRelativePath: `HDI/${entry.path}`, hdiEntry: entry, arrayBuffer: async () => image.read(entry).buffer }));
+    }
     if (imageOnly && fileList.length && !/\.hdi$/i.test(fileList[0].name)) {
       throw Error('지원하지 않는 이미지 형식입니다. PC-98 FAT12/16 HDI만 직접 패치할 수 있습니다. 게임 파일을 추출한 뒤 기존 폴더 선택 방식으로 패치해 주세요.');
     }
-    let hdi = null;
     window.HdiInput.validate(fileList, game.platform, manifest);
     if (fileList.length === 1 && /\.hdi$/i.test(fileList[0].name)) {
       if (!manifest) return;
@@ -496,6 +537,9 @@ async function initializeDetail() {
           ? asset.outputPath.split('/').pop() : asset.outputPath;
         if (zipEntries.some(entry => entry.name.toUpperCase() === outputPath.toUpperCase())) throw Error(`중복 결과 파일입니다: ${outputPath}`);
         zipEntries.push({ name: outputPath, data: bytes });
+        if (outputHdi && asset.type === 'supplement' && installRecipe) {
+          outputHdi.putFile(`${installRecipe.folder}/${asset.fileName}`, bytes);
+        }
         done += 1;
       }
       const assets = manifest.sharedAssets || [];
@@ -506,7 +550,7 @@ async function initializeDetail() {
         assets.some((asset) => asset.type === 'game-font') ? '_font-options 폴더의 FNT는 게임용 선택 글꼴입니다. 사용할 파일을 JIS.FNT로 이름을 바꾸어 게임 폴더에 덮어쓰세요.' : ''
       ].filter(Boolean).join('\r\n');
       const placementGuide = outputHdi ? 'ZIP의 새 HDI를 에뮬레이터에서 여세요. 원본 HDI는 보존되어 있습니다.' : game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
-      const versionGuide = outputHdi ? 'KPATCH.TXT는 HDI 내부의 패치 대상 폴더에 기록되어 있습니다.' : '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
+      const versionGuide = outputHdi ? `KPATCH.TXT는 HDI 내부의 패치 대상 폴더에 기록되어 있습니다.${installRecipe ? ` DOS에서 A:\\${installRecipe.launcher || 'DUEL.BAT'}를 실행할 수도 있습니다.` : ''}` : '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
       const versionRecord = new TextEncoder().encode(`게임: ${game.title}\r\n한글 패치 버전: ${manifest.patchVersion}\r\n`);
       if (outputHdi) {
         const parents = new Set();
@@ -539,8 +583,8 @@ async function initializeDetail() {
     } finally {
       worker.close();
       busy = false;
-      input.disabled = false;
-      hdiInput.disabled = game.platform !== 'PC-98';
+      input.disabled = !modes.includes('files');
+      hdiInput.disabled = !modes.includes('hdi');
     }
   });
   loadManifest();

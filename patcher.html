@@ -10,6 +10,7 @@
   <script src="src/file-match.js" defer></script>
   <script src="src/folder-selection.js" defer></script>
   <script src="src/hdi.js" defer></script>
+  <script src="src/image-install.js" defer></script>
   <script src="src/app.js" defer></script>
 </head>
 <body data-page="detail">
@@ -123,12 +124,24 @@
         </div>
         <div class="folder-picker">
           <section class="hdi-option" aria-labelledby="hdi-option-title">
-            <h3 id="hdi-option-title">1. HDI 패치 (HDI → HDI)</h3>
+            <section id="image-install-option" hidden>
+              <h3 class="patch-mode-title">디스크에서 HDI 설치·패치</h3>
+              <p id="install-description">원본 이미지 또는 필요한 파일이 담긴 폴더를 선택하세요. 확인된 파일을 공통 DOS HDI 사본에 설치하고, 자동 실행을 설정한 새 HDI와 폰트를 ZIP으로 제공합니다.</p>
+              <input id="install-folder-input" type="file" webkitdirectory multiple hidden disabled>
+              <label id="install-drop-zone" for="install-folder-input" tabindex="0">
+                <strong>설치 원본 파일·폴더 선택</strong>
+                <small>클릭해 폴더를 선택하거나, 이미지·추출된 원본 파일·폴더를 이곳에 끌어다 놓으세요.</small>
+              </label>
+            </section>
+            <div id="existing-hdi-option">
+            <h3 id="hdi-option-title" class="patch-mode-title">HDI 패치 (HDI → HDI)</h3>
             <p>단독 HDI인 경우만 해당합니다. 패치에 필요한 파일이 HDI 한 개 안에 모두 있어야 합니다.</p>
             <p>원본은 보존하고 새 HDI와 공용 폰트를 ZIP으로 제공합니다. PC-98 FAT12/16 HDI를 지원합니다.</p>
             <label>HDI 파일 선택 <input id="hdi-input" type="file" disabled></label>
+            </div>
           </section>
-          <h3>2. 직접 파일 패치 (게임 파일·D88 등)</h3>
+          <div id="direct-file-option">
+          <h3 class="patch-mode-title">직접 파일 패치 (게임 파일)</h3>
           <p>이 게임의 지원 원본과 대상 파일 안내를 확인한 뒤, 해당 파일이 담긴 폴더를 선택하거나 파일들을 아래에 끌어다 놓으세요.</p>
           <input id="folder-input" type="file" webkitdirectory multiple hidden>
           <label for="folder-input" id="drop-zone" tabindex="0">
@@ -137,6 +150,7 @@
             <small id="folder-help">클릭하거나 폴더를 이곳에 끌어다 놓으세요.</small>
             <span class="select-button">폴더 선택</span>
           </label>
+          </div>
           <div id="dummy-result" class="dummy-result" hidden aria-live="polite">
             <span id="result-label">검사 결과</span>
             <strong id="selected-summary"></strong>

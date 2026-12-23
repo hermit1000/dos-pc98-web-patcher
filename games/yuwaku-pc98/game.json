@@ -1,5 +1,7 @@
 {
   "id": "yuwaku-pc98",
+  "installRecipe": "packages/yuwaku-pc98/install.json",
+  "patchModes": ["image-install", "files"],
   "title": "유혹",
   "koreanTitle": "유혹",
   "originalTitle": "誘惑",

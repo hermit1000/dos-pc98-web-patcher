@@ -1,5 +1,7 @@
 {
   "id": "queen-of-duellist-gaiden-alpha-pc98",
+  "installRecipe": "packages/queen-of-duellist-gaiden-alpha-pc98/install.json",
+  "patchModes": ["image-install", "files"],
   "title": "퀸 오브 듀얼 리스트 외전 (알파)",
   "koreanTitle": "퀸 오브 듀얼 리스트 외전 (알파)",
   "originalTitle": "クィーン オブ デュエリスト外伝α",

@@ -22,6 +22,76 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 유혹 본편·OMAKE 이미지 설치
+
+유혹 페이지에서 본편 `Yuuwaku.hdi`와 `Yuuwaku (Omake disk).hdm` 또는
+`YUWAKU`·`OMAKE` 원본 파일이 담긴 폴더를 선택한다. 공통 HDI에 315개 파일을
+설치하고 본편·OMAKE의 58개 파일을 패치한다. 이 설치 방식은 두 폴더의 자료가
+모두 필요하며, 직접 파일 패치는 기존처럼 한 폴더만 선택해도 된다.
+
+기준 한글 HDI의 새 선택 메뉴는 `YUWAKU.BAT`에 보관하고 공통 `AUTOEXEC.BAT`의
+초기화 후 호출한다. 루트의 `GSEL.COM`으로 1번 본편, 2번 OMAKE를 선택한다.
+패치 결과는 `kor-pc98`를 기준으로 검증하며, 기존 `Yuuwaku_kor.hdi`의 39개
+다른 패치 파일이나 진행 상태 `FLAG1`은 가져오지 않는다.
+
+```powershell
+node test/yuwaku-install.js C:\work_han\workspace0
+```
+
+`.tmp/yuwaku-installed.zip`을 생성한다. 실제 부팅·게임·음성 동작은 에뮬레이터에서
+추가 확인해야 한다.
+
+### 퀸 오브 듀얼 리스트 외전 알파 이미지 설치
+
+외전 알파 페이지에서도 공통 HDI 설치를 지원한다. 외전·외전 알파의 원본 HDI
+두 개 또는 합쳐진 원본 파일 폴더를 선택한다. 파일별 크기와 SHA-256으로
+필요한 386개 파일을 모아 `DGA` 폴더에 설치하고 12개 파일을 패치한다.
+한글 `README_A.DOC`는 HDI 내부와 ZIP에 포함한다. 비 ASCII 이름의 중복 README는
+설치 대상에서 제외하며, `DGA.SAV`는 기준 한글 HDI의 진행 상태 대신 원본 상태를 쓴다.
+`AUTOEXEC.BAT`에서 `DGA.BAT`를 호출해 `DGA.EXE`를 실행한다.
+
+```powershell
+node test/gaiden-install.js C:\work_han\workspace0
+```
+
+원본 폴더 `jpn-pc98`, 원본 HDI 두 개, 기준 `dga-PC98-KOR.hdi`로 검증하고
+`.tmp/duellist-gaiden-alpha-installed.zip`을 생성한다. 실제 에뮬레이터 실행은 별도 확인한다.
+
+### 퀸 오브 듀얼 리스트 파워업 이미지 설치
+
+게임별 `game.json`의 `patchModes` 배열로 표시할 방식을 지정한다.
+`files`는 직접 파일 패치, `hdi`는 기존 HDI 패치, `image-install`은
+`installRecipe`에 따른 공통 HDI 설치다. 예: `["image-install", "files"]`.
+생략하면 기존 기본 표시를 사용한다. 설치 방식에는 별도 설치 manifest가 필요하다.
+
+해당 게임 페이지의 **디스크에서 HDI 설치·패치**에서 기본판 HDM A·B,
+파워업 HDM A·B, 총 4장을 선택한다. 기본 HDI는 자동으로 불러온다.
+이미지들이 담긴 폴더를 선택할 수도 있다. 각 이미지 전체의 해시 대신 내부 파일의
+이름·크기·SHA-256을 검사해 필요한 파일을 모은다. 같은 내용의 중복 파일은 허용하고,
+필요한 파일이 누락되거나 내용이 다르면 설치를 중단한다. 현재 제공된 HDM과
+지원되는 HDI에서 읽을 수 있으며, 일반 FDI 컨테이너 변환은 지원하지 않는다.
+
+`packages/queen-of-duellist-powerup-pc98/install.json`에 따라 기본판 A·B,
+파워업 B·A 순서로 선택된 파일을 `DUEL` 폴더에 설치한 후 기존 패치를 적용한다.
+`DUEL.CNF`는 기준 파일과 같은 초기 설정으로 생성한다. 게임이 이미 설치된
+`DUEL` 폴더가 있는 기본 HDI는 거부한다. 공통 템플릿은
+`assets/hdi/dos-base.hdi`이며, 제공된 예제에서 게임 폴더와 자동 실행 명령을
+제거하고 미할당 클러스터를 정리한 이미지다. 설치 manifest에 기록된 크기와
+SHA-256을 확인한 후 사본을 사용한다. 원본과 공통 템플릿은 수정하지 않고
+새 HDI와 폰트를 ZIP으로 제공한다. 폴더 입력에 포함된 HDI도 원본 파일 검색에 사용한다.
+결과 HDI를 에뮬레이터에 연결하면 `AUTOEXEC.BAT`에서 게임을 자동 실행한다.
+기존 초기화 설정은 보존하며, 이미 실행 명령이 있으면 중복 추가하지 않는다.
+수동 실행은 DOS에서 `A:\DUEL.BAT`로 가능하다.
+
+로컬 기준 자료가 있는 경우 전체 파일 비교 검증:
+
+```powershell
+node test/duellist-install.js C:\work_han\workspace0
+```
+
+이 검증은 `.tmp/duellist-powerup-installed.zip`을 생성한다. 파일 일치 검증과
+별개로 에뮬레이터 부팅 및 게임 실행 확인이 필요하다.
+
 Node.js 18 이상이 설치된 PowerShell에서 실행한다.
 
 ```powershell

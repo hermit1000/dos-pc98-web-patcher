@@ -1,0 +1,1256 @@
+{
+  "format": "image-install-v1",
+  "folder": "DUEL",
+  "requiredBaseFiles": [
+    "IO.SYS",
+    "MSDOS.SYS",
+    "COMMAND.COM"
+  ],
+  "disks": [
+    {
+      "id": "disk0",
+      "label": "The Queen of Duellist (Disk A).hdm",
+      "sha256": "06a4e2629af6f29982d70636a3d5a1ac28ed778241565e35dd8a09b361ea612c"
+    },
+    {
+      "id": "disk1",
+      "label": "The Queen of Duellist (Disk B).hdm",
+      "sha256": "1e7c8c55ae327c104edaf325a8bdef42dd5b5ee652be95aedcdb67fe79625ec1"
+    },
+    {
+      "id": "disk2",
+      "label": "The Queen of Duellist Powerup Disk (Hyper Version) (Disk B).hdm",
+      "sha256": "34dd6444defe713814ec3b1eb58c756c933f10cae78b64ba846d0f8446231d93"
+    },
+    {
+      "id": "disk3",
+      "label": "The Queen of Duellist Powerup Disk (Hyper Version) (Disk A).hdm",
+      "sha256": "6b14d97aab1039647c1b15cde9729a66c047bf4927a0944106993aae1371a200"
+    }
+  ],
+  "files": [
+    {
+      "disk": "disk3",
+      "source": "AGUMIX.PX",
+      "path": "AGUMIX.PX",
+      "sha256": "7daee98dd90d65f26a16bcc7374ae778c6408aa5defb3e0398ba08f0f31812c9",
+      "size": 2576
+    },
+    {
+      "disk": "disk3",
+      "source": "CONINUE1.PX",
+      "path": "CONINUE1.PX",
+      "sha256": "f102f2fca944fe6eee63c83703c0423e1b55fbb1febfcb5e15cb86313609e17e",
+      "size": 1813
+    },
+    {
+      "disk": "disk3",
+      "source": "CONINUE2.PX",
+      "path": "CONINUE2.PX",
+      "sha256": "820fa4f372543241790e39f5e87cf6e9bec855d2893f932afe94f1f35afd4661",
+      "size": 1813
+    },
+    {
+      "disk": "disk2",
+      "source": "DIRS",
+      "path": "DIRS",
+      "sha256": "dc5d41e0406e4d7deb1e9478cbff9e06a90e40d55a7bf043c104d2261c16dc60",
+      "size": 3072
+    },
+    {
+      "disk": "disk1",
+      "source": "DISK_B",
+      "path": "DISK_B",
+      "sha256": "758b0366070ce7259ebe49efeb266aa10ce2e8cf76b6b6e37b271b7c574c22e9",
+      "size": 33
+    },
+    {
+      "disk": "disk0",
+      "source": "DUEL.DAT",
+      "path": "DUEL.DAT",
+      "sha256": "76108f84396dc2d72ce275fdb0e0ef37b229b2898bf5a31d576fea11a766a42b",
+      "size": 16
+    },
+    {
+      "disk": "disk3",
+      "source": "DUEL.EXE",
+      "path": "DUEL.EXE",
+      "sha256": "d9cbc6c36a8acba20c9b54f9e9b157df80188552a24c0eef1f861dff48411e89",
+      "size": 42142
+    },
+    {
+      "disk": "disk1",
+      "source": "DUEL_6.PX",
+      "path": "DUEL_6.PX",
+      "sha256": "aa9bca2a9da3b304c5370949dd387e17e83c14f7aceb6cadf4486f96f25b01af",
+      "size": 20718
+    },
+    {
+      "disk": "disk3",
+      "source": "D_M_02_S.PX",
+      "path": "D_M_02_S.PX",
+      "sha256": "96594ba083edaa30b3df60b5cd139ed7bf36d9747f0368896f9a35fff0e969f2",
+      "size": 11958
+    },
+    {
+      "disk": "disk1",
+      "source": "D_M_03_S.PX",
+      "path": "D_M_03_S.PX",
+      "sha256": "c9ed3f0a48896ad4a39172cff4eb23c67f2f530da4a051329f9d4f9fa2b877cb",
+      "size": 10118
+    },
+    {
+      "disk": "disk1",
+      "source": "D_M_04_S.PX",
+      "path": "D_M_04_S.PX",
+      "sha256": "b81ad816395dec41088bb1b76719ff94efd7d896f4a4e340b1ea9a78f6c59dbe",
+      "size": 19691
+    },
+    {
+      "disk": "disk1",
+      "source": "D_M_05_S.PX",
+      "path": "D_M_05_S.PX",
+      "sha256": "cf3e3613a660dcc3b6c362a2a0c6d1facac1360ebd5f33604f9ffc50cbdecbb9",
+      "size": 19146
+    },
+    {
+      "disk": "disk1",
+      "source": "D_M_06_S.PX",
+      "path": "D_M_06_S.PX",
+      "sha256": "76a2e59ce8ca0dcd4bd8da881c33c7318332d7156685f6b581ba4b83442520af",
+      "size": 15616
+    },
+    {
+      "disk": "disk2",
+      "source": "D_M_07X.PX",
+      "path": "D_M_07X.PX",
+      "sha256": "030974e153b2a970276d0fedc8d1ef9e121adfed39cd6fee877a3536f230c6f0",
+      "size": 15801
+    },
+    {
+      "disk": "disk2",
+      "source": "D_M_08X.PX",
+      "path": "D_M_08X.PX",
+      "sha256": "4965f12056bed28094677c38fbd4d7fac59bbba364496d418f061d4e5a28d232",
+      "size": 16552
+    },
+    {
+      "disk": "disk2",
+      "source": "D_M_A_S.PX",
+      "path": "D_M_A_S.PX",
+      "sha256": "c230678cedba446f18912e28454482c218a438ea54bfe82ba721cd46a629849c",
+      "size": 10682
+    },
+    {
+      "disk": "disk2",
+      "source": "D_M_B_S.PX",
+      "path": "D_M_B_S.PX",
+      "sha256": "f59477b983a47166001e36aae5aebd4d688d990af96ccce6568b7d105121dafd",
+      "size": 9128
+    },
+    {
+      "disk": "disk3",
+      "source": "D_M_OP1.PX",
+      "path": "D_M_OP1.PX",
+      "sha256": "cfce68450e1d9a8dbfc875363d3c624ce38fad148303c194c2021fd5d6c457a1",
+      "size": 14563
+    },
+    {
+      "disk": "disk3",
+      "source": "D_N_02_S.PX",
+      "path": "D_N_02_S.PX",
+      "sha256": "92258c247f6e77cb12e0a1b47acef55d1652e0bb245d7d794ad7efcc82ef64fb",
+      "size": 9626
+    },
+    {
+      "disk": "disk2",
+      "source": "D_N_03_S.PX",
+      "path": "D_N_03_S.PX",
+      "sha256": "8c34435617cbbf8bc8872698f0271a83e098bf384a967024c94e8dd0cc4c1fee",
+      "size": 10868
+    },
+    {
+      "disk": "disk1",
+      "source": "D_N_04_S.PX",
+      "path": "D_N_04_S.PX",
+      "sha256": "4507df24647add966140bda2621ccf509e25ad9ceda63ec118a05bea7583d329",
+      "size": 24127
+    },
+    {
+      "disk": "disk1",
+      "source": "D_N_05_S.PX",
+      "path": "D_N_05_S.PX",
+      "sha256": "851c3cf1153f67739fa3b9f4f3930533180affea35b6a718634a13a14944aab1",
+      "size": 23013
+    },
+    {
+      "disk": "disk1",
+      "source": "D_N_06_S.PX",
+      "path": "D_N_06_S.PX",
+      "sha256": "80375f0c1cc861544ce32c78bd357aae64ea9bf5e6387809af695e1d6a135824",
+      "size": 18388
+    },
+    {
+      "disk": "disk2",
+      "source": "D_N_07X.PX",
+      "path": "D_N_07X.PX",
+      "sha256": "a9b2267b632fee633e9c9b703ccc2fe890ac8f2b7e9ad269c834af3fa5795aa9",
+      "size": 17181
+    },
+    {
+      "disk": "disk2",
+      "source": "D_N_08X.PX",
+      "path": "D_N_08X.PX",
+      "sha256": "f05a086d00c22d3c2ab874066b9afc8b8032813f3940ecffb3c079b36acd015d",
+      "size": 16764
+    },
+    {
+      "disk": "disk3",
+      "source": "D_N_OP1.PX",
+      "path": "D_N_OP1.PX",
+      "sha256": "1387d32ccd474a6eec83a8bb23033381b528ac83c82b42eeb875c608f3eb3116",
+      "size": 11343
+    },
+    {
+      "disk": "disk3",
+      "source": "D_O_02_S.PX",
+      "path": "D_O_02_S.PX",
+      "sha256": "fece5618b94328bb881e6844569b72857236e375e837f7567685bff453f484a1",
+      "size": 6581
+    },
+    {
+      "disk": "disk1",
+      "source": "D_O_03_S.PX",
+      "path": "D_O_03_S.PX",
+      "sha256": "e308095295be95895f6c974d03b3f4289ca6da541c7f7e8e6a8d1b673e8cf394",
+      "size": 6754
+    },
+    {
+      "disk": "disk1",
+      "source": "D_O_04_S.PX",
+      "path": "D_O_04_S.PX",
+      "sha256": "9c2c51beb244b564c0cf57bb5a757eeb1e3bec1a07d6ffab2f4164280233b9af",
+      "size": 24523
+    },
+    {
+      "disk": "disk1",
+      "source": "D_O_05_S.PX",
+      "path": "D_O_05_S.PX",
+      "sha256": "d27d272e24e590bd2b453a175540f69c085c6c820f22648077118ee14eb4e4cb",
+      "size": 10671
+    },
+    {
+      "disk": "disk1",
+      "source": "D_O_06_S.PX",
+      "path": "D_O_06_S.PX",
+      "sha256": "56afbb6be412fbda124031cdc8678da465dd0bfd4fa84faf0f7b84aa94c35c78",
+      "size": 15147
+    },
+    {
+      "disk": "disk2",
+      "source": "D_O_07X.PX",
+      "path": "D_O_07X.PX",
+      "sha256": "5a45d80b6a5688f945b06a0c34208217efc85c38cd57e665f4e98ac91a6210a2",
+      "size": 10785
+    },
+    {
+      "disk": "disk2",
+      "source": "D_O_08X.PX",
+      "path": "D_O_08X.PX",
+      "sha256": "5a2d3298a5bb69d6a1237946f64ba7dea5675ac8bf2197471b1a22d3390468d6",
+      "size": 10248
+    },
+    {
+      "disk": "disk3",
+      "source": "D_O_OP1.PX",
+      "path": "D_O_OP1.PX",
+      "sha256": "f2652e5a6ccdaab6315cde35e9620daac27200759cb4f49c5843182e8d3618d2",
+      "size": 9517
+    },
+    {
+      "disk": "disk3",
+      "source": "D_R_02_S.PX",
+      "path": "D_R_02_S.PX",
+      "sha256": "50d1f0b9eef6e2e89708b5fa7a98c3a13e934c94c2484ea166c6049a5fe1b935",
+      "size": 9035
+    },
+    {
+      "disk": "disk1",
+      "source": "D_R_03_S.PX",
+      "path": "D_R_03_S.PX",
+      "sha256": "cb476c60f6813697b7e0157a35e7a6f8770696490519a18d713b186a0d43a7bd",
+      "size": 6857
+    },
+    {
+      "disk": "disk1",
+      "source": "D_R_04_S.PX",
+      "path": "D_R_04_S.PX",
+      "sha256": "c65bfc62e6c457c2b668011e3be336e9ececbdcc8eef9704ff18c0a597ebdd6c",
+      "size": 33846
+    },
+    {
+      "disk": "disk1",
+      "source": "D_R_05_S.PX",
+      "path": "D_R_05_S.PX",
+      "sha256": "5b4c16e128d4a94837129ba30096f626f701f3912ac5981dd0a93fb9cbdfa298",
+      "size": 15680
+    },
+    {
+      "disk": "disk1",
+      "source": "D_R_06_S.PX",
+      "path": "D_R_06_S.PX",
+      "sha256": "dcdcee2950d9d2fa46e2403259b8ee16147adaae82a4f16eb6af475476db387b",
+      "size": 11120
+    },
+    {
+      "disk": "disk2",
+      "source": "D_R_07X.PX",
+      "path": "D_R_07X.PX",
+      "sha256": "67db5629441276d5fea01a526f6fe73649df59f2d864e7937fac092013a55a2f",
+      "size": 12927
+    },
+    {
+      "disk": "disk2",
+      "source": "D_R_08X.PX",
+      "path": "D_R_08X.PX",
+      "sha256": "20372eb530ff224977235cf053f86d8716040ea79e020fc861356551007ada59",
+      "size": 10101
+    },
+    {
+      "disk": "disk3",
+      "source": "D_R_OP1.PX",
+      "path": "D_R_OP1.PX",
+      "sha256": "ffa5e33843a6cedbc88330081f5004f10f12bf0b1b545c91fcec7eb7cc880487",
+      "size": 8428
+    },
+    {
+      "disk": "disk3",
+      "source": "D_U_02_S.PX",
+      "path": "D_U_02_S.PX",
+      "sha256": "69c893a3178aebd25868ce3ebc4e72b2238cc43ed2a130dffcb61cf7f9bfe6a1",
+      "size": 10350
+    },
+    {
+      "disk": "disk1",
+      "source": "D_U_03_S.PX",
+      "path": "D_U_03_S.PX",
+      "sha256": "f6f1ee7d668314f40273ef982c45e05aff96908a21b522aae526bfd26e46901c",
+      "size": 9160
+    },
+    {
+      "disk": "disk1",
+      "source": "D_U_04_S.PX",
+      "path": "D_U_04_S.PX",
+      "sha256": "5860ef9ac21e33bfc634e2d71a64488b29860a9e8cb0e012b4d71732cc2f04f4",
+      "size": 30526
+    },
+    {
+      "disk": "disk1",
+      "source": "D_U_05_S.PX",
+      "path": "D_U_05_S.PX",
+      "sha256": "1a770a3ed64f68f87cde4754f0ce4cd9ab0e39f9df061ca33cda3f94550e291b",
+      "size": 20086
+    },
+    {
+      "disk": "disk1",
+      "source": "D_U_06_S.PX",
+      "path": "D_U_06_S.PX",
+      "sha256": "646915d255e08e2618ab25cc34c1b299cc38db55a1fcc95efb2e9a9cc6ae96e0",
+      "size": 15031
+    },
+    {
+      "disk": "disk2",
+      "source": "D_U_07X.PX",
+      "path": "D_U_07X.PX",
+      "sha256": "1206b7da4d700e198528d480c18f4731b0a351ccf141e29e637b6449e701999d",
+      "size": 16840
+    },
+    {
+      "disk": "disk2",
+      "source": "D_U_08X.PX",
+      "path": "D_U_08X.PX",
+      "sha256": "4cffb9f8f89ab48d0b153ec6d8ac3856f6e6b67e8bae107b2c9439dab33109a6",
+      "size": 14527
+    },
+    {
+      "disk": "disk2",
+      "source": "D_U_A_S.PX",
+      "path": "D_U_A_S.PX",
+      "sha256": "2dc0b0581af3d9fb818323f1660ff9fcc57974818dc67895357b65279d6ec586",
+      "size": 11107
+    },
+    {
+      "disk": "disk2",
+      "source": "D_U_B_S.PX",
+      "path": "D_U_B_S.PX",
+      "sha256": "a6565f64a3ff8727b5de77a39424e975c5f7d4b2f51e3f86f4077bd7e4271693",
+      "size": 9189
+    },
+    {
+      "disk": "disk3",
+      "source": "D_U_OP1.PX",
+      "path": "D_U_OP1.PX",
+      "sha256": "a688202e91c8734d047195a1458ce0be3007b31acf4789efa5cc762a85a1d132",
+      "size": 15004
+    },
+    {
+      "disk": "disk3",
+      "source": "D_Z_02_S.PX",
+      "path": "D_Z_02_S.PX",
+      "sha256": "afbf310f8c7effc2acab8c8022c49d8df854090fc69c028fe9677f4da770ff2f",
+      "size": 6541
+    },
+    {
+      "disk": "disk1",
+      "source": "D_Z_03_S.PX",
+      "path": "D_Z_03_S.PX",
+      "sha256": "77918d6913534241cd126cabeb723415156dba067386a24430234ca4e8f05350",
+      "size": 5522
+    },
+    {
+      "disk": "disk1",
+      "source": "D_Z_04_S.PX",
+      "path": "D_Z_04_S.PX",
+      "sha256": "85815eb72b4d49ad446358bb1e1091adb15636ded7241967b000107b2c094ec8",
+      "size": 25561
+    },
+    {
+      "disk": "disk1",
+      "source": "D_Z_05_S.PX",
+      "path": "D_Z_05_S.PX",
+      "sha256": "ba8fbf65d66abd769900f39fe09abbc1e4b48de3383c289e13862e137341b353",
+      "size": 13142
+    },
+    {
+      "disk": "disk1",
+      "source": "D_Z_06_S.PX",
+      "path": "D_Z_06_S.PX",
+      "sha256": "6ff70f467abf461af17009186caa3d23fa6e5bfc8f49b5c9fea5627ea9b2a8dc",
+      "size": 17466
+    },
+    {
+      "disk": "disk2",
+      "source": "D_Z_07X.PX",
+      "path": "D_Z_07X.PX",
+      "sha256": "5801d67168357619dc94f7cda21fb96d7a27ee16cfd515a1b70460a41fadd440",
+      "size": 15666
+    },
+    {
+      "disk": "disk2",
+      "source": "D_Z_08X.PX",
+      "path": "D_Z_08X.PX",
+      "sha256": "8aa9fc2b8a36ea4e72166eb83aa0a610796f1be0cd904d1086d5be2a97fcf8fc",
+      "size": 13201
+    },
+    {
+      "disk": "disk3",
+      "source": "D_Z_OP1.PX",
+      "path": "D_Z_OP1.PX",
+      "sha256": "2f95a88ce1372d6718aa54f99cc5f0c388aa6707177c13425d6590cf122ea1d5",
+      "size": 12148
+    },
+    {
+      "disk": "disk3",
+      "source": "EMILY.HCK",
+      "path": "EMILY.HCK",
+      "sha256": "5a43882ca2da48a2669bd837baab5564defe30c5578c3e5efb149f1e7697ab99",
+      "size": 8704
+    },
+    {
+      "disk": "disk3",
+      "source": "EMILY.MOV",
+      "path": "EMILY.MOV",
+      "sha256": "67dcab56ad2a2fc0f49c0bbc0ded916fab0e6e276a540997525c8b012b76dc4e",
+      "size": 12284
+    },
+    {
+      "disk": "disk3",
+      "source": "EMILY.PCL",
+      "path": "EMILY.PCL",
+      "sha256": "463c10853091fc843a5387ebd19ced22726e1b4bd1297c0cee902c5d87db3f58",
+      "size": 24583
+    },
+    {
+      "disk": "disk3",
+      "source": "EMILY.PX",
+      "path": "EMILY.PX",
+      "sha256": "f4d4ce91afd176b382029b2f1ce89c821bee0e65a18831f7f0996dc5b8ebf127",
+      "size": 3737
+    },
+    {
+      "disk": "disk3",
+      "source": "EMILY.SPR",
+      "path": "EMILY.SPR",
+      "sha256": "986d20952a7183e665d50cc1c60d7cb12e76a82389d3f9481842d2a7683af31d",
+      "size": 78880
+    },
+    {
+      "disk": "disk3",
+      "source": "EMILY.THK",
+      "path": "EMILY.THK",
+      "sha256": "b7695bac2ae647780638e1e39ff96f5c9fdf9bf771ec80c681f0c155fbd91c67",
+      "size": 2830
+    },
+    {
+      "disk": "disk2",
+      "source": "E_00.ADP",
+      "path": "E_00.ADP",
+      "sha256": "3bf6a42dc7cb10e2194daf54c643e15dd5d32725df4fae65d5ddf421f761a384",
+      "size": 17164
+    },
+    {
+      "disk": "disk2",
+      "source": "E_01.ADP",
+      "path": "E_01.ADP",
+      "sha256": "a32982d7f5e5b0c8688734d2c4aef00619e0024b7b1e203f6fc98a80a9748e58",
+      "size": 40252
+    },
+    {
+      "disk": "disk2",
+      "source": "E_02.ADP",
+      "path": "E_02.ADP",
+      "sha256": "5ef4daed6aa06f4021ad09dfd9f39164eabc7f0401159a8eb0a4459f70035ada",
+      "size": 43060
+    },
+    {
+      "disk": "disk2",
+      "source": "E_03.ADP",
+      "path": "E_03.ADP",
+      "sha256": "b36ee80a34dbc95daf688b564953621f01e193ce0ff6695efe0721f13c7ab3fe",
+      "size": 54916
+    },
+    {
+      "disk": "disk2",
+      "source": "E_04.ADP",
+      "path": "E_04.ADP",
+      "sha256": "6838851d9115ca2356a6d589ff62de060f3d7b3ac884ad8ee1fa5eadc6969abd",
+      "size": 12367
+    },
+    {
+      "disk": "disk2",
+      "source": "E_05.ADP",
+      "path": "E_05.ADP",
+      "sha256": "90f803860358646241c279531201815047c9d6cc93b8d7ed84843565adbdcf78",
+      "size": 11626
+    },
+    {
+      "disk": "disk2",
+      "source": "FATS",
+      "path": "FATS",
+      "sha256": "146e4f248f2d42ff3fb9ff4c1832f739eb9912437cef6e87b420e0bebc6f7217",
+      "size": 2048
+    },
+    {
+      "disk": "disk3",
+      "source": "GAGE2.PX",
+      "path": "GAGE2.PX",
+      "sha256": "6eb81e849bf969d0a90f310172ca97ed110d8d2db11d1f29c684e525b39188f3",
+      "size": 311
+    },
+    {
+      "disk": "disk2",
+      "source": "INST.EXE",
+      "path": "INST.EXE",
+      "sha256": "cad119fb054bad4f2a98cb6adf2c9660bc59c639c43d8db37c798613d5e61559",
+      "size": 56653
+    },
+    {
+      "disk": "disk3",
+      "source": "KATANA.HCK",
+      "path": "KATANA.HCK",
+      "sha256": "0e07b72e33bbe83d972acff7565d72a5530d4998b97d840331185540d01b0e0e",
+      "size": 7936
+    },
+    {
+      "disk": "disk3",
+      "source": "KATANA.MOV",
+      "path": "KATANA.MOV",
+      "sha256": "352f39f962c91507586fc4547e1cea7f59dadc8b7e317cab0d46aab82986b1b2",
+      "size": 13544
+    },
+    {
+      "disk": "disk3",
+      "source": "KATANA.PCL",
+      "path": "KATANA.PCL",
+      "sha256": "091b3cdaab63734d4f71caa05310fd6c492276ca3f0b198d0ed08b1460eb44c7",
+      "size": 30462
+    },
+    {
+      "disk": "disk3",
+      "source": "KATANA.PX",
+      "path": "KATANA.PX",
+      "sha256": "adc574a7c6cac0dc35f38d7660b9445b77d09d3a0aa39ef7ecca3596830947aa",
+      "size": 9917
+    },
+    {
+      "disk": "disk3",
+      "source": "KATANA.SPR",
+      "path": "KATANA.SPR",
+      "sha256": "ee362296aa864d83daddf0f338622dddc961d956ef81bba605e9549cdbcc7128",
+      "size": 97888
+    },
+    {
+      "disk": "disk3",
+      "source": "KATANA.THK",
+      "path": "KATANA.THK",
+      "sha256": "6c86aa0dcfc18177a8269229c6e6d081a624ffedaac9218a7a6be946e13d9375",
+      "size": 3298
+    },
+    {
+      "disk": "disk3",
+      "source": "LOGO.SPR",
+      "path": "LOGO.SPR",
+      "sha256": "81ead316d29682f6fa577724007b3a7296e1a061bd31220759b2af8c6b8c2f6f",
+      "size": 4864
+    },
+    {
+      "disk": "disk2",
+      "source": "L_01.ADP",
+      "path": "L_01.ADP",
+      "sha256": "05872dd3da11308339b776bb446b4e537ef2a6ee2767b25b49695b4b274d6c23",
+      "size": 5464
+    },
+    {
+      "disk": "disk2",
+      "source": "L_02.ADP",
+      "path": "L_02.ADP",
+      "sha256": "446fc9d330a9b799f9938aad775a1fff9582c958d675a3d31d9a4343b60f11ba",
+      "size": 10924
+    },
+    {
+      "disk": "disk2",
+      "source": "L_03.ADP",
+      "path": "L_03.ADP",
+      "sha256": "e2b3f6ae7d55f3790d7012997c31ad27c428544a4ba26eccef834a2be345ab83",
+      "size": 7427
+    },
+    {
+      "disk": "disk2",
+      "source": "L_04.ADP",
+      "path": "L_04.ADP",
+      "sha256": "0ea3b345a103c6dbfd0dc6c21d710de522504962abdb1ef43d749a642b8c43a7",
+      "size": 7171
+    },
+    {
+      "disk": "disk2",
+      "source": "L_05.ADP",
+      "path": "L_05.ADP",
+      "sha256": "38ba6e6fbebf59a69119d91bb5b6fc161b571d76508196f80546f075847f25d9",
+      "size": 12796
+    },
+    {
+      "disk": "disk2",
+      "source": "L_06.ADP",
+      "path": "L_06.ADP",
+      "sha256": "9295453ffeeb0c64e20653921a8eb0d3aff894342607c456a9add769cff013e9",
+      "size": 35455
+    },
+    {
+      "disk": "disk2",
+      "source": "L_06_2.ADP",
+      "path": "L_06_2.ADP",
+      "sha256": "7d5e2a5c6a48d2c41f1c371cb9819ab32ddac62f0bb39ceaa83ce91ebffb55c7",
+      "size": 37327
+    },
+    {
+      "disk": "disk2",
+      "source": "L_07.ADP",
+      "path": "L_07.ADP",
+      "sha256": "9673caaf698002b745d1b9f4cfb6dc1930d5bba35a9c420511e97f8b8196c273",
+      "size": 40291
+    },
+    {
+      "disk": "disk2",
+      "source": "L_07_2.ADP",
+      "path": "L_07_2.ADP",
+      "sha256": "2414ed0f507b395d2ec05f09e583112907428322c44fea1c5de8df5127a1b7cc",
+      "size": 14317
+    },
+    {
+      "disk": "disk3",
+      "source": "M01.MDT",
+      "path": "M01.MDT",
+      "sha256": "a2abc5596ab2a77caf67926141511dfd38841ec746488fd1cb1ea40db45d43cf",
+      "size": 2369
+    },
+    {
+      "disk": "disk3",
+      "source": "M02.MDT",
+      "path": "M02.MDT",
+      "sha256": "5846263155d6d2b4c35d77910a32f56eee0177addb912606cff96dfe0a4bae33",
+      "size": 2505
+    },
+    {
+      "disk": "disk3",
+      "source": "M03.MDT",
+      "path": "M03.MDT",
+      "sha256": "1c6e6d8f661508a48a07a0fa8aebfac3fdb4dd32fe1a127f6db3f8b4fbc9056e",
+      "size": 1377
+    },
+    {
+      "disk": "disk3",
+      "source": "M04.MDT",
+      "path": "M04.MDT",
+      "sha256": "89bda332ba57a50a44faae547f03b1f573cf5eb4c04b171b721a8653b0ec2281",
+      "size": 1728
+    },
+    {
+      "disk": "disk3",
+      "source": "M05.MDT",
+      "path": "M05.MDT",
+      "sha256": "2313a6b4f34d09e7462b691414c5ec955f303ecdd0c52adc5b7712bca35e49af",
+      "size": 1257
+    },
+    {
+      "disk": "disk3",
+      "source": "M06.MDT",
+      "path": "M06.MDT",
+      "sha256": "50d81d0240b09c95bd3467b423639926e56611151b252f29a7ec862ff183a3e7",
+      "size": 1671
+    },
+    {
+      "disk": "disk3",
+      "source": "M07.MDT",
+      "path": "M07.MDT",
+      "sha256": "40e12cd38e88fff243ebb38fff8e63952b45329688d0c43ecc4bed0e49637e59",
+      "size": 813
+    },
+    {
+      "disk": "disk3",
+      "source": "M08.MDT",
+      "path": "M08.MDT",
+      "sha256": "07e00ae271fcdfa51650ccd50419d50f2e8e0b8a649dae1c97887b24f5ede3fc",
+      "size": 1972
+    },
+    {
+      "disk": "disk3",
+      "source": "M09.MDT",
+      "path": "M09.MDT",
+      "sha256": "1ef1ff42be48a8b2cfafb2a418ad28d6f76d55ad965234b85e81d20c6d9803b0",
+      "size": 2506
+    },
+    {
+      "disk": "disk3",
+      "source": "MARCIA.HCK",
+      "path": "MARCIA.HCK",
+      "sha256": "91d5db85437bc405f59aab840bbbc8d3df812c95b285538570c8e89b216c7f75",
+      "size": 9600
+    },
+    {
+      "disk": "disk3",
+      "source": "MARCIA.MOV",
+      "path": "MARCIA.MOV",
+      "sha256": "410d12ee68213ce404cfe5f17d2bc177296a3d8ea117cfc56cf6472e660679d7",
+      "size": 12204
+    },
+    {
+      "disk": "disk3",
+      "source": "MARCIA.PCL",
+      "path": "MARCIA.PCL",
+      "sha256": "7f95d3d59941f9e84eb2e6d515c379b0f0e7c190447a632e25f83ae50a29a0f0",
+      "size": 22107
+    },
+    {
+      "disk": "disk3",
+      "source": "MARCIA.PX",
+      "path": "MARCIA.PX",
+      "sha256": "5990401391172d2618a02224e23ed4b9051f10e6b20d60f39e0b5797eefff451",
+      "size": 6692
+    },
+    {
+      "disk": "disk3",
+      "source": "MARCIA.SPR",
+      "path": "MARCIA.SPR",
+      "sha256": "eba064ec6d94dcd8d5b25ea73235fc7bd9f8f0aac0d259f3b9f3843d09bda371",
+      "size": 97280
+    },
+    {
+      "disk": "disk3",
+      "source": "MARCIA.THK",
+      "path": "MARCIA.THK",
+      "sha256": "3be72c03564bcd01126c8d3b9d8424da574713cd24045d721a8db915704dd38a",
+      "size": 2212
+    },
+    {
+      "disk": "disk3",
+      "source": "MIYUKI.HCK",
+      "path": "MIYUKI.HCK",
+      "sha256": "ad58cfa0457a76c2bfba7083b45ccbe32a3205fe5815867e7c8c442adca54eb7",
+      "size": 7552
+    },
+    {
+      "disk": "disk3",
+      "source": "MIYUKI.MOV",
+      "path": "MIYUKI.MOV",
+      "sha256": "6865a001a16eacdffb5a9d2ab70cc5136dcf134d482349ccb4d1026aef97a366",
+      "size": 12396
+    },
+    {
+      "disk": "disk3",
+      "source": "MIYUKI.PCL",
+      "path": "MIYUKI.PCL",
+      "sha256": "17a2dfe1d4f5a0a727e02a72d1fd60add368bbe7948719d589f772d80dc4237d",
+      "size": 18515
+    },
+    {
+      "disk": "disk3",
+      "source": "MIYUKI.PX",
+      "path": "MIYUKI.PX",
+      "sha256": "059822651d8733c1884c71c2f7ab17fc14c4c0d8d7771f832bfb8d71058fbef2",
+      "size": 9651
+    },
+    {
+      "disk": "disk3",
+      "source": "MIYUKI.SPR",
+      "path": "MIYUKI.SPR",
+      "sha256": "58ab745fdbfe2310ccfe668980fde08c14447ad120b3aae376f9ac60c5dc7f8d",
+      "size": 61664
+    },
+    {
+      "disk": "disk3",
+      "source": "MIYUKI.THK",
+      "path": "MIYUKI.THK",
+      "sha256": "6a117c6c2e25f6f1aaaffd9ffa299559a50d22d4be0f5e5bf5876a6ba6af98c9",
+      "size": 2840
+    },
+    {
+      "disk": "disk2",
+      "source": "N_01.ADP",
+      "path": "N_01.ADP",
+      "sha256": "a1d1d4d05265cb7d47736dacb7a04d8a2bfb77c915cad62da8805f4eaeacfead",
+      "size": 7921
+    },
+    {
+      "disk": "disk2",
+      "source": "N_02.ADP",
+      "path": "N_02.ADP",
+      "sha256": "d15208ac1517bdd2e105934dacf68166b17acbb115f5d13a05a06ee33304ca62",
+      "size": 7726
+    },
+    {
+      "disk": "disk2",
+      "source": "N_03.ADP",
+      "path": "N_03.ADP",
+      "sha256": "1171b83ca1130d6ab61a997878eeffea3f908c324d8efa62cb61eae4f23b4a15",
+      "size": 7882
+    },
+    {
+      "disk": "disk2",
+      "source": "N_08.ADP",
+      "path": "N_08.ADP",
+      "sha256": "06c5f842e063657936177314721e4c4abb6e16e6d3e23dfef95f6085a4bda28e",
+      "size": 4528
+    },
+    {
+      "disk": "disk2",
+      "source": "N_11.ADP",
+      "path": "N_11.ADP",
+      "sha256": "ab045b898beee7a6c8f82993d3361269b805216d32a506bd3d21f6f5ace566c8",
+      "size": 12523
+    },
+    {
+      "disk": "disk2",
+      "source": "N_12.ADP",
+      "path": "N_12.ADP",
+      "sha256": "7df54322f6db2520db438e5d6bf3afd63372cc56e1a39b25b252a0e9780c3db4",
+      "size": 8194
+    },
+    {
+      "disk": "disk2",
+      "source": "N_13.ADP",
+      "path": "N_13.ADP",
+      "sha256": "17f9c02f82516ed41b86f02b5204bcd29feaf9c20c88192e1b684e8387592bbc",
+      "size": 14395
+    },
+    {
+      "disk": "disk2",
+      "source": "N_14.ADP",
+      "path": "N_14.ADP",
+      "sha256": "535ad5c3e2c9cd0ebfadc9aed40d3b67812400ebf916afa66073f011d3726ce4",
+      "size": 6790
+    },
+    {
+      "disk": "disk2",
+      "source": "N_15.ADP",
+      "path": "N_15.ADP",
+      "sha256": "4eb23bab106ea73badc7a318cc87adaf5ecbaceb2e1310053f1cda4785fad4b2",
+      "size": 9793
+    },
+    {
+      "disk": "disk2",
+      "source": "N_16.ADP",
+      "path": "N_16.ADP",
+      "sha256": "5e63dc5468b89cb0bf85b0a0307f0add73cb6624f4a3ed061d932b85fc7774a0",
+      "size": 14941
+    },
+    {
+      "disk": "disk3",
+      "source": "N_EMILY.PX",
+      "path": "N_EMILY.PX",
+      "sha256": "0f27206e19891b3b5400c3225cd4162936d8b5e8a2a41d2d274938cea3b23ddd",
+      "size": 153
+    },
+    {
+      "disk": "disk3",
+      "source": "N_KATANA.PX",
+      "path": "N_KATANA.PX",
+      "sha256": "2c8f9c7c34358378cdf1ee9ba1434fc7655466d2042c3ba755d7fa17b5e77998",
+      "size": 175
+    },
+    {
+      "disk": "disk3",
+      "source": "N_MARCIA.PX",
+      "path": "N_MARCIA.PX",
+      "sha256": "793c4e545445129a2f5e2b065eaaa6ecc88018e1c86d47bb913329d4203d12f1",
+      "size": 171
+    },
+    {
+      "disk": "disk3",
+      "source": "N_MIYUKI.PX",
+      "path": "N_MIYUKI.PX",
+      "sha256": "e38b2b434376481d92726f16b97a6b5294c2972407fbbe606e1c9bea0927c32a",
+      "size": 185
+    },
+    {
+      "disk": "disk3",
+      "source": "N_RYUHOU.PX",
+      "path": "N_RYUHOU.PX",
+      "sha256": "cb0b7234b7e76e105939ba295d878414776d5fb1a0cb328d4212f2031df0cd18",
+      "size": 204
+    },
+    {
+      "disk": "disk3",
+      "source": "N_SHINOB.PX",
+      "path": "N_SHINOB.PX",
+      "sha256": "c7cc7dcb249a8f55bcaba72fcc53a62601a6d389d0347010237b7d6c97969811",
+      "size": 175
+    },
+    {
+      "disk": "disk3",
+      "source": "README.DOC",
+      "path": "README.DOC",
+      "sha256": "f2d96c317c6da6525d5186ebb8dfbe484f2b56ec54cfd639f80ba616f150bc1d",
+      "size": 3435
+    },
+    {
+      "disk": "disk3",
+      "source": "RYUHOU.HCK",
+      "path": "RYUHOU.HCK",
+      "sha256": "f18fe868e482b73a44b6195ea2bd68c78ee485fc7b87d5a21cb91be204dc0813",
+      "size": 8832
+    },
+    {
+      "disk": "disk3",
+      "source": "RYUHOU.MOV",
+      "path": "RYUHOU.MOV",
+      "sha256": "6822df3b7fad7eafbb3a55a5bbdda83725b8df4a6e17880195fae9eaa0d14649",
+      "size": 13598
+    },
+    {
+      "disk": "disk3",
+      "source": "RYUHOU.PCL",
+      "path": "RYUHOU.PCL",
+      "sha256": "ee065a1ea297b9036f3780518212bf9d768dc725c032503a8be82433223ca2e5",
+      "size": 17616
+    },
+    {
+      "disk": "disk3",
+      "source": "RYUHOU.PX",
+      "path": "RYUHOU.PX",
+      "sha256": "7703ef804d74a6b6bc97f27043659a4b95c78b7d21b7236df05cfc0576760dcf",
+      "size": 5480
+    },
+    {
+      "disk": "disk3",
+      "source": "RYUHOU.SPR",
+      "path": "RYUHOU.SPR",
+      "sha256": "947ea3f9d164a5e6b13db5f50009f9097f1feb9a96dda96f11a0e170b85bd2c6",
+      "size": 98176
+    },
+    {
+      "disk": "disk3",
+      "source": "RYUHOU.THK",
+      "path": "RYUHOU.THK",
+      "sha256": "8d78bc0f5dc9a61cc0dc2c3219a1d1cbcbd98bd7260421aa82723dbe0ea39be0",
+      "size": 2266
+    },
+    {
+      "disk": "disk3",
+      "source": "SE.PCL",
+      "path": "SE.PCL",
+      "sha256": "d9513899b31e155b116ff3efd62b98b54e5f6c3a669c8d6a8edcdc9ef4bebbba",
+      "size": 22550
+    },
+    {
+      "disk": "disk0",
+      "source": "SE00.PCL",
+      "path": "SE00.PCL",
+      "sha256": "4e277b79f9e61e05ef7354b9ecd1f8a87921387891829ddaaa53907ca2298563",
+      "size": 19136
+    },
+    {
+      "disk": "disk3",
+      "source": "SELECT.PX",
+      "path": "SELECT.PX",
+      "sha256": "56dcf0aea0030b21edaa1451f674f12026e7e288857595e3798e4b4854e27a72",
+      "size": 1481
+    },
+    {
+      "disk": "disk3",
+      "source": "SHINOBU.HCK",
+      "path": "SHINOBU.HCK",
+      "sha256": "93f91363522fb991bd0f23b3637f64c3830337a76cc1dfef0d6869ec8605173e",
+      "size": 9728
+    },
+    {
+      "disk": "disk3",
+      "source": "SHINOBU.MOV",
+      "path": "SHINOBU.MOV",
+      "sha256": "19a3f0189d8038113bef9e5595aab643fe91ae8c234ee67c7aaaca65b7fafc91",
+      "size": 15070
+    },
+    {
+      "disk": "disk3",
+      "source": "SHINOBU.PCL",
+      "path": "SHINOBU.PCL",
+      "sha256": "8b39bba8906fb9fa721658b88ec7265618e9fd9e9404572c3397f6108a480120",
+      "size": 23715
+    },
+    {
+      "disk": "disk3",
+      "source": "SHINOBU.PX",
+      "path": "SHINOBU.PX",
+      "sha256": "6d3f59c31cbdc3545b8f8e7cfd8fe26ffb428888fda7f629d885652735f8b10c",
+      "size": 4756
+    },
+    {
+      "disk": "disk3",
+      "source": "SHINOBU.SPR",
+      "path": "SHINOBU.SPR",
+      "sha256": "09f64ba56402ee4b7930d07279d528b50ddca7f4a6171de60339269d78831524",
+      "size": 108912
+    },
+    {
+      "disk": "disk3",
+      "source": "SHINOBU.THK",
+      "path": "SHINOBU.THK",
+      "sha256": "a01beffda3399b5fb76ac15de52530ff01ab0674c57e209a85ffcc9aa705146a",
+      "size": 2252
+    },
+    {
+      "disk": "disk3",
+      "source": "STAGE0.PX",
+      "path": "STAGE0.PX",
+      "sha256": "76a10040a31006f2e6fffc923f61b2251c625cdc3fc17d552a928c1a32b5bba4",
+      "size": 2508
+    },
+    {
+      "disk": "disk3",
+      "source": "STAGE1.PX",
+      "path": "STAGE1.PX",
+      "sha256": "2e721dac4a43e3754db43f4c49b4bcc585da35fd0872b67dc16f4afbbce0e380",
+      "size": 3417
+    },
+    {
+      "disk": "disk3",
+      "source": "STAGE2.PX",
+      "path": "STAGE2.PX",
+      "sha256": "c43a4b6fd48ad8e5032466e25ea7c5047cdf03f05daa100adfe1c8c27055fcbe",
+      "size": 2427
+    },
+    {
+      "disk": "disk3",
+      "source": "STAGE3.PX",
+      "path": "STAGE3.PX",
+      "sha256": "b9c94f4718782632228514387f6724fde6b6c27f2b5349a64b9d5c92cc3171e8",
+      "size": 2811
+    },
+    {
+      "disk": "disk3",
+      "source": "STAGE4.PX",
+      "path": "STAGE4.PX",
+      "sha256": "5a39fb35e1bb93b1372c3eb7896ec3b051cc5fdb08db835b3cf6b22ef802ae35",
+      "size": 2087
+    },
+    {
+      "disk": "disk3",
+      "source": "STAGE5.PX",
+      "path": "STAGE5.PX",
+      "sha256": "480dbaf8d34f74b1358199141ec9682637cb370cf10f254ed9190f4ccc80e1b5",
+      "size": 3214
+    },
+    {
+      "disk": "disk3",
+      "source": "STARTUP",
+      "path": "STARTUP",
+      "sha256": "ba19946dc4ed23ff6564f5f39f89193aa665c6fa772e045c6d56542bae89a83e",
+      "size": 9
+    },
+    {
+      "disk": "disk2",
+      "source": "ST_09.ADP",
+      "path": "ST_09.ADP",
+      "sha256": "67df7e9bb40a0d62ada1b3c10677c897abb8580f755c5f9fd12e56c123bc6005",
+      "size": 7687
+    },
+    {
+      "disk": "disk2",
+      "source": "ST_10.ADP",
+      "path": "ST_10.ADP",
+      "sha256": "1819856caccf18da4ac0efee00e0d3dac9d412807c1ac5283411d2ec13192bf9",
+      "size": 8896
+    },
+    {
+      "disk": "disk2",
+      "source": "ST_11.ADP",
+      "path": "ST_11.ADP",
+      "sha256": "448ffe3237cd4ff6a960fe14bb9b08b59bab62a03afb298864180e350afe7fa6",
+      "size": 7804
+    },
+    {
+      "disk": "disk2",
+      "source": "ST_12.ADP",
+      "path": "ST_12.ADP",
+      "sha256": "34611db0e29844cb6f2486f5c1b9fb6afa6f162212dbc0e7fc53b713bfd01dc0",
+      "size": 11743
+    },
+    {
+      "disk": "disk2",
+      "source": "ST_13.ADP",
+      "path": "ST_13.ADP",
+      "sha256": "308ea597445bd4412306799543b64865c63fc14c667916d623f0a02966b38b3d",
+      "size": 11431
+    },
+    {
+      "disk": "disk2",
+      "source": "ST_14.ADP",
+      "path": "ST_14.ADP",
+      "sha256": "a8250c22e3d2854b5c4c7338360555211d5652de9fd033b7ec2a7f03527a9762",
+      "size": 8350
+    },
+    {
+      "disk": "disk0",
+      "source": "TAISEN.PX",
+      "path": "TAISEN.PX",
+      "sha256": "bfb6b2a15140f4da51865da9f4256f1670e1d2c99a7112b06db5901a2d5f2b31",
+      "size": 600
+    },
+    {
+      "disk": "disk3",
+      "source": "TDOS.SYS",
+      "path": "TDOS.SYS",
+      "sha256": "4b8a4a0bcd8cd6916ca4cc7b2833becce5ce0d314fd19b5254d07abe4b329219",
+      "size": 26399
+    },
+    {
+      "disk": "disk3",
+      "source": "TITLE.PX",
+      "path": "TITLE.PX",
+      "sha256": "1c7d15f7a8fb46e5dc02ec593fa837536d14a28e7e13e64117f8856cc40dcde8",
+      "size": 20469
+    },
+    {
+      "disk": "disk3",
+      "source": "VSSCR.PX",
+      "path": "VSSCR.PX",
+      "sha256": "0e9287741b562eae0a7b342cb32bec251269e3f4c77537b25e02641ca7086ff0",
+      "size": 10478
+    },
+    {
+      "disk": "disk2",
+      "source": "W_01.ADP",
+      "path": "W_01.ADP",
+      "sha256": "3e5d8911628fe806e4cb8fdc0032a68ccab8b1ea0b07bd583c21f0a2262b1775",
+      "size": 32452
+    },
+    {
+      "disk": "disk2",
+      "source": "W_02.ADP",
+      "path": "W_02.ADP",
+      "sha256": "d0aff8d9006a1f5c9ca5286d04c9d48381078f7388147a696b3e93359ca38e57",
+      "size": 22000
+    },
+    {
+      "disk": "disk2",
+      "source": "W_05.ADP",
+      "path": "W_05.ADP",
+      "sha256": "c9b8ee0edccc6d70197c7af9622072fb2237ccf44d689cc8a0e2ab21179bf63b",
+      "size": 15487
+    },
+    {
+      "disk": "disk2",
+      "source": "W_06.ADP",
+      "path": "W_06.ADP",
+      "sha256": "7c3c51d060013f1c89f06b8617f2190fa8eb2d34689d23fe75baca2f337c805d",
+      "size": 26195
+    },
+    {
+      "disk": "disk2",
+      "source": "W_09.ADP",
+      "path": "W_09.ADP",
+      "sha256": "98acdd564abf94d42ea2b6bb03391db999fdec23f637dc6895b89accd7d89af9",
+      "size": 18919
+    },
+    {
+      "disk": "disk2",
+      "source": "W_10.ADP",
+      "path": "W_10.ADP",
+      "sha256": "ba33a9525c74c052d15477b539097ddfbeeb2c615e4e009de014e0e6c40c1866",
+      "size": 29187
+    },
+    {
+      "disk": "disk2",
+      "source": "W_11.ADP",
+      "path": "W_11.ADP",
+      "sha256": "4b14be1d80de2ac134752b154c47ab06cece0033a4a356c9f8db1da84efa2d8c",
+      "size": 20483
+    },
+    {
+      "disk": "disk2",
+      "source": "W_12.ADP",
+      "path": "W_12.ADP",
+      "sha256": "73616dbc3a661c624a1481aa14a92c9bd7bb4821103a875611593f29e61ee6a4",
+      "size": 24835
+    },
+    {
+      "disk": "disk2",
+      "source": "W_13.ADP",
+      "path": "W_13.ADP",
+      "sha256": "909cd7ff5773de09fb06eef3d291366edcfec9867be64d29e20e420e5dd6fb4c",
+      "size": 28931
+    },
+    {
+      "disk": "disk2",
+      "source": "W_14.ADP",
+      "path": "W_14.ADP",
+      "sha256": "b8b4d54562742eebf8719c4adcd8454801b7115e9bb30f9a3bdf00f9e666e41a",
+      "size": 16387
+    },
+    {
+      "disk": "disk2",
+      "source": "W_15.ADP",
+      "path": "W_15.ADP",
+      "sha256": "c2af9c4f6b51fa8e43fa56597759c454782b1abaece9fc30d371314f2f5d9b72",
+      "size": 19203
+    },
+    {
+      "disk": "disk2",
+      "source": "W_16.ADP",
+      "path": "W_16.ADP",
+      "sha256": "523dbce9b538c627774a8349e5f982c3fee4c8b477146de6cee4510a78b18174",
+      "size": 27811
+    }
+  ],
+  "generatedFiles": [
+    {
+      "path": "DUEL.CNF",
+      "hex": "00000700010002000000000000000000"
+    }
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "disableVirtual86": true
+}

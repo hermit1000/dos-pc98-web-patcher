@@ -1,5 +1,7 @@
 {
   "id": "queen-of-duellist-powerup-pc98",
+  "installRecipe": "packages/queen-of-duellist-powerup-pc98/install.json",
+  "patchModes": ["image-install", "files"],
   "title": "퀸 오브 듀얼 리스트 (파워업)",
   "koreanTitle": "퀸 오브 듀얼 리스트 (파워업)",
   "originalTitle": "クィーン オブ デュエリスト パワーアップディスク",

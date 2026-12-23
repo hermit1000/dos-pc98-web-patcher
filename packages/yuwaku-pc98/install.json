@@ -1,0 +1,1921 @@
+{
+  "format": "image-install-v1",
+  "description": "본편 HDI와 OMAKE HDM 또는 원본 파일이 담긴 폴더를 선택하세요. 공통 DOS HDI에 본편과 OMAKE를 설치하고 한글 패치를 적용합니다. 부팅 시 1번 본편·2번 OMAKE 선택 메뉴가 표시됩니다.",
+  "folder": "",
+  "folders": [
+    "YUWAKU",
+    "OMAKE"
+  ],
+  "outputName": "yuwaku.hdi",
+  "launcher": "YUWAKU.BAT",
+  "executable": "YUWAKU.COM",
+  "launcherContent": "@ECHO OFF\r\nREM ===Game selection===\r\nIF NOT EXIST \\GSEL.COM GOTO NO_KEY\r\nCLS\r\nECHO 1. Main story\r\nECHO 2. Omake\r\nECHO.\r\nECHO Press 1 or 2:\r\n\\GSEL.COM\r\nIF ERRORLEVEL 3 GOTO KEY_ERR\r\nIF ERRORLEVEL 2 GOTO OMAKE\r\nIF ERRORLEVEL 1 GOTO MAIN\r\nGOTO KEY_ERR\r\n\r\n:MAIN\r\nIF NOT EXIST \\YUWAKU\\YUWAKU.COM GOTO NO_MAIN\r\nCD \\YUWAKU\r\nGOTO RUN_GAME\r\n\r\n:OMAKE\r\nIF NOT EXIST \\OMAKE\\YUWAKU.COM GOTO NO_OMAKE\r\nCD \\OMAKE\r\nGOTO RUN_GAME\r\n\r\n:RUN_GAME\r\nYUWAKU\r\nGOTO END\r\n\r\n:NO_MAIN\r\nECHO Cannot find \\YUWAKU\\YUWAKU.COM\r\nPAUSE\r\nGOTO END\r\n\r\n:NO_OMAKE\r\nECHO Cannot find \\OMAKE\\YUWAKU.COM\r\nPAUSE\r\nGOTO END\r\n\r\n:NO_KEY\r\nECHO Copy GSEL.COM to the root directory with AUTOEXEC.BAT.\r\nPAUSE\r\nGOTO END\r\n\r\n:KEY_ERR\r\nECHO Keyboard selection failed.\r\nPAUSE\r\n\r\n:END\r\n\u001c\r\n",
+  "rootFiles": [
+    {
+      "path": "GSEL.COM",
+      "hex": "b408cd213c3172f83c3277f42c30b44ccd21"
+    }
+  ],
+  "requiredBaseFiles": [
+    "IO.SYS",
+    "MSDOS.SYS",
+    "COMMAND.COM"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "files": [
+    {
+      "source": "A-DISK",
+      "path": "YUWAKU/A-DISK",
+      "size": 1,
+      "sha256": "58f7b0780592032e4d8602a3e8690fb2c701b2e1dd546e703445aabd6469734d"
+    },
+    {
+      "source": "A1_5.DA1",
+      "path": "YUWAKU/A1_5.DA1",
+      "size": 29798,
+      "sha256": "61393fe3678e9ebc01340739eda1f534e7bdfccaa31095d368aac0cbb1e0580f"
+    },
+    {
+      "source": "A1_B.DA1",
+      "path": "YUWAKU/A1_B.DA1",
+      "size": 23540,
+      "sha256": "55be42a2421deb59fc11c82f5b4ccb9a5508371fa11ab63d3146d52dbf801a1c"
+    },
+    {
+      "source": "A1_C.DA1",
+      "path": "YUWAKU/A1_C.DA1",
+      "size": 50396,
+      "sha256": "0d9e03cd379571c39d8351e4cf6c6cde0ce86cddc1c393c4c54bb96aa0783df2"
+    },
+    {
+      "source": "A2_6H.DA1",
+      "path": "YUWAKU/A2_6H.DA1",
+      "size": 62110,
+      "sha256": "b6c6ec602a6919a6881d61b19a6f323932223c507d362e2c92b1faea58ed338f"
+    },
+    {
+      "source": "A2_6L.DA1",
+      "path": "YUWAKU/A2_6L.DA1",
+      "size": 49904,
+      "sha256": "0b478e1008f6ff1df4d9ddfcc5cca9bcc6fde3a6b9c8909a410784cfc4f04229"
+    },
+    {
+      "source": "A3_9.DA1",
+      "path": "YUWAKU/A3_9.DA1",
+      "size": 34388,
+      "sha256": "277d5a1fe216f65f4e299d00c4ae3e59116a0ce5f920aead55cba98b451ac8ec"
+    },
+    {
+      "source": "A3_B.DA1",
+      "path": "YUWAKU/A3_B.DA1",
+      "size": 55170,
+      "sha256": "882190316af5a891d287dee6359afb7ac6b92d4ef53e2d1571a6aa2a9c6beae0"
+    },
+    {
+      "source": "A4_9.DA1",
+      "path": "YUWAKU/A4_9.DA1",
+      "size": 43580,
+      "sha256": "dec1c8e79d6f25c1d71966cbefa76b0590de936c01d10c5969a99c6e6a25fc3d"
+    },
+    {
+      "source": "A5_8.DA1",
+      "path": "YUWAKU/A5_8.DA1",
+      "size": 33204,
+      "sha256": "1674b01f9625b1d521fc44b45088da49b0be7679d5c79053e4a86fd3d4d90ec5"
+    },
+    {
+      "source": "A5_B.DA1",
+      "path": "YUWAKU/A5_B.DA1",
+      "size": 31234,
+      "sha256": "78b18043cbcf48de3d6e9890bdd58c4f8fa77ee4a43d35a94a49dc7e10b6ab2c"
+    },
+    {
+      "source": "A6_4.DA1",
+      "path": "YUWAKU/A6_4.DA1",
+      "size": 31736,
+      "sha256": "fa8a45018c67b0c2908b2c672761bfd3c57cd055b2a2943ad18668e4a9af02dd"
+    },
+    {
+      "source": "A6_B.DA1",
+      "path": "YUWAKU/A6_B.DA1",
+      "size": 43836,
+      "sha256": "06290d6985cb28fbc235190575e52fbab8609afa68b70315e4bcceb733288d1a"
+    },
+    {
+      "source": "A7_4H.DA1",
+      "path": "YUWAKU/A7_4H.DA1",
+      "size": 56252,
+      "sha256": "a398509246b31e5ed886eeea81515b5461d2bbdd5a3031850d58805cf4cd9ae9"
+    },
+    {
+      "source": "A7_4L.DA1",
+      "path": "YUWAKU/A7_4L.DA1",
+      "size": 65394,
+      "sha256": "5e0ebd4eaa5ba9856558f53dcf311d35d02cd3c489bda09fee94a27f307d528c"
+    },
+    {
+      "source": "A7_8.DA1",
+      "path": "YUWAKU/A7_8.DA1",
+      "size": 33684,
+      "sha256": "3d300191184cdbc0b378db996101fa5674e212361afc9a798e34f46fe2ff0423"
+    },
+    {
+      "source": "A8_5.DA1",
+      "path": "YUWAKU/A8_5.DA1",
+      "size": 30606,
+      "sha256": "1fa1ad707c5b04227027b692f655210db669b73349bf3c8dea3292549376bcac"
+    },
+    {
+      "source": "A8_6.DA1",
+      "path": "YUWAKU/A8_6.DA1",
+      "size": 30204,
+      "sha256": "2a7041d3400041c8cf66ab8830cb604ef0bf7c81bdefe9e1846d6fe215f6ca68"
+    },
+    {
+      "source": "A8_A.DA1",
+      "path": "YUWAKU/A8_A.DA1",
+      "size": 35686,
+      "sha256": "c0886c39bf11c674d4d30d7bf4602478d40e5c21d4a1b08cbc20228578597014"
+    },
+    {
+      "source": "B-DISK",
+      "path": "YUWAKU/B-DISK",
+      "size": 1,
+      "sha256": "58f7b0780592032e4d8602a3e8690fb2c701b2e1dd546e703445aabd6469734d"
+    },
+    {
+      "source": "BGM00.OBJ",
+      "path": "YUWAKU/BGM00.OBJ",
+      "size": 2048,
+      "sha256": "6bf435861aa388fd258da505de123fbf6718910a5902c3537cdf2aae0771b97d"
+    },
+    {
+      "source": "BGM01.OBJ",
+      "path": "YUWAKU/BGM01.OBJ",
+      "size": 3072,
+      "sha256": "acd7d2f102b20ecaa9ddbca44f3a004d3da16bcac41396950168cb273d740c43"
+    },
+    {
+      "source": "BGM02.OBJ",
+      "path": "YUWAKU/BGM02.OBJ",
+      "size": 1792,
+      "sha256": "75673ef74d127977500ef23aec4065a215ecb8843008a845fe5eda210356dd0e"
+    },
+    {
+      "source": "BGM03.OBJ",
+      "path": "YUWAKU/BGM03.OBJ",
+      "size": 2048,
+      "sha256": "2bc694ff4cedf92394b928a8d6fbf70636fc520fb495437c6c2db46aa04745da"
+    },
+    {
+      "source": "BGM04.OBJ",
+      "path": "YUWAKU/BGM04.OBJ",
+      "size": 2048,
+      "sha256": "5ec619d707fb6811f6bf16bbaab7a57465882ac5094265e32cce080147357ca5"
+    },
+    {
+      "source": "BGM05.OBJ",
+      "path": "YUWAKU/BGM05.OBJ",
+      "size": 2048,
+      "sha256": "3b7f11499eb150bec21195dafca91b945a364e6ee1a9b51c0e218e493338f88a"
+    },
+    {
+      "source": "BGM06.OBJ",
+      "path": "YUWAKU/BGM06.OBJ",
+      "size": 1536,
+      "sha256": "7d9207498e58ab86bb2f4512c8ebdeba027b2a8d70d929e97b803121d4f31e50"
+    },
+    {
+      "source": "BGM07.OBJ",
+      "path": "YUWAKU/BGM07.OBJ",
+      "size": 1024,
+      "sha256": "bb715fc29f7f12a2aba3e53ca433db38677b4752ca7464b6162c22b4bedfb7b7"
+    },
+    {
+      "source": "BGM09.OBJ",
+      "path": "YUWAKU/BGM09.OBJ",
+      "size": 1792,
+      "sha256": "f4c913328084aa5448e59aa69e3f970059926101b8c061207bac3b8169c56f34"
+    },
+    {
+      "source": "C-DISK",
+      "path": "YUWAKU/C-DISK",
+      "size": 1,
+      "sha256": "58f7b0780592032e4d8602a3e8690fb2c701b2e1dd546e703445aabd6469734d"
+    },
+    {
+      "source": "CINEMA.BIN",
+      "path": "YUWAKU/CINEMA.BIN",
+      "size": 63822,
+      "sha256": "cfdf9172c1c93fce3efcbe001465667e48cb2dead68f5e54c62b3b960d249efa"
+    },
+    {
+      "source": "CONFIG.SYS",
+      "path": "YUWAKU/CONFIG.SYS",
+      "size": 40,
+      "sha256": "57a83eb1c00b7217d7ba17ef7683880862a2adc63fdc7a05e2fc908b22241c1d"
+    },
+    {
+      "source": "D-DISK",
+      "path": "YUWAKU/D-DISK",
+      "size": 1,
+      "sha256": "58f7b0780592032e4d8602a3e8690fb2c701b2e1dd546e703445aabd6469734d"
+    },
+    {
+      "source": "D1.DA1",
+      "path": "YUWAKU/D1.DA1",
+      "size": 42370,
+      "sha256": "46000b1a26c31c52629e37933d0a20430679bc7a29a9a737211fce7ec0966ecd"
+    },
+    {
+      "source": "D3.DA1",
+      "path": "YUWAKU/D3.DA1",
+      "size": 11092,
+      "sha256": "293e6683adccf340244fca005264100401c1420ebe2684e97a2b74e1f79b9b97"
+    },
+    {
+      "source": "E-DISK",
+      "path": "YUWAKU/E-DISK",
+      "size": 1,
+      "sha256": "58f7b0780592032e4d8602a3e8690fb2c701b2e1dd546e703445aabd6469734d"
+    },
+    {
+      "source": "E1_5.DA1",
+      "path": "YUWAKU/E1_5.DA1",
+      "size": 20078,
+      "sha256": "564353be089f3d91f3a2fb0db1c026ed13d5e99f26b413085363376525d4ea46"
+    },
+    {
+      "source": "E1_6A.DA1",
+      "path": "YUWAKU/E1_6A.DA1",
+      "size": 15944,
+      "sha256": "446697fa4d1f478ec84d7d5f3b6c12cd5db1f60ce56f7432f14a8d10bebbc4d9"
+    },
+    {
+      "source": "E1_6B.DA1",
+      "path": "YUWAKU/E1_6B.DA1",
+      "size": 15546,
+      "sha256": "c1f9a6db8666ba8eecd08bee1c45e59a545c5ea830d714d27c9880be512e1fcb"
+    },
+    {
+      "source": "E2_1.DA1",
+      "path": "YUWAKU/E2_1.DA1",
+      "size": 23808,
+      "sha256": "eefddfd6c79a23572a65af6d5c6581ee6acde69319391a13c349af9118cf3aa3"
+    },
+    {
+      "source": "E2_2.DA1",
+      "path": "YUWAKU/E2_2.DA1",
+      "size": 22294,
+      "sha256": "9b6122c66b987753a83e568ec826cd3d2412388237797da0977eaae789ce9edb"
+    },
+    {
+      "source": "E3_1A.DA1",
+      "path": "YUWAKU/E3_1A.DA1",
+      "size": 19352,
+      "sha256": "651bb55f0ff90b4e4793e2189d31fa8ecfffbffc8c6592b8533fb3640e2da61b"
+    },
+    {
+      "source": "E3_1B.DA1",
+      "path": "YUWAKU/E3_1B.DA1",
+      "size": 18488,
+      "sha256": "80d08bcf47e3a708bef4ccd1bac7f5e6bbb161aa865c4deaef542d2700ed88d4"
+    },
+    {
+      "source": "E4_1A.DA1",
+      "path": "YUWAKU/E4_1A.DA1",
+      "size": 23250,
+      "sha256": "95e5dec2621618187da589c3f377a6eca5218830d609292bd9349a29169f99c3"
+    },
+    {
+      "source": "E4_1B.DA1",
+      "path": "YUWAKU/E4_1B.DA1",
+      "size": 16550,
+      "sha256": "d2d6f7dbe47c3dc974d2001df6e64ce152055e9bbcd7750cd23dbd9778f295b0"
+    },
+    {
+      "source": "E4_2A.DA1",
+      "path": "YUWAKU/E4_2A.DA1",
+      "size": 23874,
+      "sha256": "72b54c8ffa45ecc766bc86b4af8cc7b2e12c3e7c8dcd78ff7dce54caa2dd1c0d"
+    },
+    {
+      "source": "E4_2B.DA1",
+      "path": "YUWAKU/E4_2B.DA1",
+      "size": 19030,
+      "sha256": "4d793fe2d6f85bedd7e356052ce01edb04371bdb1fe59bf71fa21b1700af6b72"
+    },
+    {
+      "source": "E4_3.DA1",
+      "path": "YUWAKU/E4_3.DA1",
+      "size": 16428,
+      "sha256": "485bd9515ac65cc263fb6c9de98a156eb82bc95f445817ef04d9ad30bd9702ef"
+    },
+    {
+      "source": "E5_1A.DA1",
+      "path": "YUWAKU/E5_1A.DA1",
+      "size": 13006,
+      "sha256": "d0bef11e940d8ba698b10a12a8f1edeaf0c423703830ce2506a9b9386a1399c6"
+    },
+    {
+      "source": "E5_1B.DA1",
+      "path": "YUWAKU/E5_1B.DA1",
+      "size": 10468,
+      "sha256": "9045e303471ef86ec75523f4ba7506d2aef4e5ad41c8f52b519b66841fd49378"
+    },
+    {
+      "source": "E5_2A.DA1",
+      "path": "YUWAKU/E5_2A.DA1",
+      "size": 18350,
+      "sha256": "3f6533c37cc68f6da83b50fc072da19e3ade7506c513195b2b56878576f99d4e"
+    },
+    {
+      "source": "E5_2B.DA1",
+      "path": "YUWAKU/E5_2B.DA1",
+      "size": 12068,
+      "sha256": "89ea487956e72913758c6cc70919f21df8f67fea767aabac30eb6c6a2be7074f"
+    },
+    {
+      "source": "E5_3A.DA1",
+      "path": "YUWAKU/E5_3A.DA1",
+      "size": 23450,
+      "sha256": "a1db36723879387b455f4c3ab400d1f9a53dcdb01bc7b01455a7ecf5ffd240cc"
+    },
+    {
+      "source": "E5_3B.DA1",
+      "path": "YUWAKU/E5_3B.DA1",
+      "size": 10676,
+      "sha256": "7fb605223e1805efa5d10d58afc6944a082681b1d5830b9d082dc38210e21fd0"
+    },
+    {
+      "source": "E6_1A.DA1",
+      "path": "YUWAKU/E6_1A.DA1",
+      "size": 20232,
+      "sha256": "352a1785dab6e3176ce613cc589581029b315f96a6ba7ae7ca3ab379fa297402"
+    },
+    {
+      "source": "E6_1B.DA1",
+      "path": "YUWAKU/E6_1B.DA1",
+      "size": 17996,
+      "sha256": "207071291a0f3f81315d6319149ecc8d27212bc3466269a3b981eaa81ebd3538"
+    },
+    {
+      "source": "E6_2.DA1",
+      "path": "YUWAKU/E6_2.DA1",
+      "size": 7752,
+      "sha256": "7adf5484292fcee686cc6303678744c265dd4cb1f0eef15e3e277f816ad686be"
+    },
+    {
+      "source": "E6_3.DA1",
+      "path": "YUWAKU/E6_3.DA1",
+      "size": 12428,
+      "sha256": "c7495cbf764eab87a3281e85e275d6222bd1e324d47f1eba0aabd0c0a1adca01"
+    },
+    {
+      "source": "E7_1.DA1",
+      "path": "YUWAKU/E7_1.DA1",
+      "size": 21084,
+      "sha256": "9b897afb6c3e059388fcbb3806e7f68ed90f8d46563553af6eafd21f457d68ee"
+    },
+    {
+      "source": "E7_2.DA1",
+      "path": "YUWAKU/E7_2.DA1",
+      "size": 18360,
+      "sha256": "0f00cb211b7f085640ef570b2b345ed8ef4f4997d1597ae46e8449e0847ab3b8"
+    },
+    {
+      "source": "E7_3.DA1",
+      "path": "YUWAKU/E7_3.DA1",
+      "size": 15722,
+      "sha256": "5665c924be67276d2207d237cfdefd83b1fbf5e013316682bdc47969dd587456"
+    },
+    {
+      "source": "E8_2.DA1",
+      "path": "YUWAKU/E8_2.DA1",
+      "size": 13952,
+      "sha256": "24457c6596c93c0fb5f34350a49bd91d2c01bdd058390b091ae6a235439db301"
+    },
+    {
+      "source": "E8_3.DA1",
+      "path": "YUWAKU/E8_3.DA1",
+      "size": 13622,
+      "sha256": "afe603cf3b000d1c455e9fd5fe75624177b248f83ae2f3347746fd951fdf01ef"
+    },
+    {
+      "source": "E8_5.DA1",
+      "path": "YUWAKU/E8_5.DA1",
+      "size": 6190,
+      "sha256": "87dea98274d4acbe91f007fd864954dc540db7040fad81cf4c81a6c7ef447fa6"
+    },
+    {
+      "source": "E8_6.DA1",
+      "path": "YUWAKU/E8_6.DA1",
+      "size": 14510,
+      "sha256": "42152a653865106765b21010e3775b1280ffe864a74ed6f91b7e25096f84ab4d"
+    },
+    {
+      "source": "E8_7.DA1",
+      "path": "YUWAKU/E8_7.DA1",
+      "size": 14874,
+      "sha256": "2d4b6e82452a0904d9b36e4afb9e9b7a58cf19d76646a66c62aef4049a6d0893"
+    },
+    {
+      "source": "E8_8.DA1",
+      "path": "YUWAKU/E8_8.DA1",
+      "size": 4704,
+      "sha256": "2cde6ef8b4d037c1a60e2c394f52044bce80a4544561aa68693f9e684b1de677"
+    },
+    {
+      "source": "E9_1A.DA1",
+      "path": "YUWAKU/E9_1A.DA1",
+      "size": 16870,
+      "sha256": "e83b3d9d3faca8b776e49b7ffb25ace97005708ba5a8f8c4a8aeea0a69890a5f"
+    },
+    {
+      "source": "E9_1B.DA1",
+      "path": "YUWAKU/E9_1B.DA1",
+      "size": 16166,
+      "sha256": "9a8e39a258ecf1c2c0c9b3a92631a9a408ae44e8ab548d820177fd2726b7049e"
+    },
+    {
+      "source": "E9_2.DA1",
+      "path": "YUWAKU/E9_2.DA1",
+      "size": 13482,
+      "sha256": "5c36fe1f84a3d32af16fc6935de58588018ef58291802c2469f00db03324ceec"
+    },
+    {
+      "source": "E9_4A.DA1",
+      "path": "YUWAKU/E9_4A.DA1",
+      "size": 22826,
+      "sha256": "1fa4458affcc7908f1d226c515159589387732571362e756dfc680297e90a138"
+    },
+    {
+      "source": "EA_1B.DA1",
+      "path": "YUWAKU/EA_1B.DA1",
+      "size": 16440,
+      "sha256": "830739ff4d22c2533c351421da07b145760ee24d22171105316ca86a7cca7345"
+    },
+    {
+      "source": "EA_2A.DA1",
+      "path": "YUWAKU/EA_2A.DA1",
+      "size": 17670,
+      "sha256": "3710d23dcbb32c5f34bf95438d01cba318407c1c14d7a0cf5dcc640fe9eb1995"
+    },
+    {
+      "source": "EA_2B.DA1",
+      "path": "YUWAKU/EA_2B.DA1",
+      "size": 14362,
+      "sha256": "003167b9dccad24c6ba5af5dd32fdea34e8cf531e453230e83ae7cb6f892f9f0"
+    },
+    {
+      "source": "EB_1A.DA1",
+      "path": "YUWAKU/EB_1A.DA1",
+      "size": 21574,
+      "sha256": "3492c89cae22bf0c58112f10bcf0f3db0f9544ac08b8f0918f6bc2e03094f175"
+    },
+    {
+      "source": "EB_1B.DA1",
+      "path": "YUWAKU/EB_1B.DA1",
+      "size": 15624,
+      "sha256": "3edf18c409efdff7e2cb684fcdca7563ce1d58931e0be3e19d2ccefd1a868740"
+    },
+    {
+      "source": "EB_2.DA1",
+      "path": "YUWAKU/EB_2.DA1",
+      "size": 11884,
+      "sha256": "e7d7e2ccb9a1f48f60b6ada94e46082b52d307a6364d1d7bac421d2aa9fb45fe"
+    },
+    {
+      "source": "EC_1A.DA1",
+      "path": "YUWAKU/EC_1A.DA1",
+      "size": 16340,
+      "sha256": "f6b8367f223a32508a1d0bc357f03ab99e0a153c84dead06b2e070b814243013"
+    },
+    {
+      "source": "EC_1B.DA1",
+      "path": "YUWAKU/EC_1B.DA1",
+      "size": 13366,
+      "sha256": "3118239118d0e3557e9db0081451f341e28430af0e2dc567f04e5e633253614f"
+    },
+    {
+      "source": "EC_2.DA1",
+      "path": "YUWAKU/EC_2.DA1",
+      "size": 26052,
+      "sha256": "eecbb9d73aadd614207e8ecee0484c744d1dddde6306806664d10f58d2759f0d"
+    },
+    {
+      "source": "ED_2.DA1",
+      "path": "YUWAKU/ED_2.DA1",
+      "size": 8582,
+      "sha256": "133d0ede21aba3c673d45fc47416e36fae45c7161bc124a29d156825b2862c5b"
+    },
+    {
+      "source": "EE_1.DA1",
+      "path": "YUWAKU/EE_1.DA1",
+      "size": 20062,
+      "sha256": "b241ec4bc126d53ff111daa390ad47caa6addff5dd50cc3e8bdd4a9fe984aaa8"
+    },
+    {
+      "source": "EE_2.DA1",
+      "path": "YUWAKU/EE_2.DA1",
+      "size": 19138,
+      "sha256": "5c480ab5d10208ee4b93d5d5f7cc3d31696b4bc29c10e052730cf05dbf748141"
+    },
+    {
+      "source": "F2_3.DA1",
+      "path": "YUWAKU/F2_3.DA1",
+      "size": 24244,
+      "sha256": "39192343939fabd1d39b446f603681cf7965c43048ed2f21c397edca012e28b7"
+    },
+    {
+      "source": "F2_5.DA1",
+      "path": "YUWAKU/F2_5.DA1",
+      "size": 11648,
+      "sha256": "ec35dc3bc9e62dec47d8e3afa7e03bfad8ff0fd37054cfe8e85fb195ed5dad5a"
+    },
+    {
+      "source": "FAD_EMU2.BIN",
+      "path": "YUWAKU/FAD_EMU2.BIN",
+      "size": 554,
+      "sha256": "ff5aa1af5207bc38fddb993d91f4262ac6e13b8206ad41a1f552dbfb762a5115"
+    },
+    {
+      "source": "FDIPL.COM",
+      "path": "YUWAKU/FDIPL.COM",
+      "size": 308,
+      "sha256": "004a1cdcf41a4cff14e4a66788591c7a62c736ddfbd5101b0da178280b293e97"
+    },
+    {
+      "source": "FLAG0",
+      "path": "YUWAKU/FLAG0",
+      "size": 1024,
+      "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+      "source": "FLAG1",
+      "path": "YUWAKU/FLAG1",
+      "size": 1024,
+      "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+      "source": "FLAG2",
+      "path": "YUWAKU/FLAG2",
+      "size": 1024,
+      "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+      "source": "FLAG3",
+      "path": "YUWAKU/FLAG3",
+      "size": 1024,
+      "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+      "source": "FLAG4",
+      "path": "YUWAKU/FLAG4",
+      "size": 1024,
+      "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+      "source": "FLAG5",
+      "path": "YUWAKU/FLAG5",
+      "size": 1024,
+      "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+      "source": "FLAG_ST",
+      "path": "YUWAKU/FLAG_ST",
+      "size": 2,
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+    },
+    {
+      "source": "FRAME2.DA1",
+      "path": "YUWAKU/FRAME2.DA1",
+      "size": 785,
+      "sha256": "c3bbf038d3846778f32fe6a773c44994829153d905a9772f377bd7fc0f63e488"
+    },
+    {
+      "source": "G_000.DA1",
+      "path": "YUWAKU/G_000.DA1",
+      "size": 1008,
+      "sha256": "f76ad3729ec1083d9900e1e40d7a5f8f68787d612758b871af1c34de262fe75e"
+    },
+    {
+      "source": "G_001.DA1",
+      "path": "YUWAKU/G_001.DA1",
+      "size": 43952,
+      "sha256": "83238b64479eda1e2fe5cba4ec2af6d7464a0b305eb71106b7abd098dd833918"
+    },
+    {
+      "source": "G_002.DA1",
+      "path": "YUWAKU/G_002.DA1",
+      "size": 44584,
+      "sha256": "2e8082038aae78e708291eb6245e1b313e2234630caed967d28b068e184da1c8"
+    },
+    {
+      "source": "G_003.DA1",
+      "path": "YUWAKU/G_003.DA1",
+      "size": 26240,
+      "sha256": "248f4e07063c0a87541dd4e47f5922d64f39d4c6de3fcdb9f6fccd29cb072fd9"
+    },
+    {
+      "source": "G_004.DA1",
+      "path": "YUWAKU/G_004.DA1",
+      "size": 25774,
+      "sha256": "b3b32b447f2b8f93aaf9932f6e116b3e88b0507b88d4bf84eae6cd23e3e8979b"
+    },
+    {
+      "source": "G_005.DA1",
+      "path": "YUWAKU/G_005.DA1",
+      "size": 27354,
+      "sha256": "c5a88a317d667c117b162a3b4fcdf1696dba62b6a6612356df78222057ba31f9"
+    },
+    {
+      "source": "G_007.DA1",
+      "path": "YUWAKU/G_007.DA1",
+      "size": 20932,
+      "sha256": "cf87972e3a546330322204de426d987caffeda19612806a2abed28c21bfc738a"
+    },
+    {
+      "source": "G_009.DA1",
+      "path": "YUWAKU/G_009.DA1",
+      "size": 22628,
+      "sha256": "4ffa68bc78dff8599f6b389c243df0e3b7723b34515c07f7978f0f9f976b21cf"
+    },
+    {
+      "source": "G_00B.DA1",
+      "path": "YUWAKU/G_00B.DA1",
+      "size": 22698,
+      "sha256": "4868908c7ad19f966168b621f54a76eaf159445cbc231439c80bf11fc6da6a3e"
+    },
+    {
+      "source": "G_00C.DA1",
+      "path": "YUWAKU/G_00C.DA1",
+      "size": 21574,
+      "sha256": "f0de6ecb1e98bf3f36debb72b3f8c99bf33783af0e60ccf0f9aaf9f656c68bba"
+    },
+    {
+      "source": "G_00E.DA1",
+      "path": "YUWAKU/G_00E.DA1",
+      "size": 29774,
+      "sha256": "084961a281e83341a2a060ba57c3cde4f35757a3dd83b6fd0c863804d5e42096"
+    },
+    {
+      "source": "G_010.DA1",
+      "path": "YUWAKU/G_010.DA1",
+      "size": 22354,
+      "sha256": "80e28f83fabbc84762f7705ce2c5da7210b38579da6996f7325bf0500c252e72"
+    },
+    {
+      "source": "G_013.DA1",
+      "path": "YUWAKU/G_013.DA1",
+      "size": 22736,
+      "sha256": "143da11996c68de866b3747dabaa6ccbb6790bbf53c3632482bddc6902c94a23"
+    },
+    {
+      "source": "G_014.DA1",
+      "path": "YUWAKU/G_014.DA1",
+      "size": 25980,
+      "sha256": "3f4c60df0f1abd3d56b37d99d36264e7e6c3d0e042bd4873d3de50992d3ba2e4"
+    },
+    {
+      "source": "G_016.DA1",
+      "path": "YUWAKU/G_016.DA1",
+      "size": 23634,
+      "sha256": "6f0d0c5b2fdc535a063717bc063aeffce80c44e4d691d65b70d9489e5f39f0d9"
+    },
+    {
+      "source": "G_019.DA1",
+      "path": "YUWAKU/G_019.DA1",
+      "size": 16740,
+      "sha256": "dbca224475e95347b481391410a4230e70d3b390c3f44f8d930cce3e87a0afc0"
+    },
+    {
+      "source": "G_020.DA1",
+      "path": "YUWAKU/G_020.DA1",
+      "size": 23178,
+      "sha256": "aef31ec158cbb29bf99a2a19f84e3f448cc4aaa0888e9d4b942fe23b752cb4c4"
+    },
+    {
+      "source": "G_021.DA1",
+      "path": "YUWAKU/G_021.DA1",
+      "size": 22260,
+      "sha256": "2a2fa926ad2fe9da664e43f901ece211516400a23ab0dcf104fe4de72ff1d342"
+    },
+    {
+      "source": "G_023.DA1",
+      "path": "YUWAKU/G_023.DA1",
+      "size": 28104,
+      "sha256": "50b3c1434b387dea09b7a76ced13156b77cd5b33a467f197cb35d17c14609465"
+    },
+    {
+      "source": "G_024.DA1",
+      "path": "YUWAKU/G_024.DA1",
+      "size": 25484,
+      "sha256": "8d1b687bfc66275e2d9a54b5d5890e93ce611e2ebf096089381f1303590adfa3"
+    },
+    {
+      "source": "G_025.DA1",
+      "path": "YUWAKU/G_025.DA1",
+      "size": 22704,
+      "sha256": "b3350e2f1eefe9819e1c89f09abb2de9e2ac0655a320d76da78c7dc844e49579"
+    },
+    {
+      "source": "G_026.DA1",
+      "path": "YUWAKU/G_026.DA1",
+      "size": 22060,
+      "sha256": "586253e9dccd01cc4864b0850383a1bfa0c825e7944d8f046651d7245b12228c"
+    },
+    {
+      "source": "G_027.DA1",
+      "path": "YUWAKU/G_027.DA1",
+      "size": 23492,
+      "sha256": "b0e02c768c9d3f4b27b36b2327965e42dd98c71274af203bbb17c268d25b28ac"
+    },
+    {
+      "source": "G_028.DA1",
+      "path": "YUWAKU/G_028.DA1",
+      "size": 26594,
+      "sha256": "61d94fccb572ad3dfa9840e6578722176f53219df68d00a5d31d41e56e3dd72b"
+    },
+    {
+      "source": "G_02A.DA1",
+      "path": "YUWAKU/G_02A.DA1",
+      "size": 24106,
+      "sha256": "e75f8bbabcfdf417872b08952e375fac8563b92161ad679069d1a3fa3dc2d839"
+    },
+    {
+      "source": "G_02B.DA1",
+      "path": "YUWAKU/G_02B.DA1",
+      "size": 23348,
+      "sha256": "5126f15a062726e0aba84c8d64d28e76c928cfb92fce8580a3cf290d510ea230"
+    },
+    {
+      "source": "G_02C.DA1",
+      "path": "YUWAKU/G_02C.DA1",
+      "size": 17830,
+      "sha256": "2c529f20a7f05e764beb11cec75bdc79374d605d0694a68319d9458f8783ee2b"
+    },
+    {
+      "source": "G_02D.DA1",
+      "path": "YUWAKU/G_02D.DA1",
+      "size": 17214,
+      "sha256": "5d1ca1f8e6b6d28b1eb406a012767eba9872e9b818785a2fbdab6a9479c26898"
+    },
+    {
+      "source": "G_02E.DA1",
+      "path": "YUWAKU/G_02E.DA1",
+      "size": 29828,
+      "sha256": "390cf6808b3d56c61bf8bf378e4fb514e064753194b038b104332510a53344c6"
+    },
+    {
+      "source": "G_02F.DA1",
+      "path": "YUWAKU/G_02F.DA1",
+      "size": 22858,
+      "sha256": "3f5f27a9efd018e45ddcd0745ab7fc1d647316e77e334f2cbef7eec98f4bf454"
+    },
+    {
+      "source": "G_030.DA1",
+      "path": "YUWAKU/G_030.DA1",
+      "size": 25430,
+      "sha256": "af5f48abaaa9c495badbde31da991d5310d123626418fa53295df9061b59365a"
+    },
+    {
+      "source": "G_031.DA1",
+      "path": "YUWAKU/G_031.DA1",
+      "size": 24792,
+      "sha256": "8b7c527ae0cf7168075882d214ccbf7b271af0acd65ea65f8d4ce7d0b2e888c9"
+    },
+    {
+      "source": "G_032.DA1",
+      "path": "YUWAKU/G_032.DA1",
+      "size": 17960,
+      "sha256": "6fecbd86f6288a66ad1d5f8ff40917d8209e88d0edb9646281cad41d6315881b"
+    },
+    {
+      "source": "G_034.DA1",
+      "path": "YUWAKU/G_034.DA1",
+      "size": 26922,
+      "sha256": "925df1895fb6b6dc8d9b834689d2043952ffcc1a80e962b88796f3e9d6591111"
+    },
+    {
+      "source": "G_035.DA1",
+      "path": "YUWAKU/G_035.DA1",
+      "size": 23032,
+      "sha256": "6e91a8cba83aab855559c88e5db5404429522e580eaf7e696076df211c55842a"
+    },
+    {
+      "source": "G_038.DA1",
+      "path": "YUWAKU/G_038.DA1",
+      "size": 29168,
+      "sha256": "9da5c3401ecab588c20518e029671863f1783803e8b3205aafda9efbf9aa79ba"
+    },
+    {
+      "source": "G_040.DA1",
+      "path": "YUWAKU/G_040.DA1",
+      "size": 28384,
+      "sha256": "b9e307011e24d08e1c2aecb8a7f9ab613e3d9d1867edbc9e36bef720630f0681"
+    },
+    {
+      "source": "G_041.DA1",
+      "path": "YUWAKU/G_041.DA1",
+      "size": 26552,
+      "sha256": "09d67b31b0536247fefadb9e55f736e028117d3daee688c0267dfc8d79f53a76"
+    },
+    {
+      "source": "G_042.DA1",
+      "path": "YUWAKU/G_042.DA1",
+      "size": 24408,
+      "sha256": "ed354fb3bec3daa422a19f34afcb9cd07cc42dee84cebfb220c08dd2135f5458"
+    },
+    {
+      "source": "G_043.DA1",
+      "path": "YUWAKU/G_043.DA1",
+      "size": 17342,
+      "sha256": "d2b394200fc34b5599b15e042c956dddce401ff440a1d931d7d7131891b28f38"
+    },
+    {
+      "source": "G_045.DA1",
+      "path": "YUWAKU/G_045.DA1",
+      "size": 23006,
+      "sha256": "ea014b13e3906d5f33ed22e5286a6cf4091aea3014e2ad5c7ea51e66177559a2"
+    },
+    {
+      "source": "G_046.DA1",
+      "path": "YUWAKU/G_046.DA1",
+      "size": 27782,
+      "sha256": "5e9738e10ddb64ee7eb2f6177568032e3a4cba38db9457f1b7532674de697475"
+    },
+    {
+      "source": "G_048.DA1",
+      "path": "YUWAKU/G_048.DA1",
+      "size": 27878,
+      "sha256": "2de061ed2ca87aa350debc5c81b01ae3c6e6b391dc675a7ef5f82f34092e363b"
+    },
+    {
+      "source": "G_04A.DA1",
+      "path": "YUWAKU/G_04A.DA1",
+      "size": 25004,
+      "sha256": "d004644f8f474190bd9581643d01ba8d739ced2f53ffacd4d33567700aaadc05"
+    },
+    {
+      "source": "G_04C.DA1",
+      "path": "YUWAKU/G_04C.DA1",
+      "size": 23586,
+      "sha256": "13757ea41fcf8bf5f52d9ea29109b4b1e36feeaceaacd591ef255b56466f49a8"
+    },
+    {
+      "source": "G_04D.DA1",
+      "path": "YUWAKU/G_04D.DA1",
+      "size": 27462,
+      "sha256": "d8d594eefffd8b0441620e33dbeb5dd2753155505515bdb817dd5e5357e2c6af"
+    },
+    {
+      "source": "G_04E.DA1",
+      "path": "YUWAKU/G_04E.DA1",
+      "size": 27920,
+      "sha256": "e5fbcb2f46cd2ac69da4ef8913cb8738849b79821915a66d1f8f0342661f46b0"
+    },
+    {
+      "source": "G_04F.DA1",
+      "path": "YUWAKU/G_04F.DA1",
+      "size": 27614,
+      "sha256": "67f01ab6a8f19296414104f733412d62bf676c8341b7b10e79c2975d21338c66"
+    },
+    {
+      "source": "G_050.DA1",
+      "path": "YUWAKU/G_050.DA1",
+      "size": 26580,
+      "sha256": "211447b553f5efe1434241841b4e6cb5b5819e5b52d7b192d18ee028af7b4834"
+    },
+    {
+      "source": "G_051.DA1",
+      "path": "YUWAKU/G_051.DA1",
+      "size": 24184,
+      "sha256": "7795d0006f505661104af166522a8dfae82af15d5d08f1e6dc372f3ccccfe42b"
+    },
+    {
+      "source": "G_052.DA1",
+      "path": "YUWAKU/G_052.DA1",
+      "size": 22760,
+      "sha256": "bf3fe0f006b28140ed28cd18852a2430e7fa74015cad3fb054db5218747702aa"
+    },
+    {
+      "source": "G_053.DA1",
+      "path": "YUWAKU/G_053.DA1",
+      "size": 20266,
+      "sha256": "1491e6ebe2f22425fecec1986db41ed79545c71fd9132353b46e58af1350b79a"
+    },
+    {
+      "source": "G_054.DA1",
+      "path": "YUWAKU/G_054.DA1",
+      "size": 21618,
+      "sha256": "e0e9d2e32e9f20d56d6f9828bd5907c465d64d378d575fb55c32f72097b37a64"
+    },
+    {
+      "source": "G_055.DA1",
+      "path": "YUWAKU/G_055.DA1",
+      "size": 20814,
+      "sha256": "344718488b850da59956f1dd01497b7f5346ad90b46f281b0631d825181ce44a"
+    },
+    {
+      "source": "G_057.DA1",
+      "path": "YUWAKU/G_057.DA1",
+      "size": 25518,
+      "sha256": "e10ced35bfa26e991288b2751ad6671106327f0b1644efaea82221c8c4174178"
+    },
+    {
+      "source": "G_05A.DA1",
+      "path": "YUWAKU/G_05A.DA1",
+      "size": 25708,
+      "sha256": "1d7647fcea0d625cfd16d0591cbb8d8ded44f371855209720f330ba8a028e64c"
+    },
+    {
+      "source": "G_05B.DA1",
+      "path": "YUWAKU/G_05B.DA1",
+      "size": 26358,
+      "sha256": "8df2dbc2f6283ad7c2688ce97ea2497bca55a07f0f9381347b0f1f1652a7b872"
+    },
+    {
+      "source": "G_05C.DA1",
+      "path": "YUWAKU/G_05C.DA1",
+      "size": 24160,
+      "sha256": "366248b6a160d1cfc9b16481fb745f4a992208b5ff26f875d1a7690ca63ff2ad"
+    },
+    {
+      "source": "G_05D.DA1",
+      "path": "YUWAKU/G_05D.DA1",
+      "size": 16776,
+      "sha256": "a8aa5cbf7c6449324d69daa404dd6d7588f508ad43da8f651de0a53494f0a5b0"
+    },
+    {
+      "source": "G_05E.DA1",
+      "path": "YUWAKU/G_05E.DA1",
+      "size": 21008,
+      "sha256": "2fa4080aa3b8f83854bba6dffc75bace2dc75c40cf61345a7b38d1f38ed7ae6f"
+    },
+    {
+      "source": "G_05F.DA1",
+      "path": "YUWAKU/G_05F.DA1",
+      "size": 21778,
+      "sha256": "4d95a8760278568394abcb8aeeccb7ec63aa5b439cb33a714c34221394f55539"
+    },
+    {
+      "source": "G_061.DA1",
+      "path": "YUWAKU/G_061.DA1",
+      "size": 29314,
+      "sha256": "fb3a1812ecda62fb3c058afd5fc6d00ed0d17985bfe7024cdddcfcfff552bf70"
+    },
+    {
+      "source": "G_063.DA1",
+      "path": "YUWAKU/G_063.DA1",
+      "size": 27572,
+      "sha256": "bff5b7a09854b2f00924bb96a03b3d75f2eefa9dbd69c7f649726115854d0cde"
+    },
+    {
+      "source": "G_064.DA1",
+      "path": "YUWAKU/G_064.DA1",
+      "size": 20376,
+      "sha256": "144bca783f7102a785ea23c8407041d97a58fb73d35d5d673c3f01e6a470946f"
+    },
+    {
+      "source": "G_065.DA1",
+      "path": "YUWAKU/G_065.DA1",
+      "size": 27102,
+      "sha256": "b546709b70f61be59e0c08f26943d1a8cb1e0e646c5b0e588cc8ea846ab7d9b5"
+    },
+    {
+      "source": "G_066.DA1",
+      "path": "YUWAKU/G_066.DA1",
+      "size": 24946,
+      "sha256": "7b2bd1846d98c952491ee13b07c08eab39c16e43a5c2a915375f4e1d7c74ff45"
+    },
+    {
+      "source": "G_067.DA1",
+      "path": "YUWAKU/G_067.DA1",
+      "size": 17964,
+      "sha256": "b4c131d6b637b60bdee74158d18d22e0ecf511ce91ecd3084746c6f33731dfc0"
+    },
+    {
+      "source": "G_068.DA1",
+      "path": "YUWAKU/G_068.DA1",
+      "size": 28792,
+      "sha256": "e8f508a8051cf07f43160567b3c1a8a20c42eed9962d200adbbfd9500e93dddb"
+    },
+    {
+      "source": "G_070.DA1",
+      "path": "YUWAKU/G_070.DA1",
+      "size": 21566,
+      "sha256": "5f20e34da0a26b6c2f48425f95d4751a9251ba228e70863b244a0796987ee132"
+    },
+    {
+      "source": "G_072.DA1",
+      "path": "YUWAKU/G_072.DA1",
+      "size": 22562,
+      "sha256": "e21d033bf1683bb7961105e10ec9a6a4efd9f596e75238ea76db2595d64282c7"
+    },
+    {
+      "source": "G_073.DA1",
+      "path": "YUWAKU/G_073.DA1",
+      "size": 28076,
+      "sha256": "588463f85224c466ff1ae7c6a1087accc2a4ae10642bfd97f13f3b88902d4d54"
+    },
+    {
+      "source": "G_074.DA1",
+      "path": "YUWAKU/G_074.DA1",
+      "size": 17806,
+      "sha256": "1f5a7793356d2c06ce3b17e2d6f3891acba8ed0d7448d47bb71e3242085e2e2f"
+    },
+    {
+      "source": "G_079.DA1",
+      "path": "YUWAKU/G_079.DA1",
+      "size": 28714,
+      "sha256": "0f0461cb9546205b3b472b57783c20a472cabd3f3706b3c234a133d78083bdb7"
+    },
+    {
+      "source": "G_07B.DA1",
+      "path": "YUWAKU/G_07B.DA1",
+      "size": 19338,
+      "sha256": "d01c7e8ea103f1f2d7ea109ed580a928f00247877fbae758fd1cb7ddc666bd98"
+    },
+    {
+      "source": "G_07C.DA1",
+      "path": "YUWAKU/G_07C.DA1",
+      "size": 16062,
+      "sha256": "a113a05fc26a8cbd3afb923df108067117d1c24085fe03ecfa7f17690f969a19"
+    },
+    {
+      "source": "G_07D.DA1",
+      "path": "YUWAKU/G_07D.DA1",
+      "size": 43206,
+      "sha256": "41545b8ab09ba0f734f14f4f983627259820e0ead008289cff9a4762448858d3"
+    },
+    {
+      "source": "G_07E.DA1",
+      "path": "YUWAKU/G_07E.DA1",
+      "size": 21260,
+      "sha256": "c85737317269f6d0eefdba38b1146b6d45e8c8e0561fe3e4bdce6ccc37f1c063"
+    },
+    {
+      "source": "G_080.DA1",
+      "path": "YUWAKU/G_080.DA1",
+      "size": 20854,
+      "sha256": "f6103a320d1ba96d9699a102500a17bc05df352ab2ca4e6abc5b27dc6d07487e"
+    },
+    {
+      "source": "G_081.DA1",
+      "path": "YUWAKU/G_081.DA1",
+      "size": 27438,
+      "sha256": "78813bf9b9162c3f581baa7caf04a4a0cc07785337897374793bc7bd44cba6d3"
+    },
+    {
+      "source": "G_082.DA1",
+      "path": "YUWAKU/G_082.DA1",
+      "size": 23246,
+      "sha256": "8d42af75376c389950b97280f7aa071f1ba1966644d38e6ae75226a61718cdc8"
+    },
+    {
+      "source": "G_094L.DA1",
+      "path": "YUWAKU/G_094L.DA1",
+      "size": 35469,
+      "sha256": "4cdb8d2ee31f4160e972c4dd17848e9f6c544b2c1443bff75c2047a0a6d44360"
+    },
+    {
+      "source": "G_094R.DA1",
+      "path": "YUWAKU/G_094R.DA1",
+      "size": 37053,
+      "sha256": "dc146390f942443206a25c692e419b76c421152e22c06201aabc3d3880d0f11e"
+    },
+    {
+      "source": "G_09E.DA1",
+      "path": "YUWAKU/G_09E.DA1",
+      "size": 22880,
+      "sha256": "0307e9a9dbc430629884d597696aa93596940a463eecc95484499f75b7b5a3ba"
+    },
+    {
+      "source": "HDDINST.BAT",
+      "path": "YUWAKU/HDDINST.BAT",
+      "size": 482,
+      "sha256": "54ad90d98cbba1cf8eef95b16fdf3961fae58d4fcfb949253d1649434a7164f5"
+    },
+    {
+      "source": "IO98.SYS",
+      "path": "YUWAKU/IO98.SYS",
+      "size": 9523,
+      "sha256": "16cfcead72b8de479a6f6e4082d75fb6ce185d9e63e1cfb30e9390c90cff45e1"
+    },
+    {
+      "source": "IPL.BIN",
+      "path": "YUWAKU/IPL.BIN",
+      "size": 520,
+      "sha256": "fbdf1b22a7818356e5e1e914c3fcfb5b0506626e2a43b378549643039a70b02f"
+    },
+    {
+      "source": "MB3N.BIN",
+      "path": "YUWAKU/MB3N.BIN",
+      "size": 16199,
+      "sha256": "a650b09a02bc46ab469dfb65550ce88e7dcd32cb36fd2018092048f9fdcc0d16"
+    },
+    {
+      "source": "MEGDOS.SYS",
+      "path": "YUWAKU/MEGDOS.SYS",
+      "size": 17613,
+      "sha256": "93ef623a381db20454035deca22a2e45f3dfdb82731971a44862e258eafd5779"
+    },
+    {
+      "source": "MMB.BIN",
+      "path": "YUWAKU/MMB.BIN",
+      "size": 383,
+      "sha256": "f0354fb72515f040ecde5516c79e0a7340b316d0bdf4f048832066c0217e9bb0"
+    },
+    {
+      "source": "MUSIC.BIN",
+      "path": "YUWAKU/MUSIC.BIN",
+      "size": 7596,
+      "sha256": "42b2eb4cf82aeadcf2a8c34c81784154911354d0011c59856d56df3caec17fbc"
+    },
+    {
+      "source": "MUSIC1.OBJ",
+      "path": "YUWAKU/MUSIC1.OBJ",
+      "size": 3584,
+      "sha256": "df00d746f11f572b7f6ccd79171682a2f9bda0624fda384767537a591543c81b"
+    },
+    {
+      "source": "NUMBER.DA1",
+      "path": "YUWAKU/NUMBER.DA1",
+      "size": 1136,
+      "sha256": "17b91a3d50ead94802c4c604438cf374039b12bf7bfc85d87ca69db625ba0039"
+    },
+    {
+      "source": "N_BBAR_7.BIN",
+      "path": "YUWAKU/N_BBAR_7.BIN",
+      "size": 11905,
+      "sha256": "409f538a89159986f5f36def055706b1c374cf9facb8c28a8fe7a0b4d1031675"
+    },
+    {
+      "source": "N_BBAR_8.BIN",
+      "path": "YUWAKU/N_BBAR_8.BIN",
+      "size": 11027,
+      "sha256": "eeddd388445b7db0c2df125b87ec4b3ca765ee3d66182232fc79170080ed057a"
+    },
+    {
+      "source": "N_BDAI_6.BIN",
+      "path": "YUWAKU/N_BDAI_6.BIN",
+      "size": 6355,
+      "sha256": "083e217b2d2a244164571722b23ad1083e795d0ec626cffde3715a21ee14265e"
+    },
+    {
+      "source": "N_CITY_1.BIN",
+      "path": "YUWAKU/N_CITY_1.BIN",
+      "size": 5589,
+      "sha256": "77c419c1e2b01d192382a07edd28da0d51efaf53a1f9cbede14f09ce0079c362"
+    },
+    {
+      "source": "N_CITY_4.BIN",
+      "path": "YUWAKU/N_CITY_4.BIN",
+      "size": 12605,
+      "sha256": "56359b7ede6e3169dd1e4e8b37d8839d67908fcfbef998ca9b03f546b0d23b5b"
+    },
+    {
+      "source": "N_CLUB_0.BIN",
+      "path": "YUWAKU/N_CLUB_0.BIN",
+      "size": 1047,
+      "sha256": "cf20eda755a62fbca910c4ea9eaacb7742dab8f9f057e0fdfad0ff4e7d37dd5a"
+    },
+    {
+      "source": "N_CLUB_1.BIN",
+      "path": "YUWAKU/N_CLUB_1.BIN",
+      "size": 6010,
+      "sha256": "084f1f87ea5cb79f544410cb3c08f721e6a7dbca7e6666a04f5dbb1a3b61094b"
+    },
+    {
+      "source": "N_CLUB_2.BIN",
+      "path": "YUWAKU/N_CLUB_2.BIN",
+      "size": 4435,
+      "sha256": "dce3b29614d8498dc6943d64b9c465a7493b2a8c53f4aace648442a46ed70c50"
+    },
+    {
+      "source": "N_ED1_1.BIN",
+      "path": "YUWAKU/N_ED1_1.BIN",
+      "size": 8660,
+      "sha256": "ab2e639f54ac40dc88c716acab4223975438d3a979bc43a81297f78bf343e0eb"
+    },
+    {
+      "source": "N_ETC_2.BIN",
+      "path": "YUWAKU/N_ETC_2.BIN",
+      "size": 11681,
+      "sha256": "e542202b18e24d4eb8c02b7f5cb18a7692e6d2e53dad4ab4e3c8c6165ebed2bb"
+    },
+    {
+      "source": "N_ETC_3.BIN",
+      "path": "YUWAKU/N_ETC_3.BIN",
+      "size": 12396,
+      "sha256": "73a954e25ff77a7cbe94cbd6c5332decafebc987de6d74ac65b696c1ee82cb43"
+    },
+    {
+      "source": "N_ETC_4.BIN",
+      "path": "YUWAKU/N_ETC_4.BIN",
+      "size": 12401,
+      "sha256": "0acba09c9832e84682048183c234702b4bf2e4cf3bf7605fc85ee9cc214f774f"
+    },
+    {
+      "source": "N_ETC_6.BIN",
+      "path": "YUWAKU/N_ETC_6.BIN",
+      "size": 14690,
+      "sha256": "b2c308cffce0c4e1eaab62d39d3ac8157f61d7e08f29602c416813ef317438ab"
+    },
+    {
+      "source": "N_ETC_7.BIN",
+      "path": "YUWAKU/N_ETC_7.BIN",
+      "size": 14686,
+      "sha256": "87126eba61fc39ae25e0260b6cf181ceb95adb80c4b9e1c9838747a78de38a43"
+    },
+    {
+      "source": "N_ETC_8.BIN",
+      "path": "YUWAKU/N_ETC_8.BIN",
+      "size": 14674,
+      "sha256": "041ac154d4f987dd9edbbdbb03eb6d77e82cb5bcfedefcad9c8139d8f57090ba"
+    },
+    {
+      "source": "N_ETC_A.BIN",
+      "path": "YUWAKU/N_ETC_A.BIN",
+      "size": 14695,
+      "sha256": "57a8ae11433f49078866059874fe314b201f1e31c8932164b4dd44b35f087378"
+    },
+    {
+      "source": "N_EX1_1.BIN",
+      "path": "YUWAKU/N_EX1_1.BIN",
+      "size": 6324,
+      "sha256": "073f0f24f0856e06afa942fc7821a808511fb2d1c56c8177fde1f012d56e9a80"
+    },
+    {
+      "source": "N_EX1_2.BIN",
+      "path": "YUWAKU/N_EX1_2.BIN",
+      "size": 5722,
+      "sha256": "85c67ff7dfdc011fabcc7fc02bf42a57fe6af3e4aa7332444f95bd2a311723e2"
+    },
+    {
+      "source": "N_EX1_3.BIN",
+      "path": "YUWAKU/N_EX1_3.BIN",
+      "size": 6920,
+      "sha256": "51e1fda60465cc50f578e2ce3998f24adbb06dfa1e5e0e3c47cd39998ccc7312"
+    },
+    {
+      "source": "N_EX1_5.BIN",
+      "path": "YUWAKU/N_EX1_5.BIN",
+      "size": 6696,
+      "sha256": "569328890063c6bc558346ff330fc62d04e31939f45066499b6d61efe4d13769"
+    },
+    {
+      "source": "N_EX1_6.BIN",
+      "path": "YUWAKU/N_EX1_6.BIN",
+      "size": 6114,
+      "sha256": "6bd50669d5f0db3975cb8754d21e81f9e61040fb98fc087746cc73a751b19824"
+    },
+    {
+      "source": "N_EX1_7.BIN",
+      "path": "YUWAKU/N_EX1_7.BIN",
+      "size": 3604,
+      "sha256": "8c10371f3763d008df377717fcaef4e8850729d4431032eb124084395a5a6137"
+    },
+    {
+      "source": "N_EX1_9.BIN",
+      "path": "YUWAKU/N_EX1_9.BIN",
+      "size": 6605,
+      "sha256": "0dc4a791e33c7798310d83083eb2c25b3df5816a5d6e022ed7bd6931c63c81f2"
+    },
+    {
+      "source": "N_GAME_1.BIN",
+      "path": "YUWAKU/N_GAME_1.BIN",
+      "size": 11390,
+      "sha256": "1d7df43bfc1ab6762e86c4b10ff1bc8fe74a515fed3731bc02201ab7ea3c52dc"
+    },
+    {
+      "source": "N_GAME_3.BIN",
+      "path": "YUWAKU/N_GAME_3.BIN",
+      "size": 5282,
+      "sha256": "4cf876128d5f217626b3f53578ce3448b1268cc9464563fc1e8ec927289dafca"
+    },
+    {
+      "source": "N_HOTE_1.BIN",
+      "path": "YUWAKU/N_HOTE_1.BIN",
+      "size": 8136,
+      "sha256": "ec756763c3c1683c1bc11e5f36cb36f06e4287630026b24f0eebbe7679127c9d"
+    },
+    {
+      "source": "N_HOTE_A.BIN",
+      "path": "YUWAKU/N_HOTE_A.BIN",
+      "size": 5756,
+      "sha256": "e0d9d2ffbb1017c0b1afee46ef56377b0324e1d3931e15e37c156ab222890b04"
+    },
+    {
+      "source": "N_JIMU_0.BIN",
+      "path": "YUWAKU/N_JIMU_0.BIN",
+      "size": 5749,
+      "sha256": "fdfa8a4a7bc6e19af90c14c952d50437e49055661f60ab7a1077f804f3e64b47"
+    },
+    {
+      "source": "N_JIMU_1.BIN",
+      "path": "YUWAKU/N_JIMU_1.BIN",
+      "size": 5769,
+      "sha256": "531ef5addaa9e6400312747bdd423129317a3fb2d81418ee924497fef04dafa6"
+    },
+    {
+      "source": "N_JIMU_2.BIN",
+      "path": "YUWAKU/N_JIMU_2.BIN",
+      "size": 5876,
+      "sha256": "8972aab6f3f006ef46f0d77c64967f4aecb9b2eec79b07ff2745494007d3a601"
+    },
+    {
+      "source": "N_JIMU_3.BIN",
+      "path": "YUWAKU/N_JIMU_3.BIN",
+      "size": 5651,
+      "sha256": "e0964256d4efdcf537749c9820d0c93e35db94d235b46eb919c4ed11f98f7565"
+    },
+    {
+      "source": "N_JIMU_4.BIN",
+      "path": "YUWAKU/N_JIMU_4.BIN",
+      "size": 5851,
+      "sha256": "afc20cff8138b58fd8eaa3657aed8f5eec09544965dbf87161363b0141036f2e"
+    },
+    {
+      "source": "N_JIMU_5.BIN",
+      "path": "YUWAKU/N_JIMU_5.BIN",
+      "size": 4420,
+      "sha256": "c1e5682a7118be718748f16bda5c27f5f438bad9226df8008da7666b7065a037"
+    },
+    {
+      "source": "N_JIMU_6.BIN",
+      "path": "YUWAKU/N_JIMU_6.BIN",
+      "size": 4370,
+      "sha256": "bce767f5e960b97e8f38d9b25d2ccfe9372f6e91ce0811626d75f0976e778e9d"
+    },
+    {
+      "source": "N_JIMU_7.BIN",
+      "path": "YUWAKU/N_JIMU_7.BIN",
+      "size": 5602,
+      "sha256": "928cbf73b24455f2b06fe2c3cb968b35e68ae33ab8fd2e9d4f7b4f32ca43a164"
+    },
+    {
+      "source": "N_KOEN_1.BIN",
+      "path": "YUWAKU/N_KOEN_1.BIN",
+      "size": 16360,
+      "sha256": "3b9353178cae0cd0e71ad9ebd58ea0c510cf7a085edef512875119e04f4f38d6"
+    },
+    {
+      "source": "N_LOAD_.BIN",
+      "path": "YUWAKU/N_LOAD_.BIN",
+      "size": 1095,
+      "sha256": "c60faa68d6c7e21942d3cb503b6081cddd0ae89edd768308ef0baba05142dd1e"
+    },
+    {
+      "source": "N_NOMI_1.BIN",
+      "path": "YUWAKU/N_NOMI_1.BIN",
+      "size": 9862,
+      "sha256": "be5dce2a24c36c0d4f0f36bc4e764535f512fc984b347c67dea60918aabe2524"
+    },
+    {
+      "source": "N_OPEN_.BIN",
+      "path": "YUWAKU/N_OPEN_.BIN",
+      "size": 12736,
+      "sha256": "fec036e52cbe8d94cd1efcaa4639f2853f642a39f76ec7e71acec65abd9ea888"
+    },
+    {
+      "source": "N_OPEN_1.BIN",
+      "path": "YUWAKU/N_OPEN_1.BIN",
+      "size": 12614,
+      "sha256": "45923ac7f00e37ab27174a4f277db31c4a3acccb776ee62286663613afdab5fa"
+    },
+    {
+      "source": "N_OPEN_2.BIN",
+      "path": "YUWAKU/N_OPEN_2.BIN",
+      "size": 12478,
+      "sha256": "4e0f14724be1a57be734ea9c8b9e5ba5cce60d28b4cdff67cfb18d18ccdbac69"
+    },
+    {
+      "source": "N_POLI_1.BIN",
+      "path": "YUWAKU/N_POLI_1.BIN",
+      "size": 2487,
+      "sha256": "1cd113e8f3af54ab1fe4f034c84caebe49a1bada71e6f270bb158de79833aa74"
+    },
+    {
+      "source": "N_START.BIN",
+      "path": "YUWAKU/N_START.BIN",
+      "size": 382,
+      "sha256": "cfb219044c23e9483516fd4a96d96cd8e95d32d5c1c99801a744855658aec4ba"
+    },
+    {
+      "source": "N_YASI_A.BIN",
+      "path": "YUWAKU/N_YASI_A.BIN",
+      "size": 3447,
+      "sha256": "a8b313e48dd4525083b0ea8d6df8ab34d254f6b99c854285f8a3f8159f1bffe6"
+    },
+    {
+      "source": "N_YASI_B.BIN",
+      "path": "YUWAKU/N_YASI_B.BIN",
+      "size": 9653,
+      "sha256": "92dbb78b7523a084cec63ca48a8abfae283f02ba5821d16883e54d5a5159b1e7"
+    },
+    {
+      "source": "SBGM0.OBJ",
+      "path": "YUWAKU/SBGM0.OBJ",
+      "size": 512,
+      "sha256": "cb90a71e1aca9a70a334d2ffcd149efe95f4a535d0b22d936f777b456141f435"
+    },
+    {
+      "source": "SBGM1.OBJ",
+      "path": "YUWAKU/SBGM1.OBJ",
+      "size": 768,
+      "sha256": "1baf42ee5b7c10527a1af95bd0215b98d6d93958d947c57f3d47781be8cf89b9"
+    },
+    {
+      "source": "SBGM2.OBJ",
+      "path": "YUWAKU/SBGM2.OBJ",
+      "size": 512,
+      "sha256": "ebda8cb26aa598e4312253c7e5678fd9c8be5605cd467363d9de26a23b2e2cf8"
+    },
+    {
+      "source": "SBGM3.OBJ",
+      "path": "YUWAKU/SBGM3.OBJ",
+      "size": 512,
+      "sha256": "7aa88ee5dba175cd4aa579a4b5a5806b43bf03ed145a4e8af7b82a7e616f3224"
+    },
+    {
+      "source": "SE0.OBJ",
+      "path": "YUWAKU/SE0.OBJ",
+      "size": 256,
+      "sha256": "8f54418d095917b47a2e61c707b0787399d7fad64296856654e6384348746088"
+    },
+    {
+      "source": "SE1.OBJ",
+      "path": "YUWAKU/SE1.OBJ",
+      "size": 256,
+      "sha256": "c626fd8b258ca15a89020b2bd7f773b66df54e886561c86a290ce99849df47eb"
+    },
+    {
+      "source": "SE2.OBJ",
+      "path": "YUWAKU/SE2.OBJ",
+      "size": 256,
+      "sha256": "8c26f495c8a9e487bf996b74a6279fb846eb29de87361c7b48f0e891542c0ddb"
+    },
+    {
+      "source": "SE3.OBJ",
+      "path": "YUWAKU/SE3.OBJ",
+      "size": 256,
+      "sha256": "2ee38147a6603c793c242c4db7fd3ff2ec97438768ec3602989c277768b4e3b8"
+    },
+    {
+      "source": "SE4.OBJ",
+      "path": "YUWAKU/SE4.OBJ",
+      "size": 512,
+      "sha256": "611b362abcb402fcec6679157cd7170555c2581936c232b6079b25874b7e2a7f"
+    },
+    {
+      "source": "SE5.OBJ",
+      "path": "YUWAKU/SE5.OBJ",
+      "size": 256,
+      "sha256": "6f52c130d7cc9abf60714496874591e3bb4d56a4b7cc12dbd6313993586ad8c4"
+    },
+    {
+      "source": "SE6.OBJ",
+      "path": "YUWAKU/SE6.OBJ",
+      "size": 256,
+      "sha256": "ce912edeed674499000aa6353d70e4f28cbbe17a96e08fd974cd25ba3c610011"
+    },
+    {
+      "source": "SE7.OBJ",
+      "path": "YUWAKU/SE7.OBJ",
+      "size": 256,
+      "sha256": "1ee9ca228aa96af31982b194c1d18170533799aa5da9dac881fad9553c5c41c1"
+    },
+    {
+      "source": "T2.DA1",
+      "path": "YUWAKU/T2.DA1",
+      "size": 1808,
+      "sha256": "13b1cee979540f8a80be673f959e0592f10f3e9e49ffa4538f9e7407064365fc"
+    },
+    {
+      "source": "YUWAKU.COM",
+      "path": "YUWAKU/YUWAKU.COM",
+      "size": 262,
+      "sha256": "af4a24363b4646d9524fa1a5644ef4fcbd3eaaa9615b38f6047ef0e30b1592bd"
+    },
+    {
+      "source": "A1_D.DA1",
+      "path": "OMAKE/A1_D.DA1",
+      "size": 15942,
+      "sha256": "5575216d68e3e2f0a5f0fe9fe995d0ca11cff31f496704d122f2e99adf063c0e"
+    },
+    {
+      "source": "A3_5.DA1",
+      "path": "OMAKE/A3_5.DA1",
+      "size": 30118,
+      "sha256": "947fd2681260903df73b0ffb7c8eaf714711882c29248aad4a6a61d30ef59e78"
+    },
+    {
+      "source": "A3_9.DA1",
+      "path": "OMAKE/A3_9.DA1",
+      "size": 30703,
+      "sha256": "e4bd397a52e069585db156d73ffedb0b5c3764d150793304e7c81307eec47c65"
+    },
+    {
+      "source": "A3_B.DA1",
+      "path": "OMAKE/A3_B.DA1",
+      "size": 45405,
+      "sha256": "300d43253f71925707041c9b1fb008568e8f3efb7e196eda1564763a65bb1c8e"
+    },
+    {
+      "source": "A3_C.DA1",
+      "path": "OMAKE/A3_C.DA1",
+      "size": 25781,
+      "sha256": "26476a95d78418e6a753e85d3f240f0aa76c35e86ff8b1bd0ae21dd1cfd6e007"
+    },
+    {
+      "source": "A5_C.DA1",
+      "path": "OMAKE/A5_C.DA1",
+      "size": 22059,
+      "sha256": "86048da5d4d6888ebd90c8f5d8beb594715efec29347219bb2519fa8a49ac2c5"
+    },
+    {
+      "source": "A7_7.DA1",
+      "path": "OMAKE/A7_7.DA1",
+      "size": 13335,
+      "sha256": "dfeafbe183d2873e1e6106be3c0f844eeef5d9263e64dd07391c7454073e6540"
+    },
+    {
+      "source": "A8_8.DA1",
+      "path": "OMAKE/A8_8.DA1",
+      "size": 25229,
+      "sha256": "832891768c2032d4b6357bda53d5b9101f3572ad741d733d05ecbec3636fa8fa"
+    },
+    {
+      "source": "A8_9.DA1",
+      "path": "OMAKE/A8_9.DA1",
+      "size": 23160,
+      "sha256": "adc59adc873457767446a1100cca1b9c2b3b257ac2aeacb4a5a7554c7efcbf73"
+    },
+    {
+      "source": "A9_6.DA1",
+      "path": "OMAKE/A9_6.DA1",
+      "size": 35784,
+      "sha256": "2f6b80b9f2f59070d0ce1fac8feb5b2e622cfbf0be1e857b2aeec01a4ab86227"
+    },
+    {
+      "source": "AA_6H.DA1",
+      "path": "OMAKE/AA_6H.DA1",
+      "size": 27980,
+      "sha256": "82d9ffff6366d9d582fdd983936a2cbc057427cff030427acb9d83c0072d57c4"
+    },
+    {
+      "source": "AA_6L.DA1",
+      "path": "OMAKE/AA_6L.DA1",
+      "size": 20549,
+      "sha256": "a050a87441e53273211495b046bcef02f0d1f3a7c8ee7204a0bb8cbe05f7b536"
+    },
+    {
+      "source": "BGM00.OBJ",
+      "path": "OMAKE/BGM00.OBJ",
+      "size": 2048,
+      "sha256": "6bf435861aa388fd258da505de123fbf6718910a5902c3537cdf2aae0771b97d"
+    },
+    {
+      "source": "BGM02.OBJ",
+      "path": "OMAKE/BGM02.OBJ",
+      "size": 1792,
+      "sha256": "75673ef74d127977500ef23aec4065a215ecb8843008a845fe5eda210356dd0e"
+    },
+    {
+      "source": "BGM03.OBJ",
+      "path": "OMAKE/BGM03.OBJ",
+      "size": 2048,
+      "sha256": "2bc694ff4cedf92394b928a8d6fbf70636fc520fb495437c6c2db46aa04745da"
+    },
+    {
+      "source": "CINEMA.BIN",
+      "path": "OMAKE/CINEMA.BIN",
+      "size": 63672,
+      "sha256": "94d82fe2005db67216604f92206fd53c3330ffcf4baf9a5a388ce61e1f305a9b"
+    },
+    {
+      "source": "CONFIG.SYS",
+      "path": "OMAKE/CONFIG.SYS",
+      "size": 40,
+      "sha256": "57a83eb1c00b7217d7ba17ef7683880862a2adc63fdc7a05e2fc908b22241c1d"
+    },
+    {
+      "source": "D3.DA1",
+      "path": "OMAKE/D3.DA1",
+      "size": 11480,
+      "sha256": "10a92268b9e1d555b5bc65acc5acb20ff866d517c59cf72256cc42c3f126e8a1"
+    },
+    {
+      "source": "E4_2A.DA1",
+      "path": "OMAKE/E4_2A.DA1",
+      "size": 19312,
+      "sha256": "0dc51cf2113c7307b7d5055e977f041c73616cf178ab204815e953373022c6a3"
+    },
+    {
+      "source": "E4_2B.DA1",
+      "path": "OMAKE/E4_2B.DA1",
+      "size": 16122,
+      "sha256": "a013b8d5b6a29ff9030ba2a50dbcffe0c108eb1004717ed7367f7631633b8db7"
+    },
+    {
+      "source": "E6_2.DA1",
+      "path": "OMAKE/E6_2.DA1",
+      "size": 7531,
+      "sha256": "9b8be47cafe8150d96a666f35cd5feddc718b4037267b97f94c0ee164c33b87b"
+    },
+    {
+      "source": "E7_4.DA1",
+      "path": "OMAKE/E7_4.DA1",
+      "size": 17063,
+      "sha256": "ce2fa3f198dc0ad99e0cff9b81e849150cd311490fede093e97190c85821e33f"
+    },
+    {
+      "source": "E9_2.DA1",
+      "path": "OMAKE/E9_2.DA1",
+      "size": 11718,
+      "sha256": "3d6e08ba2f15a245cc94a95811d380d8ab16e393701c68662eef6e1d9123246e"
+    },
+    {
+      "source": "FAD_EMU2.BIN",
+      "path": "OMAKE/FAD_EMU2.BIN",
+      "size": 554,
+      "sha256": "ff5aa1af5207bc38fddb993d91f4262ac6e13b8206ad41a1f552dbfb762a5115"
+    },
+    {
+      "source": "FDIPL.COM",
+      "path": "OMAKE/FDIPL.COM",
+      "size": 308,
+      "sha256": "004a1cdcf41a4cff14e4a66788591c7a62c736ddfbd5101b0da178280b293e97"
+    },
+    {
+      "source": "G_000.DA1",
+      "path": "OMAKE/G_000.DA1",
+      "size": 1648,
+      "sha256": "383d7078e68c5da73b2badd6bad498e74ad3dac2a79bae8fb09ac6d6167e37c7"
+    },
+    {
+      "source": "G_004.DA1",
+      "path": "OMAKE/G_004.DA1",
+      "size": 21203,
+      "sha256": "a17bb2d482236a6662a4be425a20b0b6ba80038650d155c85265259f14b83f4c"
+    },
+    {
+      "source": "G_023.DA1",
+      "path": "OMAKE/G_023.DA1",
+      "size": 22621,
+      "sha256": "a5cb4e08d5249ba1816c0de9a663f24bdb7ff5e5504123dfa4e40135bfe12717"
+    },
+    {
+      "source": "G_024.DA1",
+      "path": "OMAKE/G_024.DA1",
+      "size": 20760,
+      "sha256": "60098018cf2816716f9ab643bff9e3fe514138a15587176a9a6f60563fbb1609"
+    },
+    {
+      "source": "G_027.DA1",
+      "path": "OMAKE/G_027.DA1",
+      "size": 19822,
+      "sha256": "464834bf02b6c0e22cbf4621de3bdddc7efd36bd9e812668134503bf14899166"
+    },
+    {
+      "source": "G_041.DA1",
+      "path": "OMAKE/G_041.DA1",
+      "size": 20433,
+      "sha256": "6a52464b502cc4f0ded1956e0310ed2d10d9f2b6683f7bac3caaf2388aabf2a4"
+    },
+    {
+      "source": "G_043.DA1",
+      "path": "OMAKE/G_043.DA1",
+      "size": 14724,
+      "sha256": "b33a25cec84cf4cfb93a94022e60ce17da904b814b59234d321a8258a7875497"
+    },
+    {
+      "source": "G_04A.DA1",
+      "path": "OMAKE/G_04A.DA1",
+      "size": 20646,
+      "sha256": "7745c67180fba799583fe268bb41607737ad82a5088cd2a765ca1769ed1ee0c3"
+    },
+    {
+      "source": "G_04C.DA1",
+      "path": "OMAKE/G_04C.DA1",
+      "size": 19443,
+      "sha256": "f6ed89f4a3f321d89ccd631eaa0371c8e86bb868c078675d2e6d53b7a35b6d80"
+    },
+    {
+      "source": "G_05B.DA1",
+      "path": "OMAKE/G_05B.DA1",
+      "size": 20404,
+      "sha256": "d2ae328cf2d093634c581d7daa8a5f7f7b18ce010beecac84e140795d9776654"
+    },
+    {
+      "source": "G_05D.DA1",
+      "path": "OMAKE/G_05D.DA1",
+      "size": 14449,
+      "sha256": "9c44d157574c418c8e7ac1e84e2e60ca74c33ecfd262f0d63ecfc5b8a6ef3898"
+    },
+    {
+      "source": "G_078.DA1",
+      "path": "OMAKE/G_078.DA1",
+      "size": 17797,
+      "sha256": "72ab90ee044d681ca561f6b5bfcba0be4fd7a10aa72cd322f651572cd05723b4"
+    },
+    {
+      "source": "G_093.DA1",
+      "path": "OMAKE/G_093.DA1",
+      "size": 25512,
+      "sha256": "784e97b2f35a501f770cbe21a46befdc5e5fc5372e3b8bad0daf51bc4dcac407"
+    },
+    {
+      "source": "G_095.DA1",
+      "path": "OMAKE/G_095.DA1",
+      "size": 21133,
+      "sha256": "8b35dbe653590d5b91db13d2595f80280bb8af01a02d83be070511a70c223ffb"
+    },
+    {
+      "source": "G_097.DA1",
+      "path": "OMAKE/G_097.DA1",
+      "size": 31416,
+      "sha256": "a9ffede525f0ac475a4841de6d6299f07a1841033aca7744a8ac12c964923281"
+    },
+    {
+      "source": "G_0A0.DA1",
+      "path": "OMAKE/G_0A0.DA1",
+      "size": 16138,
+      "sha256": "bc4a042c52729b1a618d69b7dffefe92fa941282cb454be0f56026b3f93fb41b"
+    },
+    {
+      "source": "G_0A2.DA1",
+      "path": "OMAKE/G_0A2.DA1",
+      "size": 22894,
+      "sha256": "c66e0ccb0189d66b7ff4c1d1748cee2d3652118ef96e9556ddead210465c57f2"
+    },
+    {
+      "source": "G_0A3.DA1",
+      "path": "OMAKE/G_0A3.DA1",
+      "size": 13707,
+      "sha256": "41f5f4ce15467200087e7f91a8397717a89cb812527dd4e6d05980becd49756a"
+    },
+    {
+      "source": "G_0A4.DA1",
+      "path": "OMAKE/G_0A4.DA1",
+      "size": 15291,
+      "sha256": "61cb8d9c3dee34d3c216cfb848e27f158b49acd2394395ca8ae381f17f0b48f3"
+    },
+    {
+      "source": "G_0A6.DA1",
+      "path": "OMAKE/G_0A6.DA1",
+      "size": 17899,
+      "sha256": "490df5dbcdb941a6fbb31c6dbee399b678da68d6aa809e185bc0e9fc2a0aae31"
+    },
+    {
+      "source": "G_0A7.DA1",
+      "path": "OMAKE/G_0A7.DA1",
+      "size": 21251,
+      "sha256": "228541a5787f304e290c6f38815e548194c0f81b39752c8535be36739a5dcadc"
+    },
+    {
+      "source": "G_0B0.DA1",
+      "path": "OMAKE/G_0B0.DA1",
+      "size": 24416,
+      "sha256": "295f021426cc612c548d1e6fcb5660edb00ef10947794b53841021ef27a42823"
+    },
+    {
+      "source": "G_0B2.DA1",
+      "path": "OMAKE/G_0B2.DA1",
+      "size": 23199,
+      "sha256": "f746d81cea9ea5de480e473d36a71c10d261d9e666c11903725fd7fd649ceae1"
+    },
+    {
+      "source": "G_0B3.DA1",
+      "path": "OMAKE/G_0B3.DA1",
+      "size": 23039,
+      "sha256": "a4a0cb84cd5855f1e133b4b34e1112cbbc10beeebaddac0cb3621e8aa8910e39"
+    },
+    {
+      "source": "G_0B4.DA1",
+      "path": "OMAKE/G_0B4.DA1",
+      "size": 16455,
+      "sha256": "74c61804331b6ab31ee915183f6744e508911bb8f19319235909d22e0dbb9cb8"
+    },
+    {
+      "source": "G_0B5.DA1",
+      "path": "OMAKE/G_0B5.DA1",
+      "size": 17918,
+      "sha256": "19215200ffe9402d59848c9c3e0ba855f9732452852750d6403de2486b91f272"
+    },
+    {
+      "source": "IO98.SYS",
+      "path": "OMAKE/IO98.SYS",
+      "size": 9523,
+      "sha256": "16cfcead72b8de479a6f6e4082d75fb6ce185d9e63e1cfb30e9390c90cff45e1"
+    },
+    {
+      "source": "IPL.BIN",
+      "path": "OMAKE/IPL.BIN",
+      "size": 520,
+      "sha256": "fbdf1b22a7818356e5e1e914c3fcfb5b0506626e2a43b378549643039a70b02f"
+    },
+    {
+      "source": "MB3N.BIN",
+      "path": "OMAKE/MB3N.BIN",
+      "size": 16199,
+      "sha256": "a650b09a02bc46ab469dfb65550ce88e7dcd32cb36fd2018092048f9fdcc0d16"
+    },
+    {
+      "source": "MEGDOS.SYS",
+      "path": "OMAKE/MEGDOS.SYS",
+      "size": 17613,
+      "sha256": "93ef623a381db20454035deca22a2e45f3dfdb82731971a44862e258eafd5779"
+    },
+    {
+      "source": "MMB.BIN",
+      "path": "OMAKE/MMB.BIN",
+      "size": 383,
+      "sha256": "f0354fb72515f040ecde5516c79e0a7340b316d0bdf4f048832066c0217e9bb0"
+    },
+    {
+      "source": "MUSIC.BIN",
+      "path": "OMAKE/MUSIC.BIN",
+      "size": 7596,
+      "sha256": "42b2eb4cf82aeadcf2a8c34c81784154911354d0011c59856d56df3caec17fbc"
+    },
+    {
+      "source": "MUSIC1.OBJ",
+      "path": "OMAKE/MUSIC1.OBJ",
+      "size": 3584,
+      "sha256": "df00d746f11f572b7f6ccd79171682a2f9bda0624fda384767537a591543c81b"
+    },
+    {
+      "source": "N_ASUKA1.BIN",
+      "path": "OMAKE/N_ASUKA1.BIN",
+      "size": 1705,
+      "sha256": "fc94c1a373ee91bb95072a1c40717396c372a7bd6268d2277035a1a467b5e1fc"
+    },
+    {
+      "source": "N_ASUKA2.BIN",
+      "path": "OMAKE/N_ASUKA2.BIN",
+      "size": 4567,
+      "sha256": "8b599cc44b2220b9682b3d7e6af3ecb2f6d9ea8c8cebd4bf247cb35cffee1669"
+    },
+    {
+      "source": "N_ERI.BIN",
+      "path": "OMAKE/N_ERI.BIN",
+      "size": 3139,
+      "sha256": "c147140d44c4e2a9defbd332099307c95073c311e25eae454a47d6002176cb8e"
+    },
+    {
+      "source": "N_KANAME.BIN",
+      "path": "OMAKE/N_KANAME.BIN",
+      "size": 3151,
+      "sha256": "6c3cc1e214d7d948e53d2e40ab38562264b7d0954983b612c88183e81439d537"
+    },
+    {
+      "source": "N_MAO.BIN",
+      "path": "OMAKE/N_MAO.BIN",
+      "size": 2865,
+      "sha256": "391e080964a9bfd2ac6f505817d010d773fb723fcb033eba47c3ecb436778910"
+    },
+    {
+      "source": "N_MIKI.BIN",
+      "path": "OMAKE/N_MIKI.BIN",
+      "size": 5556,
+      "sha256": "c2bde83aa66144ee90ad788c002c4d1048919bdc3be4558120247bafe4127a19"
+    },
+    {
+      "source": "N_OMAKE_.BIN",
+      "path": "OMAKE/N_OMAKE_.BIN",
+      "size": 1158,
+      "sha256": "54cb1795df5bceea088d3f9bdfd33367122bf05c2b8213fe9c56c3673ae3642e"
+    },
+    {
+      "source": "N_START.BIN",
+      "path": "OMAKE/N_START.BIN",
+      "size": 179,
+      "sha256": "89b81ff9ba9df29b5bf781cff8d633b57188f57d310b72b2ef2f4dd4930f2bc5"
+    },
+    {
+      "source": "SD_OP.DA1",
+      "path": "OMAKE/SD_OP.DA1",
+      "size": 35051,
+      "sha256": "957bb12d24df656ca9945a0090ba33905fce64e87a5ecf12a8e5af0fe8555c6f"
+    },
+    {
+      "source": "T2.DA1",
+      "path": "OMAKE/T2.DA1",
+      "size": 2157,
+      "sha256": "8ff46e8e2c1190bf0c639f3ddcef3ec338c44226268072f1a5d4a79413f79440"
+    },
+    {
+      "source": "YUWAKU.COM",
+      "path": "OMAKE/YUWAKU.COM",
+      "size": 262,
+      "sha256": "af4a24363b4646d9524fa1a5644ef4fcbd3eaaa9615b38f6047ef0e30b1592bd"
+    }
+  ]
+}

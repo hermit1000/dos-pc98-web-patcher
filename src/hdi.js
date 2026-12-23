@@ -49,7 +49,7 @@
       const root=start+(reserved+fats*fatSize)*s, data=root+Math.ceil(entries*32/s)*s, count=Math.floor((start+total*s-data)/(s*c)), bits=count<4085?12:16;
       if (count<1||count>=65525||Math.ceil((count+2)*bits/8)>fatSize*s) throw Error('지원하지 않는 FAT');
       const volume={start,s,c,fats,fatSize,root,entries,data,count,bits,fat:start+reserved*s,clusterSize:s*c};
-      for(let n=1;n<fats;n++) for(let i=0;i<fatSize*s;i++) if(this.bytes[volume.fat+i]!==this.bytes[volume.fat+n*fatSize*s+i]) throw Error('FAT 사본 불일치');
+      for(let n=1;n<fats;n++) for(let i=0;i<Math.ceil((count+2)*bits/8);i++) if(this.bytes[volume.fat+i]!==this.bytes[volume.fat+n*fatSize*s+i]) throw Error('FAT 사본 불일치');
       return volume;
     }
     fat(v,n,value) {
@@ -98,6 +98,35 @@
       for(const n of old)this.fat(v,n,0);
       chain.forEach((n,i)=>{this.fat(v,n,chain[i+1]||(v.bits===12?0xfff:0xffff));const p=v.data+(n-2)*v.clusterSize;this.bytes.fill(0,p,p+v.clusterSize);this.bytes.set(bytes.subarray(i*v.clusterSize,(i+1)*v.clusterSize),p);});
       this.view.setUint16(entry.p+26,chain[0]||0,true);this.view.setUint32(entry.p+28,bytes.length,true);entry.size=bytes.length;
+    }
+    putFile(path, bytes, volume = this.volumes[0]) {
+      const parts=path.split('/');
+      if(parts.some(part=>! /^[A-Z0-9_!#$%&'()@^`{}~-]{1,8}(\.[A-Z0-9_!#$%&'()@^`{}~-]{1,3})?$/i.test(part))) throw Error('설치 경로는 DOS 8.3 이름이어야 합니다.');
+      let first=null;
+      const create=(name, directory)=>{
+        const positions=this.positions(volume,first);
+        let p=positions.find(p=>this.bytes[p]!==229&&this.bytes[p]!==0&&new TextDecoder('shift-jis').decode(this.bytes.subarray(p,p+8)).trim().toUpperCase()+(this.bytes.subarray(p+8,p+11).some(x=>x!==32)?'.'+new TextDecoder('shift-jis').decode(this.bytes.subarray(p+8,p+11)).trim().toUpperCase():'')===name.toUpperCase());
+        if(p!==undefined){if(Boolean(this.bytes[p+11]&16)!==directory)throw Error('설치 경로가 기존 파일과 충돌합니다.');return p;}
+        let i=positions.findIndex(p=>!this.bytes[p]||this.bytes[p]===229);
+        if(i<0){
+          if(first===null)throw Error('HDI 루트 디렉터리에 빈 항목이 없습니다.');
+          let n=2;while(n<volume.count+2&&this.fat(volume,n)!==0)n++;
+          if(n>=volume.count+2)throw Error('HDI 공간이 부족합니다.');
+          const chain=this.chain(volume,first);this.fat(volume,chain.at(-1),n);this.fat(volume,n,volume.bits===12?0xfff:0xffff);
+          const at=volume.data+(n-2)*volume.clusterSize;this.bytes.fill(0,at,at+volume.clusterSize);
+          i=positions.length;for(let offset=0;offset<volume.clusterSize;offset+=32)positions.push(at+offset);
+        }
+        p=positions[i];const end=!this.bytes[p];this.bytes.fill(0,p,p+32);
+        const [base,ext='']=name.toUpperCase().split('.');this.bytes.set(new TextEncoder().encode(base.padEnd(8)+ext.padEnd(3)),p);this.bytes[p+11]=directory?16:32;
+        if(end&&i+1<positions.length)this.bytes[positions[i+1]]=0;
+        if(directory){let n=2;while(n<volume.count+2&&this.fat(volume,n)!==0)n++;if(n>=volume.count+2)throw Error('HDI 공간이 부족합니다.');this.fat(volume,n,volume.bits===12?0xfff:0xffff);this.view.setUint16(p+26,n,true);const at=volume.data+(n-2)*volume.clusterSize;this.bytes.fill(0,at,at+volume.clusterSize);for(const [offset,label,cluster] of [[0,'.          ',n],[32,'..         ',first||0]]){this.bytes.set(new TextEncoder().encode(label),at+offset);this.bytes[at+offset+11]=16;this.view.setUint16(at+offset+26,cluster,true);}}
+        return p;
+      };
+      for(const part of parts.slice(0,-1))first=this.view.getUint16(create(part,true)+26,true);
+      const p=create(parts.at(-1),false);
+      let entry=this.files.find(e=>e.volume===volume&&e.p===p);
+      if(!entry){entry={path,name:parts.at(-1),p,size:0,volume};this.files.push(entry);}
+      this.write(entry,bytes);return entry;
     }
     putVersion(sibling,bytes) {
       const path=sibling.path.split('/').slice(0,-1).concat('KPATCH.TXT').join('/');
