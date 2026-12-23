@@ -22,7 +22,7 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
-### 로얄 블러드 1 FD → HDI 전용 설치
+### 로열블러드 1 FD → HDI 전용 설치
 
 원본 FDI A·B에서 27개 파일을 읽어 공통 HDI의 `RB1` 폴더에 설치하고 HDD판 패치
 5개를 적용한다. 초기 `SAVEDATA.RBD`, `USERDISK.DIR`, `ALLBLANK.COM`은 HDI 내부에

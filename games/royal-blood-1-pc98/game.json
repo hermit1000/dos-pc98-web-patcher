@@ -2,8 +2,8 @@
   "id": "royal-blood-1-pc98",
   "patchModes": ["image-install"],
   "installRecipe": "packages/royal-blood-1-pc98/install.json",
-  "title": "로얄 블러드 1",
-  "koreanTitle": "로얄 블러드 1",
+  "title": "로열블러드 1",
+  "koreanTitle": "로열블러드 1",
   "originalTitle": "ロイヤルブラッド",
   "englishTitle": "Royal Blood",
   "developer": "Koei",
@@ -16,16 +16,16 @@
   "original": "일본어 FD",
   "status": "배포 중",
   "files": 5,
-  "description": "PC-98용 로얄 블러드 1 한글 패치입니다.",
+  "description": "PC-98용 로열블러드 1 한글 패치입니다.",
   "story": "오프닝과 엔딩, 대사, 이름과 지명 및 기타 화면을 한글화하고 HDD 실행 모드를 추가한 패치입니다. 유저 디스크가 없는 설치를 위해 초기 SAVEDATA.RBD와 USERDISK.DIR도 함께 생성합니다. 기존 진행 데이터가 있다면 덮어쓰기 전에 반드시 백업하세요. 인명과 지명을 정상적으로 표시하려면 함께 제공되는 전용 RB1-BISCO 폰트를 사용해야 합니다.",
   "verifiedOriginals": [
     { "label": "Koei/Royal Blood/Royal Blood [FD]", "hashVerified": true }
   ],
   "screenshots": [
-    { "src": "games/royal-blood-1-pc98/images/cover.png", "alt": "PC-98 로얄 블러드 1 한글 타이틀 화면", "caption": "한글화된 타이틀 화면" },
-    { "src": "games/royal-blood-1-pc98/images/screen-2.png", "alt": "PC-98 로얄 블러드 1 한글 화면 2", "caption": "한글화된 게임 화면" },
-    { "src": "games/royal-blood-1-pc98/images/screen-3.png", "alt": "PC-98 로얄 블러드 1 한글 화면 3", "caption": "한글화된 게임 화면" },
-    { "src": "games/royal-blood-1-pc98/images/screen-4.png", "alt": "PC-98 로얄 블러드 1 한글 화면 4", "caption": "한글화된 게임 화면" }
+    { "src": "games/royal-blood-1-pc98/images/cover.png", "alt": "PC-98 로열블러드 1 한글 타이틀 화면", "caption": "한글화된 타이틀 화면" },
+    { "src": "games/royal-blood-1-pc98/images/screen-2.png", "alt": "PC-98 로열블러드 1 한글 화면 2", "caption": "한글화된 게임 화면" },
+    { "src": "games/royal-blood-1-pc98/images/screen-3.png", "alt": "PC-98 로열블러드 1 한글 화면 3", "caption": "한글화된 게임 화면" },
+    { "src": "games/royal-blood-1-pc98/images/screen-4.png", "alt": "PC-98 로열블러드 1 한글 화면 4", "caption": "한글화된 게임 화면" }
   ],
   "history": [
     { "date": "2025.09.10a", "version": "오류 수정", "note": "1번 영지 이름 오류 수정" },
