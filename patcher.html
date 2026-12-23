@@ -124,13 +124,19 @@
         </div>
         <div class="folder-picker">
           <section class="hdi-option" aria-labelledby="hdi-option-title">
+            <section id="fd-patch-option" hidden>
+              <h3 class="patch-mode-title">FD 패치 (FD → FD)</h3>
+              <p>원본 HDM A·B 두 장을 선택하거나 파일·폴더를 끌어다 놓으세요. 한글 HDM A·B와 폰트를 ZIP으로 제공합니다. 저장 데이터는 B 디스크에 포함되어 별도 Save 디스크가 필요하지 않습니다.</p>
+              <input id="fd-folder-input" type="file" webkitdirectory multiple hidden disabled>
+              <label id="fd-drop-zone" for="fd-folder-input" tabindex="0"><strong>HDM이 담긴 폴더 선택</strong><small>원본 HDM 파일이나 폴더를 끌어다 놓을 수도 있습니다.</small></label>
+            </section>
             <section id="image-install-option" hidden>
               <h3 class="patch-mode-title">디스크에서 HDI 설치·패치</h3>
               <p id="install-description">원본 이미지 또는 필요한 파일이 담긴 폴더를 선택하세요. 확인된 파일을 공통 DOS HDI 사본에 설치하고, 자동 실행을 설정한 새 HDI와 폰트를 ZIP으로 제공합니다.</p>
               <input id="install-folder-input" type="file" webkitdirectory multiple hidden disabled>
               <label id="install-drop-zone" for="install-folder-input" tabindex="0">
                 <strong>설치 원본 파일·폴더 선택</strong>
-                <small>클릭해 폴더를 선택하거나, 이미지·추출된 원본 파일·폴더를 이곳에 끌어다 놓으세요.</small>
+                <small id="install-input-help">클릭해 폴더를 선택하거나, 이미지·추출된 원본 파일·폴더를 이곳에 끌어다 놓으세요.</small>
               </label>
             </section>
             <div id="existing-hdi-option">
@@ -142,7 +148,7 @@
           </section>
           <div id="direct-file-option">
           <h3 class="patch-mode-title">직접 파일 패치 (게임 파일)</h3>
-          <p>이 게임의 지원 원본과 대상 파일 안내를 확인한 뒤, 해당 파일이 담긴 폴더를 선택하거나 파일들을 아래에 끌어다 놓으세요.</p>
+          <p id="file-patch-guide">이 게임의 지원 원본과 대상 파일 안내를 확인한 뒤, 해당 파일이 담긴 폴더를 선택하거나 파일들을 아래에 끌어다 놓으세요.</p>
           <input id="folder-input" type="file" webkitdirectory multiple hidden>
           <label for="folder-input" id="drop-zone" tabindex="0">
             <span class="folder-icon" aria-hidden="true"></span>

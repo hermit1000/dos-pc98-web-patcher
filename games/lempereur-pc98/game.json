@@ -1,5 +1,7 @@
 {
   "id": "lempereur-pc98",
+  "patchModes": ["image-install"],
+  "installRecipe": "packages/lempereur-pc98/install.json",
   "title": "랑페뢰르",
   "koreanTitle": "랑페뢰르",
   "originalTitle": "ランペルール",

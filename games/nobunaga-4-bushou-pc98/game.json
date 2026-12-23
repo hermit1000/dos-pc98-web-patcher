@@ -1,5 +1,7 @@
 {
   "id": "nobunaga-4-bushou-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/nobunaga-4-bushou-pc98/install.json",
   "title": "노부나가의 야망 4 - 무장풍운록",
   "koreanTitle": "노부나가의 야망 4 - 무장풍운록",
   "originalTitle": "信長の野望 ～ 武将風雲録",

@@ -101,6 +101,11 @@ function validateManifest(manifest) {
     paths.add(key);
     if (!/^[a-f0-9]{64}$/.test(target.originalSha256) || !/^[a-f0-9]{64}$/.test(target.patchedSha256)) throw new Error(`SHA-256 정보가 잘못되었습니다: ${target.path}`);
     if (!Number.isSafeInteger(target.originalSize) || !Number.isSafeInteger(target.patchedSize) || target.originalSize < 0 || target.patchedSize < 0) throw new Error(`파일 크기 정보가 잘못되었습니다: ${target.path}`);
+    if (target.sourceVariants !== undefined && !Array.isArray(target.sourceVariants)) throw Error('원본 판본 설정이 잘못되었습니다.');
+    for (const variant of target.sourceVariants || []) {
+      variant.patch = normalizeRelativePath(variant.patch);
+      if (!/^[a-f0-9]{64}$/.test(variant.originalSha256) || !Number.isSafeInteger(variant.originalSize) || variant.originalSize < 0) throw Error('원본 판본 정보가 잘못되었습니다.');
+    }
   }
   for (const asset of manifest.sharedAssets || []) {
     asset.source = normalizeRelativePath(asset.source);
@@ -249,30 +254,50 @@ async function initializeDetail() {
   const progressText = progress.querySelector('b');
   let manifest;
   let manifestUrl;
+  let fileManifest, fileManifestUrl, fdManifest, fdManifestUrl;
   let selectedTargets = [];
   let lastZip = null;
   let selectedHdi = null;
   let selectionId = 0;
   let busy = false;
   const hdiInput = document.querySelector('#hdi-input');
+  const fdInput = document.querySelector('#fd-folder-input');
   const modes = game.patchModes || ['files', ...(game.platform === 'PC-98' ? ['hdi'] : []), ...(game.installRecipe ? ['image-install'] : [])];
   document.querySelector('#existing-hdi-option').hidden = !modes.includes('hdi');
   document.querySelector('#direct-file-option').hidden = !modes.includes('files');
+  document.querySelector('#fd-patch-option').hidden = !modes.includes('fd') || !game.fdPackage;
+  if (game.filePatchTitle) document.querySelector('#direct-file-option .patch-mode-title').textContent = game.filePatchTitle;
+  if (game.filePatchGuide) document.querySelector('#file-patch-guide').textContent = game.filePatchGuide;
   const installInputs = [document.querySelector('#install-folder-input')];
   let installRecipe;
   if (game.installRecipe && modes.includes('image-install')) {
     installRecipe = await loadJson(game.installRecipe);
+    if (installRecipe.title) document.querySelector('#image-install-option .patch-mode-title').textContent = installRecipe.title;
+    if (installRecipe.inputTypes) document.querySelector('#install-input-help').textContent = '클릭해 원본 이미지가 담긴 폴더를 선택하거나, 원본 이미지 파일들을 이곳에 끌어다 놓으세요.';
     document.querySelector('#install-description').textContent = installRecipe.description || `원본 이미지 또는 필요한 파일이 담긴 폴더를 선택하세요. 공통 DOS HDI 사본의 ${installRecipe.folder} 폴더에 설치하고 자동 실행을 설정합니다. 새 HDI와 폰트를 ZIP으로 제공합니다.`;
     document.querySelector('#image-install-option').hidden = false;
   }
   let modeNumber = 0;
-  for (const id of ['image-install-option', 'existing-hdi-option', 'direct-file-option']) {
+  document.querySelector('.hdi-option').hidden = document.querySelector('#existing-hdi-option').hidden && document.querySelector('#image-install-option').hidden && document.querySelector('#fd-patch-option').hidden;
+  for (const id of ['fd-patch-option', 'image-install-option', 'existing-hdi-option', 'direct-file-option']) {
     const section = document.querySelector(`#${id}`);
     if (!section.hidden) {
       const heading = section.querySelector('.patch-mode-title');
       heading.textContent = `${++modeNumber}. ${heading.textContent}`;
     }
   }
+  fdInput.addEventListener('change', () => showSelection(fdInput.files, false, false, true).catch(error => setResult('FD 원본 오류', game.title, error.message)));
+  const fdDropZone = document.querySelector('#fd-drop-zone');
+  fdDropZone.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); fdInput.click(); }
+  });
+  for (const name of ['dragenter','dragover','dragleave','drop']) fdDropZone.addEventListener(name, event => {
+    event.preventDefault();
+    fdDropZone.classList.toggle('dragging', name === 'dragenter' || name === 'dragover');
+    if (name === 'drop' && fdManifest && !busy) collectDroppedFiles(event.dataTransfer)
+      .then(files => showSelection(files, false, false, true))
+      .catch(error => setResult('FD 원본 오류', game.title, error.message));
+  });
   for (const picker of installInputs) picker.addEventListener('change', () => {
     showSelection(picker.files, false, true).catch(error => setResult('설치 원본 오류', game.title, error.message));
   });
@@ -329,6 +354,17 @@ async function initializeDetail() {
       const response = await fetch(manifestUrl, { cache: 'no-cache' });
       if (!response.ok) throw new Error(`manifest 다운로드 실패 (${response.status})`);
       manifest = validateManifest(await response.json());
+      fileManifest = manifest;
+      fileManifestUrl = manifestUrl;
+      if (game.fdPackage && modes.includes('fd')) {
+        fdManifestUrl = new URL(game.fdPackage, document.baseURI);
+        fdManifest = validateManifest(await loadJson(fdManifestUrl));
+        fdInput.disabled = false;
+        if (!modes.includes('files') && !modes.includes('hdi') && !modes.includes('image-install')) {
+          manifest = fdManifest;
+          manifestUrl = fdManifestUrl;
+        }
+      }
       document.querySelector('#requirement-files').textContent = `${manifest.targets.length}개`;
       input.disabled = !modes.includes('files');
       hdiInput.disabled = !modes.includes('hdi');
@@ -339,12 +375,15 @@ async function initializeDetail() {
     }
   }
 
-  async function showSelection(fileList, imageOnly = false, installMode = false) {
+  async function showSelection(fileList, imageOnly = false, installMode = false, fdMode = false) {
     if (busy) return;
     const currentSelection = ++selectionId;
     selectedHdi = null;
     patchButton.disabled = true;
     lastZip = null;
+    manifest = fdMode ? fdManifest : fileManifest;
+    manifestUrl = fdMode ? fdManifestUrl : fileManifestUrl;
+    if (manifest) document.querySelector('#requirement-files').textContent = `${manifest.targets.length}개`;
     if (!fileList.length || !manifest) return;
     let hdi = null;
     if (installMode) {
@@ -403,18 +442,21 @@ async function initializeDetail() {
       patchButton.textContent = '폴더를 다시 선택해 주세요';
       return;
     }
+    const sourceRoot = window.FileMatcher.findCompleteSourceRoot(activeTargets, fileEntries, directFolder);
     selectedTargets = activeTargets.map((target) => {
       const sourcePath = target.sourcePath || target.path;
       const relativeSource = directFolder && sourcePath.toLocaleUpperCase('en-US').startsWith(`${directFolder}/`)
         ? sourcePath.slice(directFolder.length + 1) : sourcePath;
       const targetKey = relativeSource.toLocaleUpperCase('en-US');
-      let file = fileMap.get(targetKey);
+      let file = fileMap.get(sourceRoot === null ? targetKey : sourceRoot + targetKey);
+      let ambiguous = false;
       if (!file) {
         const suffix = `/${targetKey}`;
         const matches = fileEntries.filter((entry) => entry.path.toLocaleUpperCase('en-US').endsWith(suffix));
         if (matches.length === 1) file = matches[0].file;
+        else if (matches.length > 1) ambiguous = true;
       }
-      return { target, file, status: 'checking' };
+      return { target, file, ambiguous, status: 'checking' };
     });
     const hashes = new WeakMap();
     const hashFile = (file) => {
@@ -427,12 +469,13 @@ async function initializeDetail() {
     for (const item of selectedTargets) {
       if (!item.file) {
         item.status = item.ambiguous ? 'ambiguous' : 'missing';
-      } else if (item.file.size !== item.target.originalSize && item.file.size !== item.target.patchedSize) {
+      } else if (!window.FileMatcher.matchesSourceSize(item.target, item.file.size) && item.file.size !== item.target.patchedSize) {
         item.status = 'mismatch';
       } else {
         const hash = await hashFile(item.file);
         if (currentSelection !== selectionId) return;
-        item.status = hash === item.target.originalSha256 ? 'ready' : hash === item.target.patchedSha256 ? 'patched' : 'mismatch';
+        item.sourceVariant = window.FileMatcher.findOriginalVariant(item.target, hash);
+        item.status = item.sourceVariant ? 'ready' : hash === item.target.patchedSha256 ? 'patched' : 'mismatch';
       }
       checked += 1;
       renderTargetResults();
@@ -449,7 +492,7 @@ async function initializeDetail() {
     selectedHdi = hdi;
     setResult('검사 완료', `${ready.length}개 패치 가능`, ready.length ? '모든 대상 파일이 확인됐습니다. 결과는 ZIP으로 내려받습니다.' : '모든 대상 파일이 이미 패치되어 있습니다.');
     patchButton.disabled = false;
-    patchButton.textContent = ready.length ? '한국어 패치 ZIP 만들기' : '공용 폰트 ZIP 받기';
+    patchButton.textContent = manifest.outputKind === 'fd' ? '한글 FD ZIP 만들기' : ready.length ? '한국어 패치 ZIP 만들기' : '공용 폰트 ZIP 받기';
   }
 
   input.disabled = true;
@@ -499,10 +542,13 @@ async function initializeDetail() {
   }));
   patchButton.addEventListener('click', async () => {
     if (lastZip) {
-      downloadBytes(lastZip, `${game.id}-${manifest.patchVersion}.zip`, 'application/zip');
+      downloadBytes(lastZip, `${game.id}${manifest.outputKind === 'fd' ? '-fd' : ''}-${manifest.patchVersion}.zip`, 'application/zip');
       return;
     }
-    const ready = selectedTargets.filter((item) => item.status === 'ready');
+    const ready = selectedTargets.filter((item) => ['ready', 'applied'].includes(item.status));
+    busy = true;
+    input.disabled = hdiInput.disabled = fdInput.disabled = true;
+    installInputs.forEach(picker => { picker.disabled = true; });
     patchButton.disabled = true;
     const worker = createPatchWorker();
     const zipEntries = [];
@@ -513,7 +559,7 @@ async function initializeDetail() {
     try {
       for (const item of ready) {
         updateProgress(done, total, item.target.path);
-        const response = await fetch(new URL(item.target.patch, manifestUrl));
+        const response = await fetch(new URL(item.sourceVariant?.patch || item.target.patch, manifestUrl));
         if (!response.ok) throw new Error(`패치 다운로드 실패: ${item.target.path}`);
         const sourceBuffer = await item.file.arrayBuffer();
         const patchBuffer = await response.arrayBuffer();
@@ -536,23 +582,39 @@ async function initializeDetail() {
         const outputPath = outputHdi && asset.type === 'emulator-font'
           ? asset.outputPath.split('/').pop() : asset.outputPath;
         if (zipEntries.some(entry => entry.name.toUpperCase() === outputPath.toUpperCase())) throw Error(`중복 결과 파일입니다: ${outputPath}`);
-        zipEntries.push({ name: outputPath, data: bytes });
+        if (!(outputHdi && installRecipe?.assetPaths?.[asset.id])) {
+          zipEntries.push({ name: outputPath, data: bytes });
+        }
         if (outputHdi && asset.type === 'supplement' && installRecipe) {
           outputHdi.putFile(`${installRecipe.folder}/${asset.fileName}`, bytes);
+        }
+        if (outputHdi && installRecipe?.assetPaths?.[asset.id]) {
+          const destinations = installRecipe.assetPaths[asset.id];
+          for (const destination of Array.isArray(destinations) ? destinations : [destinations]) {
+            outputHdi.putFile(destination, bytes);
+          }
         }
         done += 1;
       }
       const assets = manifest.sharedAssets || [];
       const fontGuide = [
-        assets.some((asset) => asset.type === 'emulator-font') ? (outputHdi
-          ? 'HDI와 같은 위치의 BMP는 에뮬레이터용 공용 한글 폰트입니다. 에뮬레이터의 폰트 설정에서 선택해 주세요.'
+        assets.some((asset) => asset.type === 'emulator-font') ? (outputHdi || manifest.outputKind === 'fd'
+          ? '디스크 이미지와 같은 위치의 BMP는 에뮬레이터용 공용 한글 폰트입니다. 에뮬레이터의 폰트 설정에서 선택해 주세요.'
           : '_emulator-font 폴더의 BMP는 에뮬레이터용 공용 한글 폰트입니다. 게임 폴더에 덮어쓰지 마세요.') : '',
         assets.some((asset) => asset.type === 'game-font') ? '_font-options 폴더의 FNT는 게임용 선택 글꼴입니다. 사용할 파일을 JIS.FNT로 이름을 바꾸어 게임 폴더에 덮어쓰세요.' : ''
       ].filter(Boolean).join('\r\n');
-      const placementGuide = outputHdi ? 'ZIP의 새 HDI를 에뮬레이터에서 여세요. 원본 HDI는 보존되어 있습니다.' : game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
-      const versionGuide = outputHdi ? `KPATCH.TXT는 HDI 내부의 패치 대상 폴더에 기록되어 있습니다.${installRecipe ? ` DOS에서 A:\\${installRecipe.launcher || 'DUEL.BAT'}를 실행할 수도 있습니다.` : ''}` : '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
+      if (manifest.outputKind === 'fd') {
+        for (const item of selectedTargets.filter(item => item.status === 'patched')) {
+          const bytes = new Uint8Array(await item.file.arrayBuffer());
+          if (bytes.length !== item.target.patchedSize || await sha256(bytes) !== item.target.patchedSha256) throw Error('이미 패치된 FD의 재검증에 실패했습니다.');
+          zipEntries.push({name:item.target.path,data:bytes});
+        }
+      }
+      const placementGuide = outputHdi ? 'ZIP의 새 HDI를 에뮬레이터에서 여세요. 원본 HDI는 보존되어 있습니다.' : manifest.outputGuide || game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
+      const versionGuide = manifest.outputKind === 'fd' ? 'KPATCH.TXT는 ZIP의 패치 버전 안내입니다. HDM 내부에 따로 넣을 필요는 없습니다.' : outputHdi ? `KPATCH.TXT는 HDI 내부의 패치 대상 폴더에 기록되어 있습니다.${installRecipe ? ` DOS에서 A:\\${installRecipe.launcher || 'DUEL.BAT'}를 실행할 수도 있습니다.` : ''}` : '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
       const versionRecord = new TextEncoder().encode(`게임: ${game.title}\r\n한글 패치 버전: ${manifest.patchVersion}\r\n`);
       if (outputHdi) {
+        if (game.hdiStartup) window.ImageInstall.redirectCdStartup(outputHdi, game.hdiStartup);
         const parents = new Set();
         for (const item of selectedTargets) {
           const entry = hdiEntry(item);
@@ -572,7 +634,7 @@ async function initializeDetail() {
       updateProgress(total, total, 'ZIP 생성 완료');
       const zip = window.SimpleZip.createZip(zipEntries);
       lastZip = zip;
-      downloadBytes(zip, `${game.id}-${manifest.patchVersion}.zip`, 'application/zip');
+      downloadBytes(zip, `${game.id}${manifest.outputKind === 'fd' ? '-fd' : ''}-${manifest.patchVersion}.zip`, 'application/zip');
       setResult('패치 완료', `${ready.length}개 파일 · 공용 폰트 포함`, `검증된 결과 ZIP 다운로드를 시작했습니다. 원본을 백업한 뒤 압축을 해제해 주세요. ${versionGuide}`);
       patchButton.textContent = 'ZIP 다시 다운로드';
       patchButton.disabled = false;
@@ -585,6 +647,8 @@ async function initializeDetail() {
       busy = false;
       input.disabled = !modes.includes('files');
       hdiInput.disabled = !modes.includes('hdi');
+      fdInput.disabled = !fdManifest;
+      installInputs.forEach(picker => { picker.disabled = !installRecipe; });
     }
   });
   loadManifest();

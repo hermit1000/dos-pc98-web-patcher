@@ -1,5 +1,6 @@
 {
   "id": "necronomicon-cd-pc98",
+  "patchModes": ["files"],
   "title": "네크로노미콘 (CD판)",
   "koreanTitle": "네크로노미콘 (CD판)",
   "originalTitle": "ネクロノミコン",

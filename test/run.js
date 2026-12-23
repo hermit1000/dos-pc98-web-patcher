@@ -3,9 +3,21 @@
 const assert = require('node:assert/strict');
 const { applyVcdiff } = require('../src/vcdiff');
 const { createZip, crc32 } = require('../src/zip');
-const { matchMissingTargetsByHash } = require('../src/file-match');
+const { matchMissingTargetsByHash, findCompleteSourceRoot, findOriginalVariant, matchesSourceSize } = require('../src/file-match');
 require('./folder-selection');
 require('./hdi');
+const variantTarget = { originalSize: 3, originalSha256: 'base', sourceVariants: [{originalSize:4, originalSha256:'alternate', patch:'alternate.xdelta'}] };
+assert.equal(findOriginalVariant(variantTarget,'base'),variantTarget);
+assert.equal(findOriginalVariant(variantTarget,'alternate').patch,'alternate.xdelta');
+assert.equal(findOriginalVariant(variantTarget,'other'),undefined);
+assert.ok(matchesSourceSize(variantTarget,4));
+assert.ok(!matchesSourceSize(variantTarget,5));
+const rootTargets = [{ path: 'BIN/START.BIN' }, { path: 'MAC4.EXE' }];
+const completeFolder = [{ path: 'SKULL_CD/BIN/START.BIN' }, { path: 'SKULL_CD/MAC4.EXE' }];
+assert.equal(findCompleteSourceRoot(rootTargets, [...completeFolder, { path: 'SKULL-CD.SAV/BIN/START.BIN' }]), 'SKULL_CD/');
+assert.equal(findCompleteSourceRoot(rootTargets, [...completeFolder, { path: 'OTHER/BIN/START.BIN' }, { path: 'OTHER/MAC4.EXE' }]), null);
+assert.equal(findCompleteSourceRoot(rootTargets, [{ path: 'BIN/START.BIN' }, { path: 'MAC4.EXE' }]), '');
+assert.equal(findCompleteSourceRoot([{ path: 'HD/MENU.INI', sourcePath: 'HD/MENU/MENU.INI' }], [{ path: 'MENU/MENU.INI' }], 'HD'), '');
 
 const encoder = new TextEncoder();
 const source = encoder.encode('abc');

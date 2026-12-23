@@ -1,0 +1,261 @@
+{
+  "format": "image-install-v1",
+  "title": "FD → HDI 설치·패치",
+  "description": "Set 1 원본 FDI A·B·C·Visual 네 장이 담긴 폴더를 선택하거나 FDI 파일들을 끌어다 놓으세요. 공통 DOS HDI의 KAMI 폴더에 설치하고 한글 패치를 적용합니다. 초기 SAVEDATA.DAT와 USERDISK.DIR을 준비하고 부팅 시 KAMI.COM을 자동 실행합니다.",
+  "folder": "KAMI",
+  "inputTypes": [
+    "fdi"
+  ],
+  "outputName": "kamigami-no-daichi.hdi",
+  "launcher": "KAMI.BAT",
+  "executable": "KAMI.COM",
+  "rootFiles": [
+    {
+      "path": "CONFIG.SYS",
+      "hex": "425546464552533d350d0a46494c45533d32300d0a4445564943453d413a5c444f535c48494d454d2e5359530d0a444f533d484947480d0a"
+    }
+  ],
+  "generatedFiles": [
+    {
+      "path": "USERDISK.DIR",
+      "hex": ""
+    }
+  ],
+  "requiredBaseFiles": [
+    "IO.SYS",
+    "MSDOS.SYS",
+    "COMMAND.COM"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "assetPaths": {
+    "kamigami-empty-save": "KAMI/SAVEDATA.DAT"
+  },
+  "files": [
+    {
+      "source": "ADISK.VER",
+      "path": "ADISK.VER",
+      "size": 479,
+      "sha256": "2296dac2ee4a52bdeb290dac5ddacb08a982245b5a2e9e7d7fe773763c1638fd"
+    },
+    {
+      "source": "AMAPDATA.DAT",
+      "path": "AMAPDATA.DAT",
+      "size": 5400,
+      "sha256": "3247e1f44cfa296884cea4dc167a6e2211ce7b6c2711a650b6b9630f7cb66ba1"
+    },
+    {
+      "source": "AMAPGRP.DAT",
+      "path": "AMAPGRP.DAT",
+      "size": 20064,
+      "sha256": "037b5b82b8b2265902e9915ec9359b52e95871c10c6e9e38be8eea16af82135d"
+    },
+    {
+      "source": "BDISK.VER",
+      "path": "BDISK.VER",
+      "size": 479,
+      "sha256": "53938df5451aff66e18930c5193ab4e239d7ae1ed8dbb4f164ece07cd7c23056"
+    },
+    {
+      "source": "BIG.DAT",
+      "path": "BIG.DAT",
+      "size": 167388,
+      "sha256": "f0c9096543bfe8f97faeef609c84126f7f436c0b3bfc2e2290bf6149d96570d2"
+    },
+    {
+      "source": "BIG_C.DAT",
+      "path": "BIG_C.DAT",
+      "size": 44852,
+      "sha256": "5df149fa80122318a3297e65ea7dcd8ee09a589b324dc1a4da4a7f16401e9bee"
+    },
+    {
+      "source": "BPDATA.CIM",
+      "path": "BPDATA.CIM",
+      "size": 720,
+      "sha256": "fad8a6e529b69dde3f0a65169314196a7b14cd0e1a8061b150ef9361c171a312"
+    },
+    {
+      "source": "CDATA.CIM",
+      "path": "CDATA.CIM",
+      "size": 1440,
+      "sha256": "263dcdf450bd6aa555384a111cc0890a9962e8473ec5c05e98eb1c7133c5b68a"
+    },
+    {
+      "source": "CDISK.VER",
+      "path": "CDISK.VER",
+      "size": 484,
+      "sha256": "56181cb6a39d9911bc6b1d73a37874b742142db74c4180d6ebf193beb47057cf"
+    },
+    {
+      "source": "CHARA.DAT",
+      "path": "CHARA.DAT",
+      "size": 124416,
+      "sha256": "2f046de3ef19bc8d125ad7828d63eaff3a1c5cbdba839c979dd220f36239f8e2"
+    },
+    {
+      "source": "CUR.DAT",
+      "path": "CUR.DAT",
+      "size": 3720,
+      "sha256": "c75a8213a550ba37af86338b75f843d45878e96ecd04b12919e79baa948dd9e5"
+    },
+    {
+      "source": "EFFECT.DAT",
+      "path": "EFFECT.DAT",
+      "size": 83448,
+      "sha256": "553d2bf732c89c560846928631911c90d0c22ad8af44e3e700b09f9049d7e24d"
+    },
+    {
+      "source": "END.EXE",
+      "path": "END.EXE",
+      "size": 57265,
+      "sha256": "e34aa26ba64bc9fc755de70968d1876c800446b76122cf7912a4cf7fdba44818"
+    },
+    {
+      "source": "ENDGRP.DAT",
+      "path": "ENDGRP.DAT",
+      "size": 443411,
+      "sha256": "e7318f928dba60036476bba6266bd2b262333cd9501cf7c0ce1630f3f2aad03e"
+    },
+    {
+      "source": "EVENT.DAT",
+      "path": "EVENT.DAT",
+      "size": 145137,
+      "sha256": "b9bae5cf61458619b4c6069a60b743cda834773cbb48bc107181c15def394e3e"
+    },
+    {
+      "source": "FACEGRP.DAT",
+      "path": "FACEGRP.DAT",
+      "size": 23040,
+      "sha256": "2f8f79c673eb9053a32f0612a5b24c1093be7d882f6a362583962b299c248b2d"
+    },
+    {
+      "source": "FMDRV.COM",
+      "path": "FMDRV.COM",
+      "size": 5592,
+      "sha256": "0bf586dfe618ecc1843ccdc3ab0f64a1f43ce1786f9ac8e345df14ff034d4038"
+    },
+    {
+      "source": "FORCEGRP.DAT",
+      "path": "FORCEGRP.DAT",
+      "size": 19361,
+      "sha256": "7c8e7293e9c3f6378963ba5ea58b488a7af3f3266eda31bcac58d13f8c59271c"
+    },
+    {
+      "source": "GRAPH.NPK",
+      "path": "GRAPH.NPK",
+      "size": 240315,
+      "sha256": "546385d46643a553b0612ca83b82e46fe5e5ec4c0c79f7a65a7b81d8d046fcc8"
+    },
+    {
+      "source": "HEXGRP.DAT",
+      "path": "HEXGRP.DAT",
+      "size": 39552,
+      "sha256": "b1bf937dbee9c343355635f206288ed8106415e9f03af8fe02cf85922c6d2fdb"
+    },
+    {
+      "source": "HEXMAP.DAT",
+      "path": "HEXMAP.DAT",
+      "size": 41344,
+      "sha256": "e988b714d2a8f0ac3df0ddf84201ffe6cc145c332b28b06dadb0ae003082e7df"
+    },
+    {
+      "source": "KAMI.COM",
+      "path": "KAMI.COM",
+      "size": 2249,
+      "sha256": "98267b53148ee63b4638c772f4b148f5b6835c632244794a09f6c06826d52422"
+    },
+    {
+      "source": "MAIN.EXE",
+      "path": "MAIN.EXE",
+      "size": 357280,
+      "sha256": "a017f26d19fe5541ea5f0545dcb5c2893e31b4ee0659d40f1832ef13a4024c9c"
+    },
+    {
+      "source": "MOUSE.COM",
+      "path": "MOUSE.COM",
+      "size": 4732,
+      "sha256": "aa27932ecc2eaa12e3668ad12e0458cbeef7eb446c0d510021cc7d78ab2a89f8"
+    },
+    {
+      "source": "MUSIC.DAT",
+      "path": "MUSIC.DAT",
+      "size": 39696,
+      "sha256": "737cf3e88e8f7b9794a0fd416fc5231fa827147381938a8113205b3814185b20"
+    },
+    {
+      "source": "OPEN.EXE",
+      "path": "OPEN.EXE",
+      "size": 63869,
+      "sha256": "3a8763593c80c44efb2598a37f740d8478af4bda1e88b9cd6f765df00c580c1b"
+    },
+    {
+      "source": "OPENGRP.DAT",
+      "path": "OPENGRP.DAT",
+      "size": 483144,
+      "sha256": "5ed90c474ae2f5839ec499b445283beb6018689223d3eb63d1986972b8e5eca3"
+    },
+    {
+      "source": "RPDATA.CIM",
+      "path": "RPDATA.CIM",
+      "size": 2940,
+      "sha256": "32698f9eb6c9347131f7e200d8864e45522b238070b5e05ede7c648cf78fb58e"
+    },
+    {
+      "source": "SDATA.CIM",
+      "path": "SDATA.CIM",
+      "size": 40889,
+      "sha256": "30f35b3b1279637eaec82691632f6a194db2ce3462039eb176ea630e63456be0"
+    },
+    {
+      "source": "TERRAIN.DAT",
+      "path": "TERRAIN.DAT",
+      "size": 768,
+      "sha256": "1cc2dca71e2da1d76cd79150b996594ff7077d45763928a30546d37bb8a75c5e"
+    },
+    {
+      "source": "UNIT.DAT",
+      "path": "UNIT.DAT",
+      "size": 263849,
+      "sha256": "be6f38f5ae63c177bc592af420d7db921837693ffda70dc7acdef4486f49bdc8"
+    },
+    {
+      "source": "UNIT_C.DAT",
+      "path": "UNIT_C.DAT",
+      "size": 91721,
+      "sha256": "873f75202d98a9e92054e26f39f3928c3d7d242b36a57ed736ee1324b3b0c5a4"
+    },
+    {
+      "source": "VCDATA.CIM",
+      "path": "VCDATA.CIM",
+      "size": 992,
+      "sha256": "0834ed66a6e4bfe4dad46f90fcf5959afd6d633ab8694fd819b80063d26052ba"
+    },
+    {
+      "source": "VDISK.VER",
+      "path": "VDISK.VER",
+      "size": 479,
+      "sha256": "71ffe9f1e60a420657125c4547d523b35948a9c4e3c9a45d5a71dd20980724cc"
+    },
+    {
+      "source": "VDMAP.DAT",
+      "path": "VDMAP.DAT",
+      "size": 356255,
+      "sha256": "ee913d7f2d4ae7364ed25330f9e5f5200e7eef59883455c867882b9a91808151"
+    },
+    {
+      "source": "VDMAPG_A.DAT",
+      "path": "VDMAPG_A.DAT",
+      "size": 246656,
+      "sha256": "6914cd216d6aaae5cc7638ede0a7d0894de8ff7443dd16e86a0eb425f925848f"
+    },
+    {
+      "source": "VDMAPG_C.DAT",
+      "path": "VDMAPG_C.DAT",
+      "size": 116480,
+      "sha256": "5bb1aaeef48aba3bc0ea6b46c3a4aaade4660c00e6e094adea4fc1d0eab2fcdf"
+    }
+  ]
+}

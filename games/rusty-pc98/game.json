@@ -1,5 +1,7 @@
 {
   "id": "rusty-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/rusty-pc98/install.json",
   "title": "러스티",
   "koreanTitle": "러스티",
   "originalTitle": "ラスティ",

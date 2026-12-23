@@ -5,6 +5,17 @@
   "createdAt": "2026-08-15T12:40:02.660Z",
   "sharedAssets": [
     {
+      "id": "inindo-allblank",
+      "type": "game-file",
+      "name": "ALLBLANK.COM",
+      "source": "packages/inindo-pc98/files/ALLBLANK.COM",
+      "fileName": "ALLBLANK.COM",
+      "outputPath": "ALLBLANK.COM",
+      "size": 91,
+      "sha256": "ad54cf7d384a995ffa013406dd2337a84c1a6d0b4aba0223c495994c29d75b4c",
+      "required": true
+    },
+    {
       "id": "inindo-bisco-font",
       "type": "emulator-font",
       "name": "inindo-font-kor",

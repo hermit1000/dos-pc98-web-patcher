@@ -1,5 +1,7 @@
 {
   "id": "macross-4-cd-pc98",
+  "hdiStartup": { "folder": "SKULL_CD", "command": "SKULL_CD.EXE", "cdCommand": "SKULL_CD" },
+  "folderGuide": "HDI 패치는 SKULL_CD 폴더의 한글 파일을 사용하도록 자동 실행 경로도 바꿉니다. CD 음원 재생을 위해 원본 CD 이미지를 함께 연결해 주세요.",
   "title": "초시공요새 마크로스 4 - 스컬리더 컴플리트 팩 (CD판)",
   "koreanTitle": "초시공요새 마크로스 4 - 스컬리더 컴플리트 팩 (CD판)",
   "originalTitle": "超時空要塞マクロス スカル･リーダー コンプリートパック",

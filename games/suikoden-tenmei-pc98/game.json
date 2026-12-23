@@ -1,5 +1,7 @@
 {
   "id": "suikoden-tenmei-pc98",
+  "patchModes": ["fd"],
+  "fdPackage": "packages/suikoden-tenmei-pc98/fd/manifest.json",
   "title": "수호전 - 천명의 맹세",
   "koreanTitle": "수호전 - 천명의 맹세",
   "originalTitle": "水滸伝・天命の誓い",
@@ -15,7 +17,13 @@
   "status": "배포 중",
   "files": 9,
   "description": "PC-98용 수호전 - 천명의 맹세 한글 패치입니다.",
-  "story": "음악을 지원하는 PC-98판의 대사, 메뉴와 그래픽을 한글화했습니다. 별도의 저장 디스크나 세이브·로드 중 디스크 교환 없이 실행할 수 있도록 SAVEDATA0와 실행 보조 파일을 함께 제공합니다. 기존 저장 데이터가 있다면 덮어쓰기 전에 반드시 백업하세요. 한글 표시에는 함께 제공되는 공용 BISCO 폰트를 사용합니다.",
+  "story": "음악을 지원하는 PC-98판의 대사, 메뉴와 그래픽을 한글화했습니다. 원본 HDM A·B의 전체 SHA-256을 확인한 뒤 한글 HDM 두 장을 생성합니다. 초기 저장 데이터가 B 디스크에 포함되어 별도 Save 디스크가 필요하지 않습니다. 기존 원본과 저장 데이터는 보존되며, 결과 디스크는 새로 내려받습니다. 한글 표시에는 함께 제공되는 공용 폰트를 사용합니다.",
+  "folderGuide": "수정되지 않은 Set 2 원본 HDM A·B 두 장을 준비하세요. 디스크 전체 해시를 검사하며, 별도 Save 디스크는 필요하지 않습니다.",
+  "installSteps": [
+    "수정되지 않은 Set 2 원본 HDM A·B 두 장이 담긴 폴더를 선택하거나 HDM 파일들을 끌어다 놓습니다.",
+    "디스크 전체 SHA-256 검사가 끝나면 한글 FD ZIP을 만듭니다.",
+    "결과 HDM A·B를 에뮬레이터의 플로피 드라이브에 연결합니다. B 디스크에 저장하므로 쓰기 가능한 사본을 사용하세요. 별도 Save 디스크는 필요하지 않습니다."
+  ],
   "verifiedOriginals": [
     { "label": "Koei/Suikoden - Tenmei no Chikai/Suikoden - Tenmei no Chikai [FD] [Set 2]", "hashVerified": true }
   ],

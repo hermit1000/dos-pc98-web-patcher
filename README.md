@@ -22,6 +22,203 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 로얄 블러드 1 FD → HDI 전용 설치
+
+원본 FDI A·B에서 27개 파일을 읽어 공통 HDI의 `RB1` 폴더에 설치하고 HDD판 패치
+5개를 적용한다. 초기 `SAVEDATA.RBD`, `USERDISK.DIR`, `ALLBLANK.COM`은 HDI 내부에
+설치하므로 User 디스크는 필요하지 않다. 입력 폴더에 User 디스크가 함께 있어도
+동일한 결과를 만든다. 예제 HDI 루트의 다른 `MAIN.EXE`는 설치하지 않는다.
+
+화면에는 FD → HDI만 표시한다. 부팅 시 `RB1.BAT`에서 `ALLBLANK.COM`, `KOEI.COM`
+순으로 실행하고 ZIP에는 HDI와 `RB1-BISCO.bmp`를 함께 제공한다.
+
+```powershell
+node test/royal-blood-install.js C:\work_han\workspace0
+```
+
+`.tmp/royal-blood-installed.zip`을 생성한다. 예제의 게임 파일 30개와 일치함을
+검증하며 실제 부팅·게임 실행은 에뮬레이터에서 별도 확인한다.
+
+### 랑페뢰르 FD → HDI 전용 설치
+
+랑페뢰르는 원본 FDI A·B에서 29개 파일을 읽어 공통 HDI의 DOS 짧은 경로
+`L'EMPERE`에 설치하는 방식만 표시한다. 직접 파일 패치와 기존 HDI 패치는 숨긴다.
+14개 패치의 결과는 HDD판이며, `MAIN.EXE`는 `kor-pc98-hdi`와 동일하고 데이터·저장
+경로는 A 드라이브다. 현재 제공된 원본의 `MAIN.EXE`·`END.EXE`는 `sourceVariants`로
+추가 검증하며 기존 원본 해시와 패치는 유지한다.
+
+`LEMPERE.BAT`에서 게임 폴더로 이동해 `ALLBLANK.COM`, `KOEI.COM` 순으로 실행한다.
+초기 `SAVDATA.DAT`와 보조 파일은 HDI 내부에만 설치하고 전용 폰트를 ZIP에 함께 넣는다.
+
+```powershell
+node test/lempereur-install.js C:\work_han\workspace0
+```
+
+`.tmp/lempereur-installed.zip`을 생성한다. 실제 게임 실행은 에뮬레이터에서 별도 확인한다.
+
+### 이인도 FD → HDI 설치
+
+원본 FDI A·B·C의 51개 파일을 공통 HDI의 `ININDO` 폴더에 설치하고 20개 파일을
+패치한다. Data 디스크는 필요하지 않다. 초기 저장 데이터는 `SAVEDATA.DAT`와
+초기화용 `OS.DAT`에 함께 설치한다. `assetPaths`는 한 에셋의 복수 설치 경로도 지원한다.
+
+예제 HDI의 실행·저장 초기화 메뉴는 원래 바이트 인코딩을 보존한 `ININDO.BAT`로
+제공하고, DOS 초기화 후 호출한다. 메뉴가 사용하는 `DOS/CHOICE.COM`과
+`ININDO/ALLBLANK.COM`도 설치한다. 저장 데이터 초기화 메뉴는 진행 데이터를 지운다.
+게임 보조 파일은 HDI 내부에만 두고 ZIP에는 HDI·전용 폰트와 안내를 넣는다.
+
+```powershell
+node test/inindo-install.js C:\work_han\workspace0
+```
+
+`.tmp/inindo-installed.zip`을 생성한다. 실제 메뉴·게임·저장 기능은 에뮬레이터에서
+별도로 확인한다.
+
+### 수호전 FD → FD 패치
+
+수호전은 FD → FD만 표시한다. Set 2 원본 HDM A·B 각각의 전체 크기·SHA-256을
+검사하고 이미지 전체 VCDIFF를 적용한다. 내부 파일만 일치하거나 저장 상태가 다른
+이미지는 지원 원본으로 간주하지 않는다. 파일명이 바뀐 경우는 해시로 식별한다.
+원본은 수정하지 않고 한글 HDM A·B와 폰트를 새 ZIP으로 제공한다.
+
+A 디스크의 `OPEN.EXE`는 B 드라이브를 참조하며, B 디스크에 초기 `SAVEDATA`를
+포함한다. 별도 Save 디스크는 필요하지 않다. 직접 파일 패치는 화면에서 제거했다.
+
+```powershell
+node test/suikoden-fd.js C:\work_han\workspace0
+```
+
+`.tmp/suikoden-fd-patched.zip`을 생성한다. 실제 실행·저장·로드는 에뮬레이터에서
+별도로 확인해야 한다.
+
+### 신들의 대지 - 고사기 외전 FD → HDI 설치
+
+Set 1 원본 FDI A·B·C·Visual 네 장을 입력받아 37개 원본 파일을 공통 HDI의
+`KAMI` 폴더에 설치하고 8개 파일을 패치한다. 현재 지원하는 FDI는 1024바이트 섹터,
+8섹터·2헤드·77실린더의 1.2MB PC-98 형식이다. 헤더 크기와 이미지 길이·기하 정보를
+검사한 뒤 FAT 파일 시스템을 읽는다.
+
+초기 저장 파일은 HDI 내부의 `SAVEDATA.DAT`로 설치하며 0바이트 `USERDISK.DIR`을
+생성한다. 부팅 시 `KAMI.BAT`에서 `KAMI.COM`을 실행한다. 저장 파일은 ZIP에
+별도로 넣지 않으며 기존 패키지의 BISCO·ThinDungGeunMo 폰트를 함께 제공한다.
+
+```powershell
+node test/kamigami-no-daichi-install.js C:\work_han\workspace0
+```
+
+`.tmp/kamigami-no-daichi-installed.zip`을 생성한다. 실제 게임 실행은 에뮬레이터에서 별도 확인한다.
+
+### 노부나가의 야망 3 FD → HDI 설치
+
+Set 1 원본 HDM A·B 두 장에서 20개 파일을 읽어 공통 HDI의 `NB3` 폴더에 설치하고
+7개 파일을 패치한다. `NB3.COM`, `GRPDRV.EXE`, `OPED.EXE`는 HDI 내부에 설치한다.
+`SAVEDATA_backup.DAT`는 `NB3/SAVEDATA.DAT`로 설치하며 ZIP에 별도로 넣지 않는다.
+일본어 디렉터리 자료 파일은 예제 HDI의 DOS 파일명으로 기록한다. 부팅 시
+`NB3.BAT`가 `NB3.COM`을 실행한다. 직접 파일 패치도 유지한다.
+
+```powershell
+node test/nobunaga-3-install.js C:\work_han\workspace0
+```
+
+`.tmp/nobunaga-3-installed.zip`에 HDI와 전용 폰트를 제공한다.
+실제 부팅과 게임 실행은 에뮬레이터에서 별도 확인한다.
+
+### 유럽전선 FD → HDI 설치
+
+원본 HDM A·B·C의 31개 파일을 공통 HDI의 `EUROPE` 폴더에 설치하고 6개 파일을
+패치한다. 루트에 `SUBST.EXE`를 설치하고, `EUROPE.BAT`에서 게임 폴더를 C 드라이브로
+연결한 뒤 `ALLBLANK.COM`, `KOEI.COM` 순으로 실행한다. `empty_SAVEDATA`는 HDI 내부의
+`SAVEDATA`로 설치한다. ZIP에는 HDI와 전용 폰트 두 개를 넣으며 보조 게임 파일은
+HDI 내부에만 배치한다. 직접 파일 패치도 유지한다.
+
+```powershell
+node test/europe-sensen-install.js C:\work_han\workspace0
+```
+
+`.tmp/europe-sensen-installed.zip`을 생성한다. 실제 게임 실행은 에뮬레이터에서 별도 확인한다.
+
+### 태합입지전 1 FD → HDI 설치
+
+Set 2 원본 HDM A·B·C 세 장에서 원본 32개를 읽어 공통 HDI의 `TAIKOU1` 폴더에
+설치하고 11개 파일을 패치한다. `ALLBLANK.COM`과 초기 저장 파일은 HDI 내부의
+`ALLBLANK.COM`, `SAVE.DAT`로 설치하며 ZIP에 별도로 넣지 않는다. 부팅 시
+`TAIKOU1.BAT`가 `ALLBLANK.COM`, `KOEI.COM` 순으로 실행한다.
+
+```powershell
+node test/taikou-risshiden-1-install.js C:\work_han\workspace0
+```
+
+`.tmp/taikou-risshiden-1-installed.zip`에 HDI와 전용 폰트를 제공한다.
+실제 부팅과 게임 실행은 에뮬레이터에서 별도 확인한다.
+
+### 노부나가의 야망 2 두 판본 FD → HDI 설치
+
+BGM 지원 384KB판과 BGM 없는 v1.0 Set 1은 각 게임 페이지의 설치 manifest를
+사용한다. 해당 판본의 원본 HDM A·B 두 장을 선택하면 공통 HDI의 `NB2` 폴더에
+설치한다. BGM판은 원본 23개와 패치 11개, BGM 없는 판은 원본 32개와 패치 17개를
+검증한다. 같은 폴더에 두 판본이 섞여 있어도 파일별 크기와 SHA-256으로 구별한다.
+
+기준 HDI의 실행 구성에 맞춰 `SUBST.EXE`를 루트에 넣고 `NB2.BAT`에서
+`SUBST C: A:\NB2`, `C:`, `ODAMAIN.EXE` 순으로 실행한다. 공통 템플릿 사본의
+DOS 설정은 가상 86 메모리 관리자를 사용하지 않도록 구성한다. 두 페이지 모두
+직접 파일 패치를 유지하며, 결과 ZIP에는 HDI와 `nobu2-BISCO.bmp`를 함께 넣는다.
+
+```powershell
+node test/nobunaga-2-install.js C:\work_han\workspace0
+```
+
+`.tmp/nobunaga-2-bgm-installed.zip`, `.tmp/nobunaga-2-no-bgm-installed.zip`을
+생성한다. 실제 부팅·게임·BGM 동작은 에뮬레이터에서 별도 확인한다.
+
+### 마크로스 1 FD → HDI 설치
+
+원본 HDM 디스크 1·2·3·4(오프닝)에서 필요한 493개 파일을 읽어 공통 HDI의
+`MAC1` 폴더에 설치하고 현재 패치 110개를 적용한다. 예제 HDI는 B 드라이브를
+사용하지만 현재 패치는 C 드라이브 기준이므로 `MAC1.BAT`에서
+`SUBST C: A:\MAC1`, `C:`, `MAC.EXE` 순으로 실행한다. 예제의 `SUBST.EXE`를
+결과 HDI 루트에 함께 설치한다. 예제와 다른 패치 파일 4개도 현재 manifest를 따른다.
+
+오프닝 디스크에는 파일 끝 뒤로 공유된 FAT 연결이 남아 있다. 입력 플로피는 읽기
+전용으로 처리하고 실제 파일 크기 안에서 사용하는 클러스터의 중복을 검사한다.
+쓰기 대상 HDI의 전체 FAT 연결 중복 검사는 유지한다.
+
+```powershell
+node test/macross-1-install.js C:\work_han\workspace0
+```
+
+`.tmp/macross-1-installed.zip`을 생성한다. 실제 에뮬레이터 실행은 별도 확인한다.
+
+### 데드 오브 더 브레인 1 FD → HDI 설치
+
+원본 HDM A·B·C·D 네 장에서 464개 파일을 읽어 공통 HDI의 `DOB` 폴더에 설치하고
+기존 82개 한글 패치를 적용한다. FAT 한 개와 32개 루트 항목을 사용하는 HDM도 읽는다.
+실행 엔진은 원본 디스크의 `ADV98V.OVL`을 사용한다. 원본 FLAG 상태를 보존하고
+256바이트 영 초기화 `FLAG0`을 추가한다. 부팅 시 `DOB1.BAT`가 `ADVSHELL.COM`을
+실행한다. 폰트는 결과 HDI와 같은 위치에 둔다.
+
+```powershell
+node test/dead-of-the-brain-1-install.js C:\work_han\workspace0
+```
+
+`.tmp/dead-of-the-brain-1-installed.zip`을 생성한다. 부팅·게임 실행은 에뮬레이터에서
+별도로 확인해야 한다.
+
+### 칭기스 칸 HDM 설치
+
+칭기스 칸 페이지의 이미지 설치는 원본 HDM A·B·C(User) 세 장만 입력받는다.
+`jpn-pc98`와 `kor-pc98` 폴더는 로컬 검증용이며 브라우저 설치에는 사용하지 않는다.
+HDM의 원본 21개 파일을 공통 HDI의 `GK2`에 복사하고 4개 파일을 패치한다.
+일본어 DOS 파일명을 보존하고 `ALLBLANK.COM`을 추가한다. 새 HDI의 `SAVEDATA`는
+`empty_SAVEDATA`로 초기화한다. 두 파일은 HDI 내부에만 넣고 ZIP에는 별도로 넣지 않는다.
+부팅 시 `GK2.BAT`에서 `ALLBLANK.COM`, `KOEI.COM` 순으로 실행한다.
+전용 `gkhan2-BISCO.bmp`는 결과 HDI와 같은 위치에 제공한다.
+
+```powershell
+node test/genghis-khan-2-install.js C:\work_han\workspace0
+```
+
+`.tmp/genghis-khan-2-installed.zip`을 생성한다. 에뮬레이터 실행 확인은 별도로 필요하다.
+
 ### 유혹 본편·OMAKE 이미지 설치
 
 유혹 페이지에서 본편 `Yuuwaku.hdi`와 `Yuuwaku (Omake disk).hdm` 또는

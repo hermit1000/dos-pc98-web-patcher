@@ -1,0 +1,52 @@
+{
+  "format": "folder-patch-v1",
+  "game": "수호전 - 천명의 맹세 (FD판)",
+  "outputGuide": "ZIP의 한글 HDM A·B를 에뮬레이터의 플로피 드라이브에 연결하세요. 별도 Save 디스크는 필요하지 않습니다. B 디스크의 SAVEDATA에 저장하므로 쓰기 가능한 사본을 사용하세요.",
+  "patchVersion": "2026.01.26",
+  "outputKind": "fd",
+  "matchByHash": true,
+  "sharedAssets": [
+    {
+      "id": "common-bisco-font",
+      "type": "emulator-font",
+      "name": "BISCO",
+      "source": "assets/fonts/source/BISCO.bmp",
+      "fileName": "BISCO.bmp",
+      "outputPath": "BISCO.bmp",
+      "size": 524350,
+      "sha256": "ed63f9dcbd894ee544d23f42b1c981a0077246a91fb739c6991b6e0bd6af0e57",
+      "required": true
+    },
+    {
+      "id": "common-thin-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "Suikoden - Tenmei no Chikai_Kr_A.hdm",
+      "sourcePath": "Suikoden - Tenmei no Chikai [Set 2] (Disk A).hdm",
+      "patch": "patches/disk-a.xdelta",
+      "originalSize": 1261568,
+      "patchedSize": 1261568,
+      "originalSha256": "b512e192a89aecd6710e7695e4acdfd575afe0afb25d29eea963f1330cb65c3d",
+      "patchedSha256": "70279bdc608d129c92ab88be00397a474a845f3c25edf7dbf69de40e72a81c6a"
+    },
+    {
+      "path": "Suikoden - Tenmei no Chikai_Kr_B.hdm",
+      "sourcePath": "Suikoden - Tenmei no Chikai [Set 2] (Disk B).hdm",
+      "patch": "patches/disk-b.xdelta",
+      "originalSize": 1261568,
+      "patchedSize": 1261568,
+      "originalSha256": "55c4f253a34c3a3027266a85e7b01e7a29f735e4d8df0bdadc1a1a2fd131f529",
+      "patchedSha256": "c06660720c0bcde3e2c1a9acbf558612e770f385760562fe2fa9c09972193b8e"
+    }
+  ]
+}

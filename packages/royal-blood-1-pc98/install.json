@@ -1,0 +1,198 @@
+{
+  "format": "image-install-v1",
+  "title": "FD → HDI 설치·패치",
+  "description": "원본 FDI A·B 두 장이 담긴 폴더를 선택하거나 FDI 파일들을 끌어다 놓으세요. 공통 DOS HDI의 RB1 폴더에 설치하고 HDD판 한글 패치를 적용합니다. 초기 저장 파일과 USERDISK.DIR을 준비하므로 User 디스크는 필요하지 않습니다. 부팅 시 자동 실행합니다.",
+  "folder": "RB1",
+  "inputTypes": [
+    "fdi"
+  ],
+  "outputName": "royal-blood-1.hdi",
+  "launcher": "RB1.BAT",
+  "executable": "KOEI.COM",
+  "launcherContent": "@ECHO OFF\r\nA:\r\nCD \\RB1\r\nALLBLANK.COM\r\nKOEI.COM\r\n",
+  "rootFiles": [
+    {
+      "path": "CONFIG.SYS",
+      "hex": "425546464552533d350d0a46494c45533d32300d0a4445564943453d413a5c444f535c48494d454d2e5359530d0a444f533d484947480d0a"
+    }
+  ],
+  "requiredBaseFiles": [
+    "IO.SYS",
+    "MSDOS.SYS",
+    "COMMAND.COM"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "assetPaths": {
+    "royal-blood-allblank": "RB1/ALLBLANK.COM",
+    "royal-blood-save-data": "RB1/SAVEDATA.RBD",
+    "royal-blood-user-disk-marker": "RB1/USERDISK.DIR"
+  },
+  "files": [
+    {
+      "source": "ANIME.DAT",
+      "path": "ANIME.DAT",
+      "size": 430584,
+      "sha256": "67fc27cdb94669d60fadeea9c88e4e56edef3dab267af19c5aed1f349a5b491e"
+    },
+    {
+      "source": "ANIME4.DAT",
+      "path": "ANIME4.DAT",
+      "size": 36864,
+      "sha256": "c1da6981ea48576d542101c840b1fc4f4ec8e60aa110c85878f7af71d1e310f9"
+    },
+    {
+      "source": "CHARA4.DAT",
+      "path": "CHARA4.DAT",
+      "size": 28800,
+      "sha256": "87dc20d6e4fecedf99b64cfa16472304329fc3dfd53be54a2555b760865990a9"
+    },
+    {
+      "source": "D4.DAT",
+      "path": "D4.DAT",
+      "size": 40602,
+      "sha256": "417d2449963b1572c1ac4caf780dd55904d2119aa375a97ca80f4031ea2689a6"
+    },
+    {
+      "source": "DATAFLD.CIM",
+      "path": "DATAFLD.CIM",
+      "size": 2400,
+      "sha256": "b502fca7700d42a0e76d624bf8c885a78509934a252a4d6fa07e3cfb1f5d2f5b"
+    },
+    {
+      "source": "DISK_B",
+      "path": "DISK_B",
+      "size": 649,
+      "sha256": "22b184c2316f061da821134e75037828f2693436a5a2093fe314254496ffc6e2"
+    },
+    {
+      "source": "EFFECT.DAT",
+      "path": "EFFECT.DAT",
+      "size": 42264,
+      "sha256": "c8639edae7a33fb354afba008761c12c890803072869de07d0d673ca8e2ba22f"
+    },
+    {
+      "source": "END.DAT",
+      "path": "END.DAT",
+      "size": 227840,
+      "sha256": "e84b791d3d8b1486f058771e0597c030140672f5343ad09efdb8d1775b3651e5"
+    },
+    {
+      "source": "EVENT.DAT",
+      "path": "EVENT.DAT",
+      "size": 21216,
+      "sha256": "4b84840fbfd9ed206ebe4d679da06120cc3cbf13c1b658c3ccdbcc93ac5fc637"
+    },
+    {
+      "source": "FMDRV.COM",
+      "path": "FMDRV.COM",
+      "size": 5080,
+      "sha256": "88b32bc4c60a15f119fd02b0a87a4a888c0e894060ade3e27c533da06122a24c"
+    },
+    {
+      "source": "KAODATA.DAT",
+      "path": "KAODATA.DAT",
+      "size": 174720,
+      "sha256": "bba313fc7338ef0277ed2a63817d89e7b0dadc4dc3d3b0b20fd7b39ba691b78d"
+    },
+    {
+      "source": "KOEI.COM",
+      "path": "KOEI.COM",
+      "size": 1629,
+      "sha256": "3bd4be3d7843356028234e40d38c48a1aa6062214f0797a50894a3ec5a56abc3"
+    },
+    {
+      "source": "MAIN.EXE",
+      "path": "MAIN.EXE",
+      "size": 194693,
+      "sha256": "3817927cebd950edcf04bf1ca6291f16ca62fde597a88cae53a9182fe9280e33"
+    },
+    {
+      "source": "MARKER.DAT",
+      "path": "MARKER.DAT",
+      "size": 43644,
+      "sha256": "4c35f06141af301c292b448818c89acfdbeae289a25a9ab545edb18ad8603b34"
+    },
+    {
+      "source": "MOUSE.COM",
+      "path": "MOUSE.COM",
+      "size": 3684,
+      "sha256": "71ec636b98d4eebf55b1a9423393e446e4da02902598f058aa4d441af1361f5a"
+    },
+    {
+      "source": "OPEN.DAT",
+      "path": "OPEN.DAT",
+      "size": 169984,
+      "sha256": "5794124171928df322f7d0b948bec7a2f55ecfc386eef15606d1712b3d88e6a2"
+    },
+    {
+      "source": "OPEN.EXE",
+      "path": "OPEN.EXE",
+      "size": 74603,
+      "sha256": "230c31a0c62a212f33a86d78b01a68ca847458c9f1832dc2a7032a8669da9a9b"
+    },
+    {
+      "source": "PACKDATA.DAT",
+      "path": "PACKDATA.DAT",
+      "size": 242176,
+      "sha256": "28967a6c9ea4572238e64f14406509d61ae9e710f15e0f742dd4500e580948ae"
+    },
+    {
+      "source": "PAINT.DAT",
+      "path": "PAINT.DAT",
+      "size": 2880,
+      "sha256": "d3cb075f537a488aa20ba8c154d006ea62646f5c609875425d8db303898c64e6"
+    },
+    {
+      "source": "RBDEND.EXE",
+      "path": "RBDEND.EXE",
+      "size": 75869,
+      "sha256": "edcdc0d0fe6a261ec06f2499edb80426c3c01f26cf248ac1461f9921d152539b"
+    },
+    {
+      "source": "SENFIEDA.DAT",
+      "path": "SENFIEDA.DAT",
+      "size": 165600,
+      "sha256": "5aa8238dd1f08c19762447d89ca5351522a0a08da129e40c154fc8942be65dc2"
+    },
+    {
+      "source": "SHELL.SYS",
+      "path": "SHELL.SYS",
+      "size": 10,
+      "sha256": "37f42607e714a08977bed888d54c9f070f4d1a769a5bdf9967dc2256d0fe8e97"
+    },
+    {
+      "source": "SMONSHOU.DAT",
+      "path": "SMONSHOU.DAT",
+      "size": 34560,
+      "sha256": "781c42c07cd0156680146cc334f05e16130c2f90cd44bceb39aec6fed8e48dec"
+    },
+    {
+      "source": "SNDATA1.CIM",
+      "path": "SNDATA1.CIM",
+      "size": 1896,
+      "sha256": "bdbb63a822457241ce17264820936a93c578770416bab0da5a381d32bb58fdc0"
+    },
+    {
+      "source": "SNDATA2.CIM",
+      "path": "SNDATA2.CIM",
+      "size": 1896,
+      "sha256": "089c1c2a1979694950bced95f58bcd5cb4bb5e692f111bfff9d31bc266b232a0"
+    },
+    {
+      "source": "SNDATA3.CIM",
+      "path": "SNDATA3.CIM",
+      "size": 1896,
+      "sha256": "00e8ae7d4b012de5f6b0ac2f4e67d927655516e16e29d85c043e8dfa18da2edf"
+    },
+    {
+      "source": "SNDATA4.CIM",
+      "path": "SNDATA4.CIM",
+      "size": 1896,
+      "sha256": "7ef91dfa50f0e8175eb9c63a2069568eaafeb92a0c4906e97f136c34e5722ae8"
+    }
+  ]
+}

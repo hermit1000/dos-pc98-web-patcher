@@ -1,0 +1,227 @@
+{
+  "format": "image-install-v1",
+  "title": "FD → HDI 설치·패치",
+  "description": "원본 Set 2 HDM A·B·C 세 장이 담긴 폴더를 선택하거나 HDM 파일들을 끌어다 놓으세요. 공통 DOS HDI의 TAIKOU1 폴더에 설치하고 한글 패치를 적용합니다. 초기 저장 파일은 SAVE.DAT로 설치하며, 부팅 시 게임이 자동 실행됩니다.",
+  "folder": "TAIKOU1",
+  "inputTypes": [
+    "hdm"
+  ],
+  "outputName": "taikou-risshiden-1.hdi",
+  "launcher": "TAIKOU1.BAT",
+  "executable": "KOEI.COM",
+  "launcherContent": "@ECHO OFF\r\nCD \\TAIKOU1\r\nALLBLANK.COM\r\nKOEI.COM\r\n",
+  "rootFiles": [
+    {
+      "path": "CONFIG.SYS",
+      "hex": "425546464552533d350d0a46494c45533d32300d0a4445564943453d413a5c444f535c48494d454d2e5359530d0a444f533d484947480d0a"
+    }
+  ],
+  "requiredBaseFiles": [
+    "IO.SYS",
+    "MSDOS.SYS",
+    "COMMAND.COM"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "assetPaths": {
+    "taikou1-allblank": "TAIKOU1/ALLBLANK.COM",
+    "taikou1-empty-save": "TAIKOU1/SAVE.DAT"
+  },
+  "files": [
+    {
+      "source": "ANIME.PUT",
+      "path": "ANIME.PUT",
+      "size": 142080,
+      "sha256": "f6cae7a6ce8845ef9a39205f94ef594958396e5a276440940f619731d4b5bed1"
+    },
+    {
+      "source": "DOS.SYS",
+      "path": "DOS.SYS",
+      "size": 15000,
+      "sha256": "1cc84d64883802364dd134be9af6d27bd097fe4926f53d091fb4977de1e9d803"
+    },
+    {
+      "source": "END.DAT",
+      "path": "END.DAT",
+      "size": 262144,
+      "sha256": "17af842542a0951fbe09bb80567291b916be762a238184f9eb3efa554dc7fa83"
+    },
+    {
+      "source": "END.EXE",
+      "path": "END.EXE",
+      "size": 35567,
+      "sha256": "586a526750d6ce0239a28f9c9b229ac1fd4aa70fca50a74df3489f7a8191a572"
+    },
+    {
+      "source": "EV_BGM.DAT",
+      "path": "EV_BGM.DAT",
+      "size": 2647,
+      "sha256": "6c199e26a532b7cb724372279a8615033ca5bd7db0502998f9c1bb5c2c5705d3"
+    },
+    {
+      "source": "EV_PIC.DAT",
+      "path": "EV_PIC.DAT",
+      "size": 255774,
+      "sha256": "0e79f6309668958015d3f7e087b283d5e17bf4e11f21d3910653bb74d49ee7cd"
+    },
+    {
+      "source": "FMDRV.COM",
+      "path": "FMDRV.COM",
+      "size": 5184,
+      "sha256": "072d12b8fc5e980177ff25611aaf0b2e7237848e220807c5e7d821b14f25366c"
+    },
+    {
+      "source": "GRAPH.BRG",
+      "path": "GRAPH.BRG",
+      "size": 194560,
+      "sha256": "7f41c907807110bf05d5253ebea4f08e27b20d324f9e27174849c38311a646a1"
+    },
+    {
+      "source": "GRAPH.DAT",
+      "path": "GRAPH.DAT",
+      "size": 626806,
+      "sha256": "0fe10444d8a8297f41f47c71bf021d5149eb587ce1d5164158c1b7ad9770c0c5"
+    },
+    {
+      "source": "GRAPH.PUT",
+      "path": "GRAPH.PUT",
+      "size": 48010,
+      "sha256": "6d573608585f4138596c9a44d8a807e19bd3ca8808d5ed7669eeb89712957ea0"
+    },
+    {
+      "source": "HEX.PUT",
+      "path": "HEX.PUT",
+      "size": 181440,
+      "sha256": "493c104fee55418066b0ab3c1d33daf4a716761f087505b34cd90f067efacbb7"
+    },
+    {
+      "source": "HIME.PUT",
+      "path": "HIME.PUT",
+      "size": 49920,
+      "sha256": "79be46c9911ed8d81054f50dad2ed0d71934ac109babb4c92c61e29e795ae36c"
+    },
+    {
+      "source": "INT_BAK.NPK",
+      "path": "INT_BAK.NPK",
+      "size": 98577,
+      "sha256": "40ff410368e103d46bf6b596e7e497491a9b0cd34c40b29e5f019c5f3d90df07"
+    },
+    {
+      "source": "KAO.PUT",
+      "path": "KAO.PUT",
+      "size": 437760,
+      "sha256": "06364a0b8a1f666df903ce48dc8b8036a02457422014b11b17ce6014cc29d8f1"
+    },
+    {
+      "source": "KOEI.COM",
+      "path": "KOEI.COM",
+      "size": 1632,
+      "sha256": "7205290861f31b49173114d683dcfec57f9cfe746743977c198e03509534d3c4"
+    },
+    {
+      "source": "MAIN.EXE",
+      "path": "MAIN.EXE",
+      "size": 399813,
+      "sha256": "2f480a5792d79dbea62208aebe3adbc314968e52669d3e5e320f72e4fbd7d796"
+    },
+    {
+      "source": "MAP.DAT",
+      "path": "MAP.DAT",
+      "size": 64800,
+      "sha256": "357cb026d345ecb6f413a55b498275cdaa0353fa9508d8dbc74ebe030a6f098d"
+    },
+    {
+      "source": "MENU.DAT",
+      "path": "MENU.DAT",
+      "size": 4752,
+      "sha256": "d8566a8fe57526eafecde1acf1a7562a80733867cbbb593f0a1051ca925e125e"
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "path": "MESSAGE.DAT",
+      "size": 153855,
+      "sha256": "13edc4478b19e098b83a9758afd0eed3f876b055e4b824dd30306b2137e0d849"
+    },
+    {
+      "source": "MONTA.PUT",
+      "path": "MONTA.PUT",
+      "size": 92736,
+      "sha256": "2b1c92e69a2adadaf15ccfcc617a9919b25e5c8a43beb8a642ec982245edd17c"
+    },
+    {
+      "source": "MOUSE.COM",
+      "path": "MOUSE.COM",
+      "size": 4063,
+      "sha256": "62014f772a1a1c8a7320fe35a6c7297f04c0f56a5f76405372efa049e9a6dfc0"
+    },
+    {
+      "source": "OPEN.DAT",
+      "path": "OPEN.DAT",
+      "size": 223257,
+      "sha256": "055452b98254ad40af0e06e9b15982986b321c85f0fac09edffde27ec91cbb0e"
+    },
+    {
+      "source": "OPEN.EXE",
+      "path": "OPEN.EXE",
+      "size": 28203,
+      "sha256": "b9abd1240bbe7f1cf506404e41a7043046b932258f3e06a543423dc4e5d1def0"
+    },
+    {
+      "source": "PTN.DAT",
+      "path": "PTN.DAT",
+      "size": 3072,
+      "sha256": "b5fa0bfc70e741eb7a265d6e49da0c83964dee87eee7c5a145c72862f601cf0d"
+    },
+    {
+      "source": "SAIKORO.PUT",
+      "path": "SAIKORO.PUT",
+      "size": 2592,
+      "sha256": "05a628c19b8e1ee9b3f6ab235d3798cafcd044be237d5ae022d2552d895f0645"
+    },
+    {
+      "source": "SHELL.SYS",
+      "path": "SHELL.SYS",
+      "size": 8,
+      "sha256": "aaf212f0da31a10c9eda8a47a11a0d7c31a3cb57d51fb5513a9ee45ec50e4745"
+    },
+    {
+      "source": "SIRO_PNT.DAT",
+      "path": "SIRO_PNT.DAT",
+      "size": 2460,
+      "sha256": "dce2c27dca282ff92066dc98da6d99131ade839c5c49bb1ea4e369699a157c92"
+    },
+    {
+      "source": "TAIKOU",
+      "path": "TAIKOU",
+      "size": 16384,
+      "sha256": "0197730d493dbbc38f49306b86a785bd0c61823d9853d0c5c6f0385bb3499a6e"
+    },
+    {
+      "source": "TBS.DAT",
+      "path": "TBS.DAT",
+      "size": 33512,
+      "sha256": "b5a4c3c6e1b662ecd8c1582cc9374ee3591469c943aabae43d27a7327e9f32a8"
+    },
+    {
+      "source": "TITEM.DAT",
+      "path": "TITEM.DAT",
+      "size": 3520,
+      "sha256": "22e8271d58e6284628afb9622ee13292df8c61ba66b452729625be40ad36e9e9"
+    },
+    {
+      "source": "UNIT.PUT",
+      "path": "UNIT.PUT",
+      "size": 11616,
+      "sha256": "79cf3430330df3a24abb57f44fa20290c921f4de23eedeb835ccc6ae1e97545f"
+    },
+    {
+      "source": "VER",
+      "path": "VER",
+      "size": 371,
+      "sha256": "b21c2bd1e27a16364ea478632af6d748e969fa1fd8c42324f816691525010178"
+    }
+  ]
+}

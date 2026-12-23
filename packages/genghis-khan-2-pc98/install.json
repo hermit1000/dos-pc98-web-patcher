@@ -1,0 +1,154 @@
+{
+  "format": "image-install-v1",
+  "description": "원본 HDM A·B·C(User) 세 장이 담긴 폴더를 선택하거나 HDM 파일들을 끌어다 놓으세요. HDM에서 파일을 직접 읽어 공통 HDI의 GK2 폴더에 설치하고 한글 패치를 적용합니다. 부팅 시 게임이 자동 실행됩니다.",
+  "inputTypes": ["hdm"],
+  "folder": "GK2",
+  "outputName": "genghis-khan-2.hdi",
+  "launcher": "GK2.BAT",
+  "executable": "KOEI.COM",
+  "launcherContent": "@ECHO OFF\r\nCD \\GK2\r\nALLBLANK.COM\r\nKOEI.COM\r\n",
+  "requiredBaseFiles": [
+    "IO.SYS",
+    "MSDOS.SYS",
+    "COMMAND.COM"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "assetPaths": {
+    "genghis-khan-2-allblank-com": "GK2/ALLBLANK.COM",
+    "genghis-khan-2-empty_savedata": "GK2/SAVEDATA"
+  },
+  "files": [
+    {
+      "source": "DOS.SYS",
+      "path": "DOS.SYS",
+      "size": 48000,
+      "sha256": "4828b9d8246613d3274859ff6f320bab662481c7365d3f3be62dd48e6dce156e"
+    },
+    {
+      "source": "KOEI.COM",
+      "path": "KOEI.COM",
+      "size": 641,
+      "sha256": "0051e06ad2bc3c6de83bbdd48fb15b74c0c50c5ae6f60f03d86117e7679380ae"
+    },
+    {
+      "source": "LOGO.COM",
+      "path": "LOGO.COM",
+      "size": 803,
+      "sha256": "d28725f1b18904516b3e06add8dd1e4f009c3f6aa505984e8f5cb21b6ebec8c4"
+    },
+    {
+      "source": "OPN.COM",
+      "path": "OPN.COM",
+      "size": 982,
+      "sha256": "bdaa9feaae66c213cb9d149ba46d276850706c48b964531c102c89db7eaa82ee"
+    },
+    {
+      "source": "OPEN.DAT",
+      "path": "OPEN.DAT",
+      "size": 40320,
+      "sha256": "faa9a19c8c0ac9250d0c8970a8448aa71f8483cf4846fad40e92336ac8c88d4b"
+    },
+    {
+      "source": "MMAP.PAK",
+      "path": "MMAP.PAK",
+      "size": 9742,
+      "sha256": "03c717c6d79d2e2b52faafdf8a9eb1802408f64b1fdf8b6ea5fb6ae8845763f3"
+    },
+    {
+      "source": "SMAP.PAK",
+      "path": "SMAP.PAK",
+      "size": 9693,
+      "sha256": "65a52f4bd3fc851a5d4f9e5ae1a0df10016be2bc9e0edf8b1dad67cd25d164ba"
+    },
+    {
+      "source": "MAIN.EXE",
+      "path": "MAIN.EXE",
+      "size": 177434,
+      "sha256": "e6d26b41b82103b77caeeaac49c2114d74823ad0c8777f92e10157dfc805df38"
+    },
+    {
+      "source": "蒼き狼.DIR",
+      "path": "蒼き狼.DIR",
+      "size": 16384,
+      "sha256": "327d8dae39f9aa91f7f61acd510962b5e82c1f6fa09a053261d77a3849edd4a1",
+      "installName": "GKDATA.DIR",
+      "dosNameHex": "919382ab98542020444952"
+    },
+    {
+      "source": "HANIME.DAT",
+      "path": "HANIME.DAT",
+      "size": 8400,
+      "sha256": "bdb509f74b1dc4cd74db063e12950f05a2f6de9c3bd7f096b9a15f1f71fd974b"
+    },
+    {
+      "source": "MDATA.CIM",
+      "path": "MDATA.CIM",
+      "size": 7559,
+      "sha256": "0779de4795373e43654d70742014b842c4710645ac323f4573f96f23bce5d165"
+    },
+    {
+      "source": "SDATA.CIM",
+      "path": "SDATA.CIM",
+      "size": 7559,
+      "sha256": "03ecf9813c07e57cc4685691b3fb4be99bb122aabc56be8cc86e39f30dcc563a"
+    },
+    {
+      "source": "MHEXMAP.DAT",
+      "path": "MHEXMAP.DAT",
+      "size": 4480,
+      "sha256": "58b9276be00ec90d68f078a2ee2da5500d2dad7eebb3fd51455984a9ae05d900"
+    },
+    {
+      "source": "SHEXMAP.DAT",
+      "path": "SHEXMAP.DAT",
+      "size": 8640,
+      "sha256": "826fb6e111d0f456af4986cb8f6d52f5c0abf9a349e2ff7210a2ea38e9418ccd"
+    },
+    {
+      "source": "KAO.DAT",
+      "path": "KAO.DAT",
+      "size": 79680,
+      "sha256": "5a12baaca12bd1d11bfbc429fcedbcd5b6d37496ed5d606d724c9f203a523174"
+    },
+    {
+      "source": "MONTER.DAT",
+      "path": "MONTER.DAT",
+      "size": 22272,
+      "sha256": "cb4412e9b2dc632231a45c36f29e4c93d54e07ebf59c7ce88022ddbca5dc4637"
+    },
+    {
+      "source": "ANIME.DAT",
+      "path": "ANIME.DAT",
+      "size": 101888,
+      "sha256": "77d2a88303ca7728197fc983bdd0de833457eb2bc7121c947ff0c0bcf26a02d9"
+    },
+    {
+      "source": "PACDATA.DAT",
+      "path": "PACDATA.DAT",
+      "size": 58368,
+      "sha256": "25b7b6d64d0b9a8ebd032999689e644f25a3339b0007d091fe4809c2f7f0eccc"
+    },
+    {
+      "source": "PICDATA.DAT",
+      "path": "PICDATA.DAT",
+      "size": 103424,
+      "sha256": "9d6aa122b56f0ff027c2a5e27ee531a582fa308ad86eafc8fbdab1e8bd1aa9b9"
+    },
+    {
+      "source": "ENDDATA.DAT",
+      "path": "ENDDATA.DAT",
+      "size": 144896,
+      "sha256": "44d7064f7a5c174c674a92f2915b76e2843c4c63701f9e78e19ed3df438c126c"
+    },
+    {
+      "source": "SAVEDATA",
+      "path": "SAVEDATA",
+      "size": 75606,
+      "sha256": "6cdcd4dd5651135f30b1f8267e0e0cf5a464c963f36160503c22ed0b07176b66"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   const HdiInput = {
     validate(files, platform, manifest) {
       // Some packages patch entire disk images as ordinary input files.
-      const diskTargets = manifest?.targets?.length && manifest.targets.every(target => /\.(d88|d98|fdi|fdd)$/i.test(target.sourcePath || target.path));
+      const diskTargets = manifest?.targets?.length && manifest.targets.every(target => /\.(hdm|d88|d98|fdi|fdd)$/i.test(target.sourcePath || target.path));
       if (diskTargets) return;
       const loose = [...files].filter(file => !file.webkitRelativePath || !file.webkitRelativePath.includes('/'));
       const images = loose.filter(file => /\.(hdi|nhd|thd|fdi|d88|d98|fdd|iso|bin|cue|img|ima|vhd)$/i.test(file.name));
@@ -82,7 +82,7 @@
         const base=decode(p,p+8),ext=decode(p+8,p+11);if(base==='.'||base==='..')continue;
         const name=base+(ext?'.'+ext:''),full=path+name,cluster=this.view.getUint16(p+26,true);
         if(attr&16){if(cluster<2)throw Error('잘못된 디렉터리 클러스터입니다.');this.walk(v,cluster,full+'/',seen,depth+1);}
-        else {const entry={path:full,name,size:this.view.getUint32(p+28,true),p,volume:v};this.claim(v,cluster);this.files.push(entry);}
+        else {const entry={path:full,name,size:this.view.getUint32(p+28,true),p,volume:v};this.claim(v,cluster,entry.size);this.files.push(entry);}
       }
     }
     read(entry) {
@@ -135,7 +135,18 @@
         const v=sibling.volume;let first=null;
         const parent=sibling.path.split('/').slice(0,-1);
         for(const name of parent){const p=this.positions(v,first).find(p=>this.bytes[p]!==229&&(this.bytes[p+11]&16)&&new TextDecoder('shift-jis').decode(this.bytes.subarray(p,p+8)).trim()===name);if(p===undefined)throw Error('게임 디렉터리를 찾지 못했습니다.');first=this.view.getUint16(p+26,true);}
-        const positions=this.positions(v,first),i=positions.findIndex(p=>!this.bytes[p]||this.bytes[p]===229);if(i<0)throw Error('버전 기록을 넣을 디렉터리 공간이 부족합니다.');const p=positions[i],wasEnd=!this.bytes[p];this.bytes.fill(0,p,p+32);this.bytes.set(new TextEncoder().encode('KPATCH  TXT'),p);this.bytes[p+11]=32;if(wasEnd&&i+1<positions.length)this.bytes[positions[i+1]]=0;
+        const positions=this.positions(v,first);
+        let i=positions.findIndex(p=>!this.bytes[p]||this.bytes[p]===229);
+        if(i<0){
+          if(first===null)throw Error('버전 기록을 넣을 루트 디렉터리 공간이 부족합니다.');
+          let n=2;while(n<v.count+2&&this.fat(v,n)!==0)n++;
+          if(n>=v.count+2)throw Error('버전 기록을 넣을 HDI 여유 공간이 부족합니다.');
+          const chain=this.chain(v,first);
+          this.fat(v,chain.at(-1),n);this.fat(v,n,v.bits===12?0xfff:0xffff);
+          const at=v.data+(n-2)*v.clusterSize;this.bytes.fill(0,at,at+v.clusterSize);
+          i=positions.length;for(let offset=0;offset<v.clusterSize;offset+=32)positions.push(at+offset);
+        }
+        const p=positions[i],wasEnd=!this.bytes[p];this.bytes.fill(0,p,p+32);this.bytes.set(new TextEncoder().encode('KPATCH  TXT'),p);this.bytes[p+11]=32;if(wasEnd&&i+1<positions.length)this.bytes[positions[i+1]]=0;
         entry={path,name:'KPATCH.TXT',p,size:0,volume:v};this.files.push(entry);
       }
       this.write(entry,bytes);

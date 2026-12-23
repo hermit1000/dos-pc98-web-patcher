@@ -1,5 +1,7 @@
 {
   "id": "nobunaga-2-zenkoku-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/nobunaga-2-zenkoku-pc98/install.json",
   "title": "노부나가의 야망 2 - 전국판 (BGM 버전)",
   "koreanTitle": "노부나가의 야망 2 - 전국판 (BGM 버전)",
   "originalTitle": "信長の野望 ～ 全国版",

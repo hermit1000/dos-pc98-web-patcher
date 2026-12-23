@@ -1,5 +1,7 @@
 {
   "id": "royal-blood-1-pc98",
+  "patchModes": ["image-install"],
+  "installRecipe": "packages/royal-blood-1-pc98/install.json",
   "title": "로얄 블러드 1",
   "koreanTitle": "로얄 블러드 1",
   "originalTitle": "ロイヤルブラッド",

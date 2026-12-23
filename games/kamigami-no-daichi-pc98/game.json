@@ -1,5 +1,7 @@
 {
   "id": "kamigami-no-daichi-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/kamigami-no-daichi-pc98/install.json",
   "title": "신들의 대지 - 고사기 외전",
   "koreanTitle": "신들의 대지 - 고사기 외전",
   "originalTitle": "神々の大地 ～ 古事記外伝",

@@ -1,5 +1,7 @@
 {
   "id": "genghis-khan-2-pc98",
+  "installRecipe": "packages/genghis-khan-2-pc98/install.json",
+  "patchModes": ["image-install", "files"],
   "title": "푸른 늑대와 하얀 암사슴 - 칭기스 칸",
   "koreanTitle": "푸른 늑대와 하얀 암사슴 - 칭기스 칸",
   "originalTitle": "蒼き狼と白き牝鹿 チンギス=ハン",

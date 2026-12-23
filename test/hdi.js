@@ -42,3 +42,35 @@ const oversized=fixture(),invalid=new HdiImage(oversized);invalid.files[0].size=
 assert.throws(()=>invalid.read(invalid.files[0]),/파일 크기/);
 assert.throws(()=>new HdiImage({byteLength:HdiImage.MAX_BYTES+1}),/256 MiB/);
 console.log('HDI bounds and copy preservation tests passed.');
+const full=new HdiImage(fixture());
+for(let i=0;i<14;i++)full.putFile(`FULL/F${i}.DAT`,new Uint8Array());
+const sibling=full.files.find(e=>e.path==='FULL/F0.DAT');
+full.putVersion(sibling,new TextEncoder().encode('expanded'));
+full.putVersion(sibling,new TextEncoder().encode('updated'));
+const expanded=new HdiImage(full.bytes);
+assert.equal(expanded.files.filter(e=>e.path==='FULL/KPATCH.TXT').length,1);
+assert.equal(new TextDecoder().decode(expanded.read(expanded.files.find(e=>e.path==='FULL/KPATCH.TXT'))),'updated');
+for(let i=0;i<14;i++)assert.ok(expanded.files.some(e=>e.path===`FULL/F${i}.DAT`));
+const {readHdm}=require('../src/image-install');
+const floppy=new Uint8Array(1261568),fv=new DataView(floppy.buffer);
+floppy.set([0xfe,0xff,0xff,0x03,0xf0,0xff],1024);
+for(const [i,name,cluster] of [[0,'FIRST   DAT',2],[1,'SECOND  DAT',3]]){
+  const p=5120+i*32;floppy.set(new TextEncoder().encode(name),p);floppy[p+11]=32;fv.setUint16(p+26,cluster,true);fv.setUint32(p+28,1,true);
+}
+floppy[11264]=42;floppy[12288]=43;
+const readonlyFloppy=readHdm(floppy);
+assert.equal(readonlyFloppy.read(readonlyFloppy.files[0])[0],42);
+assert.equal(readonlyFloppy.read(readonlyFloppy.files[1])[0],43);
+fv.setUint32(5120+28,1025,true);
+assert.throws(()=>readHdm(floppy),/중복 할당된 플로피 데이터/);
+const {readFdi}=require('../src/image-install');
+fv.setUint32(5120+28,1,true);
+const fdi=new Uint8Array(4096+floppy.length),fdiView=new DataView(fdi.buffer);
+[4096,floppy.length,1024,8,2,77].forEach((n,i)=>fdiView.setUint32(8+i*4,n,true));
+fdi.set(floppy,4096);
+const fdiImage=readFdi(fdi);
+assert.equal(fdiImage.files.length,2);
+assert.equal(fdiImage.read(fdiImage.files[0])[0],42);
+assert.throws(()=>readFdi(fdi.subarray(0,fdi.length-1)),/FDI 구조/);
+fdiView.setUint32(8,16,true);
+assert.throws(()=>readFdi(fdi),/FDI 구조/);

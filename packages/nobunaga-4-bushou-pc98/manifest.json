@@ -5,6 +5,17 @@
   "createdAt": "2026-10-15T00:00:00+09:00",
   "sharedAssets": [
     {
+      "id": "nobu4-userdisk",
+      "type": "game-file",
+      "name": "USERDISK.DIR",
+      "source": "packages/nobunaga-4-bushou-pc98/files/USERDISK.DIR",
+      "fileName": "USERDISK.DIR",
+      "outputPath": "USERDISK.DIR",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required": true
+    },
+    {
       "id": "nobu4-bisco-font",
       "type": "emulator-font",
       "name": "nobu4-BISCO",

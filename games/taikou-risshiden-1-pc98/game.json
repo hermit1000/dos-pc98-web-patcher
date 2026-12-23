@@ -1,5 +1,7 @@
 {
   "id": "taikou-risshiden-1-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/taikou-risshiden-1-pc98/install.json",
   "title": "태합입지전 1",
   "koreanTitle": "태합입지전 1",
   "originalTitle": "太閤立志伝",

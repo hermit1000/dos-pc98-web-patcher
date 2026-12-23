@@ -1,5 +1,7 @@
 {
   "id": "macross-1-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/macross-1-pc98/install.json",
   "title": "초시공요새 마크로스 1 - 리멤버 미",
   "koreanTitle": "초시공요새 마크로스 1 - 리멤버 미",
   "originalTitle": "超時空要塞マクロス リメンバー・ミー",

@@ -1,5 +1,7 @@
 {
   "id": "dead-of-the-brain-1-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/dead-of-the-brain-1-pc98/install.json",
   "title": "데드 오브 더 브레인 - 사령의 비명",
   "koreanTitle": "데드 오브 더 브레인 - 사령의 비명",
   "originalTitle": "デッド オブ ザ ブレイン ～死霊の叫び～",

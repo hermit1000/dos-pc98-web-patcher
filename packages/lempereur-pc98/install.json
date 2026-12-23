@@ -1,0 +1,209 @@
+{
+  "format": "image-install-v1",
+  "title": "FD → HDI 설치·패치",
+  "description": "원본 FDI A·B 두 장이 담긴 폴더를 선택하거나 FDI 파일들을 끌어다 놓으세요. 공통 DOS HDI에 설치하고 A 드라이브를 사용하는 HDD판 한글 패치를 적용합니다. 초기 SAVDATA.DAT와 실행 보조 파일을 HDI 안에 준비하고 부팅 시 자동 실행합니다.",
+  "folder": "L'EMPERE",
+  "inputTypes": [
+    "fdi"
+  ],
+  "outputName": "lempereur.hdi",
+  "launcher": "LEMPERE.BAT",
+  "executable": "KOEI.COM",
+  "launcherContent": "@ECHO OFF\r\nA:\r\nCD \\L'EMPERE\r\nALLBLANK.COM\r\nKOEI.COM\r\n",
+  "rootFiles": [
+    {
+      "path": "CONFIG.SYS",
+      "hex": "46494c45533d32300d0a425546464552533d36300d0a646f733d686967682c756d620d0a6465766963653d413a5c444f535c48494d454d2e5359530d0a"
+    }
+  ],
+  "requiredBaseFiles": [
+    "IO.SYS",
+    "MSDOS.SYS",
+    "COMMAND.COM"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "assetPaths": {
+    "lempereur-save-data": "L'EMPERE/SAVDATA.DAT",
+    "lempereur-allblank": "L'EMPERE/ALLBLANK.COM"
+  },
+  "files": [
+    {
+      "source": "EDST.DAT",
+      "path": "EDST.DAT",
+      "size": 285624,
+      "sha256": "46ae96fa77c72f043437c782b557d7bb1c7bd7b8dfc5498d5944d2f0cbe9f859"
+    },
+    {
+      "source": "END.EXE",
+      "path": "END.EXE",
+      "size": 73725,
+      "sha256": "f28a98fdc6bc1cca03b55c09e43d007d071a551e005e19ff82154d48fab95269"
+    },
+    {
+      "source": "END1.DAT",
+      "path": "END1.DAT",
+      "size": 38400,
+      "sha256": "f4cbd7817baeb29cdd007b12e8041be993e527b5867634723623ac295fcd26bf"
+    },
+    {
+      "source": "END2.DAT",
+      "path": "END2.DAT",
+      "size": 51936,
+      "sha256": "f691ee7f342ccee99c9d1da483e9b8e8c954f47e24e2cc9399e030d03a577913"
+    },
+    {
+      "source": "ENDT.DAT",
+      "path": "ENDT.DAT",
+      "size": 60840,
+      "sha256": "cec4d341d5cb4edd51cc6b7c0c72bd0642c6924ebbd9a680878050179bacb217"
+    },
+    {
+      "source": "FMDRV.COM",
+      "path": "FMDRV.COM",
+      "size": 4129,
+      "sha256": "ad4a5fb35c786ca17bbe066b130736d87c87a5d031e5609f2a44483bdd889f87"
+    },
+    {
+      "source": "GRP2DATA.DAT",
+      "path": "GRP2DATA.DAT",
+      "size": 51624,
+      "sha256": "f75fe09f3bce54a8dfa8f6f0f7115512a262f30c2bf884f6164627fd342ed57d"
+    },
+    {
+      "source": "GRPDATA.DAT",
+      "path": "GRPDATA.DAT",
+      "size": 63192,
+      "sha256": "01d355cd26d9aac3dbd8804545e4f2960fc09051d17133aca9663cb79b9477eb"
+    },
+    {
+      "source": "HEXDATA.DAT",
+      "path": "HEXDATA.DAT",
+      "size": 13884,
+      "sha256": "1341a941f83057c763baac418506e35ccbfe67ae9f0a0dd6d635c54194114ba2"
+    },
+    {
+      "source": "KAODATA.DAT",
+      "path": "KAODATA.DAT",
+      "size": 499200,
+      "sha256": "88678d979f71868311a8b608328b8774ff187365a4a827884279a51d16586f7c"
+    },
+    {
+      "source": "KOEI.COM",
+      "path": "KOEI.COM",
+      "size": 1648,
+      "sha256": "5cbeca33f1803e7486a90436210291561375850cee8ef3bc5ae4085b8a411ec9"
+    },
+    {
+      "source": "MA.DAT",
+      "path": "MA.DAT",
+      "size": 36048,
+      "sha256": "6b2285fac7574bedd1359e64a9f1d9dfbe9b5ea1371c8d8cd41bf79928754d0c"
+    },
+    {
+      "source": "MA1.DAT",
+      "path": "MA1.DAT",
+      "size": 45792,
+      "sha256": "6ed1ca64d999bd2a77496e2e31b63851604f3cc9071295ec6861ae9269e62ffa"
+    },
+    {
+      "source": "MA2.DAT",
+      "path": "MA2.DAT",
+      "size": 36048,
+      "sha256": "6b2285fac7574bedd1359e64a9f1d9dfbe9b5ea1371c8d8cd41bf79928754d0c"
+    },
+    {
+      "source": "MAIN.EXE",
+      "path": "MAIN.EXE",
+      "size": 305745,
+      "sha256": "36bcc739f0b0e81b49092484b63a12020beb4cff505e25f16a986ae62930f3e4"
+    },
+    {
+      "source": "MM1.DAT",
+      "path": "MM1.DAT",
+      "size": 59904,
+      "sha256": "b393f4c0395b37da98512dcff587e562ae29af0a221f5ff0640d1be672438709"
+    },
+    {
+      "source": "MM2.DAT",
+      "path": "MM2.DAT",
+      "size": 53568,
+      "sha256": "30757fa270e3d6a0abe6aae8faf6726a84662e2673e86a15b3bbcbfcc14832f8"
+    },
+    {
+      "source": "MOUSE.COM",
+      "path": "MOUSE.COM",
+      "size": 3688,
+      "sha256": "2f3501480729e0bcccee2f2429d5c774d8150632a9f1bcc27bfb753f95847089"
+    },
+    {
+      "source": "MU.DAT",
+      "path": "MU.DAT",
+      "size": 281136,
+      "sha256": "8f0807d300ba398c65264b71b00e113246401b05cc7afce2ce186dbae6ad8447"
+    },
+    {
+      "source": "NPDATA1.CIM",
+      "path": "NPDATA1.CIM",
+      "size": 12024,
+      "sha256": "3b2d80ec419d478d65d54ea403c80a5cbfbb4768f4ce30fbd3bad1b717cc3d9d"
+    },
+    {
+      "source": "NPDATA2.CIM",
+      "path": "NPDATA2.CIM",
+      "size": 12024,
+      "sha256": "043ecd91ba133a16dd3f4533b6fe9bb725821c77a157ea2222995125e6dc8a9e"
+    },
+    {
+      "source": "NPDATA3.CIM",
+      "path": "NPDATA3.CIM",
+      "size": 12024,
+      "sha256": "7d80d7c0e1ba9991ee529b76aaffb1ad28a051f796243bfb32fb7d1de233cff9"
+    },
+    {
+      "source": "NPDATA4.CIM",
+      "path": "NPDATA4.CIM",
+      "size": 12024,
+      "sha256": "cafb8a4a10a2b35fb4bc806af8d17696099ac9a4001c2c2d25c917c40f64af74"
+    },
+    {
+      "source": "NPDATA5.CIM",
+      "path": "NPDATA5.CIM",
+      "size": 12024,
+      "sha256": "69f509c1b312c81d289715e57685e23259cdb32b7d6e95d00fb976e5bd2568c2"
+    },
+    {
+      "source": "O1.DAT",
+      "path": "O1.DAT",
+      "size": 31056,
+      "sha256": "17833eb8621c8e6c345749ebb58c23daee8260a192a5f64e58fdc3e157f92a9d"
+    },
+    {
+      "source": "OPEN.EXE",
+      "path": "OPEN.EXE",
+      "size": 62571,
+      "sha256": "f4745e8a5181730807901e83bd9a1be8860177831bac5664e4588fd69002cf42"
+    },
+    {
+      "source": "PACDATA.DAT",
+      "path": "PACDATA.DAT",
+      "size": 255826,
+      "sha256": "20b525a9c5095a76a7a730a22268fc4878273258b62459b5b9d13aa10cc8175c"
+    },
+    {
+      "source": "REL.VER",
+      "path": "REL.VER",
+      "size": 319,
+      "sha256": "21ae984bec5f55524e034991ce37c5a3d0c970fdcecf211227a7b80cc16a188c"
+    },
+    {
+      "source": "SHELL.SYS",
+      "path": "SHELL.SYS",
+      "size": 10,
+      "sha256": "37f42607e714a08977bed888d54c9f070f4d1a769a5bdf9967dc2256d0fe8e97"
+    }
+  ]
+}

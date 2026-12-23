@@ -1,5 +1,9 @@
 {
   "id": "first-queen-1-pc98",
+  "patchModes": ["files"],
+  "filePatchTitle": "FD 패치 (FD → FD)",
+  "filePatchGuide": "원본 D88 디스크 A·B 두 장이 담긴 폴더를 선택하거나 D88 파일들을 끌어다 놓으세요. 디스크 내부 파일을 추출하지 않고 D88 자체를 패치합니다. 결과 ZIP에는 패치된 D88과 에뮬레이터용 폰트가 포함됩니다.",
+  "folderGuide": "원본 D88 디스크 A·B 두 장을 준비하세요. 내부 파일을 추출하지 마세요.",
   "title": "퍼스트 퀸 1",
   "koreanTitle": "퍼스트 퀸 1",
   "originalTitle": "ファーストクィーン",

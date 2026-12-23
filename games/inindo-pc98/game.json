@@ -1,5 +1,7 @@
 {
   "id": "inindo-pc98",
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "packages/inindo-pc98/install.json",
   "title": "이인도 - 타도 노부나가",
   "koreanTitle": "이인도 - 타도 노부나가",
   "originalTitle": "伊忍道 ～ 打倒信長",
