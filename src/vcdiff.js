@@ -90,7 +90,8 @@
     return result;
   }
 
-  function applyVcdiff(sourceInput, patchInput) {
+  function applyVcdiff(sourceInput, patchInput, maxOutputBytes = 256 * 1024 * 1024) {
+    if (!Number.isSafeInteger(maxOutputBytes) || maxOutputBytes < 0) throw new Error('잘못된 VCDIFF 출력 제한입니다.');
     const source = sourceInput instanceof Uint8Array ? sourceInput : new Uint8Array(sourceInput);
     const patch = patchInput instanceof Uint8Array ? patchInput : new Uint8Array(patchInput);
     const reader = new Reader(patch);
@@ -115,6 +116,7 @@
       }
       reader.varInt(); // delta encoding length
       const targetLength = reader.varInt();
+      if (targetLength > maxOutputBytes - outputLength) throw new Error('VCDIFF 출력 크기 제한을 초과했습니다.');
       const deltaIndicator = reader.byte();
       if (deltaIndicator !== 0) throw new Error('압축된 VCDIFF 구간은 지원하지 않습니다.');
       const dataLength = reader.varInt();

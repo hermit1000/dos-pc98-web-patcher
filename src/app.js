@@ -71,7 +71,7 @@ function initializeCatalog() {
 
 function normalizeRelativePath(value) {
   const normalized = String(value).replaceAll('\\', '/');
-  if (!normalized || normalized.startsWith('/') || normalized.split('/').some((part) => !part || part === '..')) {
+  if (!normalized || /[:\x00-\x1f\x7f]/.test(normalized) || normalized.startsWith('/') || normalized.split('/').some((part) => !part || part === '..' || part === '.')) {
     throw new Error(`안전하지 않은 상대 경로입니다: ${value}`);
   }
   return normalized;
@@ -126,11 +126,11 @@ function createPatchWorker() {
     pending.clear();
   });
   return {
-    apply(source, patch) {
+    apply(source, patch, expectedSize) {
       const id = ++sequence;
       return new Promise((resolve, reject) => {
         pending.set(id, { resolve, reject });
-        worker.postMessage({ id, source, patch }, [source, patch]);
+        worker.postMessage({ id, source, patch, expectedSize }, [source, patch]);
       });
     },
     close() { worker.terminate(); }
@@ -220,8 +220,11 @@ async function initializeDetail() {
   const legacyPost = game.references?.find((reference) => reference.type === 'legacy-post');
   if (legacyPost?.url) {
     const originalPostLink = document.querySelector('#original-post-link');
-    originalPostLink.href = legacyPost.url;
-    originalPostLink.hidden = false;
+    const url = new URL(legacyPost.url, document.baseURI);
+    if (['http:', 'https:'].includes(url.protocol)) {
+      originalPostLink.href = url.href;
+      originalPostLink.hidden = false;
+    }
   }
   const input = document.querySelector('#folder-input');
   const dropZone = document.querySelector('#drop-zone');
@@ -248,6 +251,10 @@ async function initializeDetail() {
   let manifestUrl;
   let selectedTargets = [];
   let lastZip = null;
+  let selectedHdi = null;
+  let selectionId = 0;
+  let busy = false;
+  const hdiInput = document.querySelector('#hdi-input');
 
   function setResult(label, summary, message) {
     document.querySelector('#result-label').textContent = label;
@@ -292,13 +299,34 @@ async function initializeDetail() {
       manifest = validateManifest(await response.json());
       document.querySelector('#requirement-files').textContent = `${manifest.targets.length}개`;
       input.disabled = false;
+      hdiInput.disabled = game.platform !== 'PC-98';
     } catch (error) {
       input.disabled = true;
       setResult('패키지 오류', game.title, error.message);
     }
   }
 
-  async function showSelection(fileList) {
+  async function showSelection(fileList, imageOnly = false) {
+    if (busy) return;
+    const currentSelection = ++selectionId;
+    selectedHdi = null;
+    patchButton.disabled = true;
+    lastZip = null;
+    if (imageOnly && fileList.length && !/\.hdi$/i.test(fileList[0].name)) {
+      throw Error('지원하지 않는 이미지 형식입니다. PC-98 FAT12/16 HDI만 직접 패치할 수 있습니다. 게임 파일을 추출한 뒤 기존 폴더 선택 방식으로 패치해 주세요.');
+    }
+    let hdi = null;
+    window.HdiInput.validate(fileList, game.platform, manifest);
+    if (fileList.length === 1 && /\.hdi$/i.test(fileList[0].name)) {
+      if (!manifest) return;
+      if (fileList[0].size > window.HdiImage.MAX_BYTES) throw Error('HDI는 최대 256 MiB까지 지원합니다. 파일을 추출한 뒤 직접 파일 패치를 이용해 주세요.');
+      let image;
+      try { image = new window.HdiImage(await fileList[0].arrayBuffer()); }
+      catch (error) { throw Error(`HDI를 읽을 수 없습니다: ${error.message} 지원되는 PC-98 FAT12/16 HDI인지 확인하거나, 게임 파일을 추출한 뒤 폴더 선택을 이용해 주세요.`); }
+      if (currentSelection !== selectionId) return;
+      hdi = { image, name: fileList[0].name };
+      fileList = image.files.map(entry => ({ name: entry.name, size: entry.size, webkitRelativePath: `HDI/${entry.path}`, hdiEntry: entry, arrayBuffer: async () => image.read(entry).buffer }));
+    }
     const files = [...fileList];
     if (!files.length || !manifest) return;
     const firstPath = files[0].webkitRelativePath || files[0].name;
@@ -362,6 +390,7 @@ async function initializeDetail() {
         item.status = 'mismatch';
       } else {
         const hash = await hashFile(item.file);
+        if (currentSelection !== selectionId) return;
         item.status = hash === item.target.originalSha256 ? 'ready' : hash === item.target.patchedSha256 ? 'patched' : 'mismatch';
       }
       checked += 1;
@@ -375,12 +404,15 @@ async function initializeDetail() {
       patchButton.textContent = '원본을 확인해 주세요';
       return;
     }
+    if (currentSelection !== selectionId) return;
+    selectedHdi = hdi;
     setResult('검사 완료', `${ready.length}개 패치 가능`, ready.length ? '모든 대상 파일이 확인됐습니다. 결과는 ZIP으로 내려받습니다.' : '모든 대상 파일이 이미 패치되어 있습니다.');
     patchButton.disabled = false;
     patchButton.textContent = ready.length ? '한국어 패치 ZIP 만들기' : '공용 폰트 ZIP 받기';
   }
 
   input.disabled = true;
+  hdiInput.addEventListener('change', () => { showSelection(hdiInput.files, true).catch(error => setResult('HDI 검사 오류', game.title, error.message)); });
   input.addEventListener('change', () => { showSelection(input.files).catch((error) => setResult('검사 오류', game.title, error.message)); });
   async function collectDroppedFiles(dataTransfer) {
     const items = [...(dataTransfer.items || [])];
@@ -433,6 +465,8 @@ async function initializeDetail() {
     patchButton.disabled = true;
     const worker = createPatchWorker();
     const zipEntries = [];
+    const outputHdi = selectedHdi ? new window.HdiImage(selectedHdi.image.bytes) : null;
+    const hdiEntry = item => outputHdi.files.find(entry => entry.p === item.file.hdiEntry.p);
     const total = ready.length + (manifest.sharedAssets || []).length;
     let done = 0;
     try {
@@ -442,9 +476,13 @@ async function initializeDetail() {
         if (!response.ok) throw new Error(`패치 다운로드 실패: ${item.target.path}`);
         const sourceBuffer = await item.file.arrayBuffer();
         const patchBuffer = await response.arrayBuffer();
-        const patched = await worker.apply(sourceBuffer, patchBuffer);
+        const patched = await worker.apply(sourceBuffer, patchBuffer, item.target.patchedSize);
         if (patched.length !== item.target.patchedSize || await sha256(patched) !== item.target.patchedSha256) throw new Error(`패치 결과 검증 실패: ${item.target.path}`);
-        zipEntries.push({ name: item.target.path, data: patched });
+        if (outputHdi) {
+          const entry = hdiEntry(item);
+          outputHdi.write(entry, patched);
+          if (await sha256(outputHdi.read(entry)) !== item.target.patchedSha256) throw Error('HDI 기록 검증 실패');
+        } else zipEntries.push({ name: item.target.path, data: patched });
         updateTargetStatus(item.target.path, 'applied');
         done += 1;
       }
@@ -454,17 +492,36 @@ async function initializeDetail() {
         if (!response.ok) throw new Error(`공용 에셋 다운로드 실패: ${asset.fileName}`);
         const bytes = new Uint8Array(await response.arrayBuffer());
         if (bytes.length !== asset.size || await sha256(bytes) !== asset.sha256) throw new Error(`공용 에셋 검증 실패: ${asset.fileName}`);
-        zipEntries.push({ name: asset.outputPath, data: bytes });
+        const outputPath = outputHdi && asset.type === 'emulator-font'
+          ? asset.outputPath.split('/').pop() : asset.outputPath;
+        if (zipEntries.some(entry => entry.name.toUpperCase() === outputPath.toUpperCase())) throw Error(`중복 결과 파일입니다: ${outputPath}`);
+        zipEntries.push({ name: outputPath, data: bytes });
         done += 1;
       }
       const assets = manifest.sharedAssets || [];
       const fontGuide = [
-        assets.some((asset) => asset.type === 'emulator-font') ? '_emulator-font 폴더의 BMP는 에뮬레이터용 공용 한글 폰트입니다. 게임 폴더에 덮어쓰지 마세요.' : '',
+        assets.some((asset) => asset.type === 'emulator-font') ? (outputHdi
+          ? 'HDI와 같은 위치의 BMP는 에뮬레이터용 공용 한글 폰트입니다. 에뮬레이터의 폰트 설정에서 선택해 주세요.'
+          : '_emulator-font 폴더의 BMP는 에뮬레이터용 공용 한글 폰트입니다. 게임 폴더에 덮어쓰지 마세요.') : '',
         assets.some((asset) => asset.type === 'game-font') ? '_font-options 폴더의 FNT는 게임용 선택 글꼴입니다. 사용할 파일을 JIS.FNT로 이름을 바꾸어 게임 폴더에 덮어쓰세요.' : ''
       ].filter(Boolean).join('\r\n');
-      const placementGuide = game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
-      const versionGuide = '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
+      const placementGuide = outputHdi ? 'ZIP의 새 HDI를 에뮬레이터에서 여세요. 원본 HDI는 보존되어 있습니다.' : game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
+      const versionGuide = outputHdi ? 'KPATCH.TXT는 HDI 내부의 패치 대상 폴더에 기록되어 있습니다.' : '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
       const versionRecord = new TextEncoder().encode(`게임: ${game.title}\r\n한글 패치 버전: ${manifest.patchVersion}\r\n`);
+      if (outputHdi) {
+        const parents = new Set();
+        for (const item of selectedTargets) {
+          const entry = hdiEntry(item);
+          const key = `${entry.volume.start}:${entry.path.split('/').slice(0,-1).join('/')}`;
+          if (!parents.has(key)) { outputHdi.putVersion(entry, versionRecord); parents.add(key); }
+        }
+        const verified = new window.HdiImage(outputHdi.bytes);
+        for (const item of selectedTargets) {
+          const entry = verified.files.find(e => e.p === item.file.hdiEntry.p);
+          if (!entry || await sha256(verified.read(entry)) !== item.target.patchedSha256) throw Error('최종 HDI 검증 실패');
+        }
+        zipEntries.push({ name: `${selectedHdi.name.replace(/\.hdi$/i, '')}-korean-${String(manifest.patchVersion).replace(/[^a-zA-Z0-9._-]/g,'_')}.hdi`, data: outputHdi.bytes });
+      }
       zipEntries.push({ name: 'KPATCH.TXT', data: versionRecord });
       const guide = new TextEncoder().encode(`${game.title} 한국어 패치 ${manifest.patchVersion}\r\n\r\n[상업적 이용 금지]\r\n본 한글 패치와 이를 적용한 결과물을 판매, 유료 배포하거나 영리 목적으로 이용하지 마십시오.\r\n이를 위반하여 발생하는 법적·금전적 책임은 이용자 본인에게 있습니다.\r\n\r\n${placementGuide}\r\n${versionGuide}${fontGuide ? `\r\n${fontGuide}` : ''}\r\n`);
       zipEntries.push({ name: 'PATCH-README.txt', data: guide });
@@ -481,6 +538,9 @@ async function initializeDetail() {
       patchButton.disabled = false;
     } finally {
       worker.close();
+      busy = false;
+      input.disabled = false;
+      hdiInput.disabled = game.platform !== 'PC-98';
     }
   });
   loadManifest();

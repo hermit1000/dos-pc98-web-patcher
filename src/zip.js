@@ -27,7 +27,8 @@
     let localSize = 0;
     let centralSize = 0;
     for (const entry of normalized) {
-      if (!entry.name || entry.name.startsWith('/') || entry.name.split('/').includes('..')) throw new Error(`안전하지 않은 ZIP 경로입니다: ${entry.name}`);
+      if (!entry.name || /[:\x00-\x1f\x7f]/.test(entry.name) || entry.name.startsWith('/') || entry.name.split('/').some(part => !part || part === '.' || part === '..')) throw new Error(`안전하지 않은 ZIP 경로입니다: ${entry.name}`);
+      if (entry.nameBytes.length > 0xffff) throw new Error('ZIP 파일 이름이 너무 깁니다.');
       if (entry.data.length > 0xffffffff) throw new Error('ZIP32에서 지원하지 않는 파일 크기입니다.');
       entry.crc = crc32(entry.data);
       entry.offset = localSize;
