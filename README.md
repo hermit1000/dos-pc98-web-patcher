@@ -22,6 +22,25 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 과학닌자대 갓챠맨 HDI 패치
+
+`gatchaman-pc98` 페이지는 제공된 일본어 HDI의 `GACCHA` 폴더를 대상으로
+1번 HDI → HDI 패치와 2번 직접 파일 패치를 제공한다. 원본 이미지 전체 해시 대신 내부 대상 115개 파일의
+크기·SHA-256을 확인하고, 결과 파일을 다시 검증한 뒤 새 HDI를 ZIP으로 제공한다.
+초기 실행 설정과 저장 파일을 포함한 나머지 파일은 보존하며, 공용
+`ThinDungGeunMo.bmp`는 HDI와 같은 위치에 넣는다. 배포 버전은 `2026.12.24`다.
+
+작품 정보는 제공된 PC-98 목록과 제작자 README를 기준으로 등록했으며, 캡처 5장을
+목록·상세 페이지에 사용한다. 새 패키지는 `distribution_toolkit`으로 생성했다.
+
+```powershell
+node test/gatchaman-hdi.js C:\work_han\workspace4
+```
+
+원본 폴더 440개와 HDI 내부 파일 일치, 모든 변경 파일과 한글판 117개 일치,
+다른 367개 파일 및 원본 보존을 검증하고 `.tmp/gatchaman-patched.zip`을 생성한다.
+실제 에뮬레이터 부팅과 게임 실행은 별도로 확인한다.
+
 ### 로열블러드 1 FD → HDI 전용 설치
 
 원본 FDI A·B에서 27개 파일을 읽어 공통 HDI의 `RB1` 폴더에 설치하고 HDD판 패치

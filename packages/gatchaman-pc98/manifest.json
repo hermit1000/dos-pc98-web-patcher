@@ -1,0 +1,941 @@
+{
+  "format": "folder-patch-v1",
+  "game": "과학닌자대 갓챠맨 - 쓰러뜨려라! 갤랙터",
+  "patchVersion": "2026.12.24",
+  "createdAt": "2026-12-24T06:14:11.783Z",
+  "targets": [
+    {
+      "path": "BASE_003.APR",
+      "patch": "patches/BASE_003.APR.xdelta",
+      "originalSize": 40253,
+      "patchedSize": 43172,
+      "originalSha256": "9749c23a297e3f3114634962a94edf1ee3b4092b3e629b01041b9eb9f4a4ef7b",
+      "patchedSha256": "22e8f2243bb3bff0194f2c0e55dfe7c75a8b1e5b211b9b6f877ca146c3af74ce"
+    },
+    {
+      "path": "BASE_201.APR",
+      "patch": "patches/BASE_201.APR.xdelta",
+      "originalSize": 10360,
+      "patchedSize": 12216,
+      "originalSha256": "973d19aab2ce7baa0873546b075b6e36e1b0717faefd748aac891538dec33ab9",
+      "patchedSha256": "912b7d955ab423708dea94fe62199c55eee4ea13d6c865b7916998f66668fdb2"
+    },
+    {
+      "path": "BASE_202.APR",
+      "patch": "patches/BASE_202.APR.xdelta",
+      "originalSize": 9039,
+      "patchedSize": 14851,
+      "originalSha256": "050f72776fa72da5c9bf1bffee7455c882f1408e4aadbf370e037fd3be0254b4",
+      "patchedSha256": "22c8985c8c850e235bed7dd5b5904c100f8e12b1fb599ed1d0628bfbb307287b"
+    },
+    {
+      "path": "BASE_203.APR",
+      "patch": "patches/BASE_203.APR.xdelta",
+      "originalSize": 10778,
+      "patchedSize": 12258,
+      "originalSha256": "31226d47f1bba26dbbb3c9515a0b5888cf54f7e0033a636f85e0893f1e33c8d3",
+      "patchedSha256": "c094002dc9078c1bda6e8835403ddc203a6cc32d0aadaac9c8642e3af5f1f000"
+    },
+    {
+      "path": "BASE_204.APR",
+      "patch": "patches/BASE_204.APR.xdelta",
+      "originalSize": 15042,
+      "patchedSize": 16485,
+      "originalSha256": "dfa3ab827ddd7090d5404fb33c29d85489d3faccf40020130db341f907342915",
+      "patchedSha256": "05cde38553ee648d7452c02648212dd79b6f1fa7b56497e40630fb15116cba99"
+    },
+    {
+      "path": "BASE_205.APR",
+      "patch": "patches/BASE_205.APR.xdelta",
+      "originalSize": 13981,
+      "patchedSize": 15831,
+      "originalSha256": "e4a497a2bea0b183ea79de1d3bceb3ba01a9575702930cf92201b5cfa5030a51",
+      "patchedSha256": "bca029bc46b87e8036199916c897d315da14fcc06f6d5e073598af42a27bc423"
+    },
+    {
+      "path": "BASE_206.APR",
+      "patch": "patches/BASE_206.APR.xdelta",
+      "originalSize": 15881,
+      "patchedSize": 17513,
+      "originalSha256": "8af7ec4865a5e831c5efaa5d6ed802c9d00ccd44ecb08c9f6ae52ef39646f2ac",
+      "patchedSha256": "9109794fccf7b06fe6c58515a4d48302231d32af8c6caf2b6c3c37c2eb5c1136"
+    },
+    {
+      "path": "BASE_207.APR",
+      "patch": "patches/BASE_207.APR.xdelta",
+      "originalSize": 11584,
+      "patchedSize": 12160,
+      "originalSha256": "c457ccdb2a5a59c9bd46d75cb525b1908d2947d2b6176b0b8756489c5ff8659a",
+      "patchedSha256": "b9f7851d0583dcdcb2340d8f713f36c860c73fafdb2ceae83bb5c30667c941bd"
+    },
+    {
+      "path": "BASE_208.APR",
+      "patch": "patches/BASE_208.APR.xdelta",
+      "originalSize": 13440,
+      "patchedSize": 16291,
+      "originalSha256": "0a66680d8c076167412896bf2300b6f939926ead4766e177164e1694491715e7",
+      "patchedSha256": "e91074d63c51cf074cbb00ae7fe9b9346f805ad7d78b2e827c1d2a09841ec69b"
+    },
+    {
+      "path": "BASE_209.APR",
+      "patch": "patches/BASE_209.APR.xdelta",
+      "originalSize": 9214,
+      "patchedSize": 10805,
+      "originalSha256": "c2abb64718ddd1926c4469478e1e40c07331952c9577e142f82a1bb84921a4c6",
+      "patchedSha256": "b7e1814dcc89ceada3980276a422803f3cf40e794943fb319c2e02ddbd74f1c6"
+    },
+    {
+      "path": "BASE_210.APR",
+      "patch": "patches/BASE_210.APR.xdelta",
+      "originalSize": 7940,
+      "patchedSize": 8318,
+      "originalSha256": "369a199c4c090ce6435701c546f9cc29b833f49d09597a2727772d76dffcac03",
+      "patchedSha256": "3706704c61fd58a689c902728463fb6f1aa09d9fbf470af613bdbd71a91bf898"
+    },
+    {
+      "path": "BASE_211.APR",
+      "patch": "patches/BASE_211.APR.xdelta",
+      "originalSize": 36775,
+      "patchedSize": 38805,
+      "originalSha256": "c3e8c53f5557fede599c201d39c46df751af01901bf2ba1315470729d758428c",
+      "patchedSha256": "18add598c49856963e26b8b064993be07778bd1d97f1dde6fccbfaeec5ef9ea4"
+    },
+    {
+      "path": "BTLMES.DAT",
+      "patch": "patches/BTLMES.DAT.xdelta",
+      "originalSize": 3543,
+      "patchedSize": 3139,
+      "originalSha256": "3af8c9d8af00dd3340c1ef9ce2b415078b2d3c5b558627e0958b0622286b09cb",
+      "patchedSha256": "a456b844a50c7b59538df854884dd99044d9ff7587cc9f048bf9311747c93ace"
+    },
+    {
+      "path": "CG_000.APR",
+      "patch": "patches/CG_000.APR.xdelta",
+      "originalSize": 6106,
+      "patchedSize": 6338,
+      "originalSha256": "9ed0620b81313ea77b3b43abc7720ec814394eacdd2a6064d9145604c89fd67c",
+      "patchedSha256": "fd635ca040461ed377177196dc038164aec85ddef9232dae29e8e57e85eb1ebc"
+    },
+    {
+      "path": "CG_012.APR",
+      "patch": "patches/CG_012.APR.xdelta",
+      "originalSize": 10119,
+      "patchedSize": 11414,
+      "originalSha256": "b72950c8c5fb83f3b24247068ec4a651f6cda81f32796f1cc15df89fb8b9c6d6",
+      "patchedSha256": "f71af2d3b1cb88ffdb4e006c6ecb29d38d3dc17e6f5f06a55c39ab4d5774ad08"
+    },
+    {
+      "path": "CG_079.APR",
+      "patch": "patches/CG_079.APR.xdelta",
+      "originalSize": 6784,
+      "patchedSize": 7352,
+      "originalSha256": "d30793205836c4d772552b2b0e1391abcf6c41a025a244470043e285034f117b",
+      "patchedSha256": "fbb5cace436c153e15b3ff76537276a16996b38cf2d8ee477acf74c1c3106304"
+    },
+    {
+      "path": "CHR.DAT",
+      "patch": "patches/CHR.DAT.xdelta",
+      "originalSize": 14336,
+      "patchedSize": 14336,
+      "originalSha256": "d799e7763e56acaa8b6d71cf007c7961d0bdcca2c42e7015cf77fcabe12461bd",
+      "patchedSha256": "30eac06e5c4dbb9d8ee66ff250727aeb815c8feec437f52dc489bf7d7a5da9e3"
+    },
+    {
+      "path": "SC_001.DAT",
+      "patch": "patches/SC_001.DAT.xdelta",
+      "originalSize": 3258,
+      "patchedSize": 3274,
+      "originalSha256": "93aaa87b1484678396575d96d7ebacba6f8d2d0c68733b1ee591605ce9281fe3",
+      "patchedSha256": "6e9420eacd3bcf4d91e8d945ea35668898fa1d963d3114190edc4fc59f2c3a83"
+    },
+    {
+      "path": "SC_110.DAT",
+      "patch": "patches/SC_110.DAT.xdelta",
+      "originalSize": 5472,
+      "patchedSize": 5492,
+      "originalSha256": "885c810e76a9055843fa5f6df77031da31a5760971e2e6ad1a008400112c43c3",
+      "patchedSha256": "3e0921cebc92f9a9a1693a2083aea3d783239abffcc979b9e58ae8d719b632e4"
+    },
+    {
+      "path": "SC_111.DAT",
+      "patch": "patches/SC_111.DAT.xdelta",
+      "originalSize": 3152,
+      "patchedSize": 3092,
+      "originalSha256": "31450731b794b006d23fbc7c0b40d1b8e014961e6ef1b478b4eaaf6a5d820e63",
+      "patchedSha256": "bfd4a706be1ce9692e08e5ceb00271b11c4bffdd3bd3898e3b12358466971ea2"
+    },
+    {
+      "path": "SC_112.DAT",
+      "patch": "patches/SC_112.DAT.xdelta",
+      "originalSize": 1676,
+      "patchedSize": 1632,
+      "originalSha256": "02ee37644e8ec0532d239be5e3b2a653f47e6b2f9bcdf6cb7bf8143c0ec957bf",
+      "patchedSha256": "db777dd4e4dcd69382963d0e1a84dea310f04ad34067644cfe6acc8abcd8522e"
+    },
+    {
+      "path": "SC_113.DAT",
+      "patch": "patches/SC_113.DAT.xdelta",
+      "originalSize": 1310,
+      "patchedSize": 1292,
+      "originalSha256": "8a9684edf824e485bc751b10a4d747537805ea918d3f9af678fd33868785d82f",
+      "patchedSha256": "17b3bd4f1ffba9e0bccf72458c10335918a145b1dac8708e3fca0bafc02f23a0"
+    },
+    {
+      "path": "SC_114.DAT",
+      "patch": "patches/SC_114.DAT.xdelta",
+      "originalSize": 1682,
+      "patchedSize": 1646,
+      "originalSha256": "79561de683c917a62dc4cde08c1d00e957386ec87e432c21444ec1d89fcca2ba",
+      "patchedSha256": "382a969f3b1eb806bfe30f34da885e85d545d1a2cc25b4a9a7e2bdbe155a243f"
+    },
+    {
+      "path": "SC_115.DAT",
+      "patch": "patches/SC_115.DAT.xdelta",
+      "originalSize": 1610,
+      "patchedSize": 1602,
+      "originalSha256": "46fa0ccde3cf7bd27c39350759d64df1c7c49dee31b3755a6073fcfa74f29583",
+      "patchedSha256": "cec9653771fba4f8d0ea38982dfb7e632e08dca798b6e56e44974f0e969f1f24"
+    },
+    {
+      "path": "SC_116.DAT",
+      "patch": "patches/SC_116.DAT.xdelta",
+      "originalSize": 1596,
+      "patchedSize": 1564,
+      "originalSha256": "1d45b91c76ad48300f15909db695dc39bb106b250af9b54bd07706622dc33c1a",
+      "patchedSha256": "3273ee85cb3ed353b41879382dc566c44da99762194f34ee3d7a55db080df9e2"
+    },
+    {
+      "path": "SC_117.DAT",
+      "patch": "patches/SC_117.DAT.xdelta",
+      "originalSize": 2322,
+      "patchedSize": 2300,
+      "originalSha256": "dfffb2dc7445982063e5fa606aca75f2578c693a25ab2cb1008524973ca4cb01",
+      "patchedSha256": "10f8f5b7780895c29524d711f1e7ab7b14acc780fc9cbef42088eff4ee5f84c7"
+    },
+    {
+      "path": "SC_120.DAT",
+      "patch": "patches/SC_120.DAT.xdelta",
+      "originalSize": 784,
+      "patchedSize": 752,
+      "originalSha256": "c129321cdb4d804d6e337c1d62edaa488aff9eab12180897df339079cfd26410",
+      "patchedSha256": "828f543fdb63414c4b3e768a0008d06019faf671bb8fe31f6b04ba3b54e041bd"
+    },
+    {
+      "path": "SC_121.DAT",
+      "patch": "patches/SC_121.DAT.xdelta",
+      "originalSize": 826,
+      "patchedSize": 812,
+      "originalSha256": "17dae93b9601915eca3bd4f0391c9d6338fa5d942b40f6a7699a6fa9fa307534",
+      "patchedSha256": "ef7d46e311c55c764433dc821280c7fe3e5853d273b160fb5aa30503f9593ada"
+    },
+    {
+      "path": "SC_122.DAT",
+      "patch": "patches/SC_122.DAT.xdelta",
+      "originalSize": 544,
+      "patchedSize": 530,
+      "originalSha256": "f8a4ee1c195bfd3e2d639fbcc512223200d8a753625cec8e0ac34912579453f9",
+      "patchedSha256": "fae5293477931f46c641fd8ac47b4ad6b1023ff6face229f2ad1104f04cc205e"
+    },
+    {
+      "path": "SC_123.DAT",
+      "patch": "patches/SC_123.DAT.xdelta",
+      "originalSize": 1184,
+      "patchedSize": 1118,
+      "originalSha256": "a23ebe219804776006f67c90f7c788508ce760f0881c1b64dfe72195c5a9e51d",
+      "patchedSha256": "9bf72bc5d5a6ee11c050588eb85b3cc1da441857d79cd82d9e327f3c38af6fa2"
+    },
+    {
+      "path": "SC_124.DAT",
+      "patch": "patches/SC_124.DAT.xdelta",
+      "originalSize": 1856,
+      "patchedSize": 1762,
+      "originalSha256": "1d802cd03adef245e91f7987c5bdb12091ce565492cc3d25f197cf963aced5cf",
+      "patchedSha256": "64e7bd489ea68a467a09d00dc383f05e5de3b74d142f51bf24384defa63f657e"
+    },
+    {
+      "path": "SC_125.DAT",
+      "patch": "patches/SC_125.DAT.xdelta",
+      "originalSize": 264,
+      "patchedSize": 272,
+      "originalSha256": "550b416af70df038fb15ae29f5c22ec80fcf6db9c9283a14748af14b16fdaf49",
+      "patchedSha256": "50ca7e5405321961e1c6f7a2c36ae15818987ed77913e96f522dd09222e10df0"
+    },
+    {
+      "path": "SC_126.DAT",
+      "patch": "patches/SC_126.DAT.xdelta",
+      "originalSize": 362,
+      "patchedSize": 336,
+      "originalSha256": "76883062ab7922ea42f3f711dab9dcbdc47bf0f13a11f16906af883bda619ebd",
+      "patchedSha256": "c5ca760771212715fd1359ebc9119fb79283ed9d8256df09a5536e00c85f8028"
+    },
+    {
+      "path": "SC_127.DAT",
+      "patch": "patches/SC_127.DAT.xdelta",
+      "originalSize": 1198,
+      "patchedSize": 1162,
+      "originalSha256": "83057b0e306ac5dd61b0ce955ea3eed28f8fdaf60aa5d2241a0aacd2c582f188",
+      "patchedSha256": "e6ec13b70794e4cda6260f7bc7be71b04068c966dd959c66ad8c1e4d86bceb5c"
+    },
+    {
+      "path": "SC_128.DAT",
+      "patch": "patches/SC_128.DAT.xdelta",
+      "originalSize": 760,
+      "patchedSize": 762,
+      "originalSha256": "88cbece455c70eab5bb928a9af18fca63ea67ff4d5aa1c058d19c204995036df",
+      "patchedSha256": "f93fabe48e9774c25570e942919e7fa16c2f863e8f8d64f7fb3c75dbe17cd99e"
+    },
+    {
+      "path": "SC_129.DAT",
+      "patch": "patches/SC_129.DAT.xdelta",
+      "originalSize": 1774,
+      "patchedSize": 1686,
+      "originalSha256": "fee7f82a108d288405683e4615ef683cfe82cfe40e974b35b961e2160a3ee717",
+      "patchedSha256": "ed6f619b9be2271fff0d1c87189e337547327c6b5e563fb589b15b926dc3470f"
+    },
+    {
+      "path": "SC_130.DAT",
+      "patch": "patches/SC_130.DAT.xdelta",
+      "originalSize": 2214,
+      "patchedSize": 2144,
+      "originalSha256": "17440a82651762024d4a2606fb61e3fd342d634ba1df4a8c16e0b36c5a62f0f9",
+      "patchedSha256": "64017517b8d3c3c1eacc554a676793ad672bc7561e0d0ca512955aadcc21eeb8"
+    },
+    {
+      "path": "SC_131.DAT",
+      "patch": "patches/SC_131.DAT.xdelta",
+      "originalSize": 802,
+      "patchedSize": 780,
+      "originalSha256": "04e4b94e1a465275b34733a2595b8c99eae726463e9da6ef9dde1a90e327bdb3",
+      "patchedSha256": "6ac907fbc1459ef0432877333db057e04863860ad4ae83b9f5344fa8eb190f9e"
+    },
+    {
+      "path": "SC_132.DAT",
+      "patch": "patches/SC_132.DAT.xdelta",
+      "originalSize": 1538,
+      "patchedSize": 1514,
+      "originalSha256": "04a35bce75d347d45986a7cc39961723351827f2820a67b316a20cef5759a792",
+      "patchedSha256": "2ec717fa56b91ce3a0d2814c52a4f621bab6489654efd1aea3c36c76deb0fb1f"
+    },
+    {
+      "path": "SC_133.DAT",
+      "patch": "patches/SC_133.DAT.xdelta",
+      "originalSize": 1642,
+      "patchedSize": 1640,
+      "originalSha256": "4df4c622fc8e6c53995264953cba3b45d7b757d7543cc749e08e22b9a0b17226",
+      "patchedSha256": "7b9572c13a9730a245234c1256d55b3cee3190a2a340cae691b21264a517a4f3"
+    },
+    {
+      "path": "SC_140.DAT",
+      "patch": "patches/SC_140.DAT.xdelta",
+      "originalSize": 3240,
+      "patchedSize": 3202,
+      "originalSha256": "efc74fb6c32bf56b36da322aa04194260a7e6c6c602fbfab35e8802bf56285a2",
+      "patchedSha256": "522943b70d6ad63c1f3de061b87d8a17e4a4e92039183dc644917154593ca72b"
+    },
+    {
+      "path": "SC_141.DAT",
+      "patch": "patches/SC_141.DAT.xdelta",
+      "originalSize": 1396,
+      "patchedSize": 1320,
+      "originalSha256": "01f5fe23b1051035769a942a76afb282b55868e5106045642614a802694ab4a0",
+      "patchedSha256": "9ebc2ab3e86adc0005ad1d87209346f270b5fbd214e873a7ad01fe7678445f60"
+    },
+    {
+      "path": "SC_142.DAT",
+      "patch": "patches/SC_142.DAT.xdelta",
+      "originalSize": 1902,
+      "patchedSize": 1864,
+      "originalSha256": "724f4fa303e5a33f00a2fa495e771f4b157fdb6ad059d448614293bdd3fd1c8e",
+      "patchedSha256": "d6f8b6df7e4c318730a539e0df01f03424d03a978528fd26eb63e644a1950d7b"
+    },
+    {
+      "path": "SC_143.DAT",
+      "patch": "patches/SC_143.DAT.xdelta",
+      "originalSize": 1572,
+      "patchedSize": 1534,
+      "originalSha256": "464ca6093674788e2246269a591dd82a51264a6b530860b8fdf3b0e953d05c02",
+      "patchedSha256": "6d8db926bcedf08e4990eec69cdaa5b2d11cf09b78d84b14e15d99fb5c3dc79c"
+    },
+    {
+      "path": "SC_144.DAT",
+      "patch": "patches/SC_144.DAT.xdelta",
+      "originalSize": 2468,
+      "patchedSize": 2468,
+      "originalSha256": "64c233b1af55f1dd599dee0f3dbcbcc4b27758f8028c8fa695dad229969d2093",
+      "patchedSha256": "2c1393538dd68367229d3b4ffa334e4478442dad379807120bc6433f89722bf1"
+    },
+    {
+      "path": "SC_145.DAT",
+      "patch": "patches/SC_145.DAT.xdelta",
+      "originalSize": 1536,
+      "patchedSize": 1444,
+      "originalSha256": "408b0d53e134617e32e3a97ce2c14bdc2680aaa9fc80d0c569135baebc2d6d39",
+      "patchedSha256": "700c29431f293cc174c2cf9bf2caaacd1ef3808506f12421d5f65e11ba8de891"
+    },
+    {
+      "path": "SC_146.DAT",
+      "patch": "patches/SC_146.DAT.xdelta",
+      "originalSize": 2034,
+      "patchedSize": 2066,
+      "originalSha256": "9762e6ba72dc154c1841dc7b153f1651002e117dc1a98825280c20ee6a933167",
+      "patchedSha256": "db6f26ad855e6d702674af0603e318503194277cef2ff53aac10b7a01aecbdba"
+    },
+    {
+      "path": "SC_147.DAT",
+      "patch": "patches/SC_147.DAT.xdelta",
+      "originalSize": 1522,
+      "patchedSize": 1434,
+      "originalSha256": "47a8bc0bd7c202b6f61931481576b2e3acc65032b6800b49617faa963ac31b48",
+      "patchedSha256": "69715f9ad94bf60d773ab047784334f2dfb4c4eeecc9f13292e95c07397122dd"
+    },
+    {
+      "path": "SC_148.DAT",
+      "patch": "patches/SC_148.DAT.xdelta",
+      "originalSize": 812,
+      "patchedSize": 774,
+      "originalSha256": "27d7b5a601764f322e12fdea35d42977e58e06f3489aac1fce016292bdffaea3",
+      "patchedSha256": "311227b70b4d16dccf0322420e76e3b1c90da2f043aed4f9b419f279b0d4c3fb"
+    },
+    {
+      "path": "SC_149.DAT",
+      "patch": "patches/SC_149.DAT.xdelta",
+      "originalSize": 1640,
+      "patchedSize": 1552,
+      "originalSha256": "34d5657f9225817fa985bf53ef5fbd1c41f21b4ddbb0b7b949d7a76f9ba51f65",
+      "patchedSha256": "3f274a1f1bae66359b5ae5a6d49d296ca7f95eb04f534cb2c859499e53e4dac9"
+    },
+    {
+      "path": "SC_150.DAT",
+      "patch": "patches/SC_150.DAT.xdelta",
+      "originalSize": 470,
+      "patchedSize": 446,
+      "originalSha256": "c84b57067c57b4998963d101e0bfbd463b5d7d2afeee76e3ff78a274e068edd0",
+      "patchedSha256": "fd8b0d8a8ee043247cdcc456175b112bc2e944d7bfbedf85f0b065db16a0ce45"
+    },
+    {
+      "path": "SC_151.DAT",
+      "patch": "patches/SC_151.DAT.xdelta",
+      "originalSize": 1506,
+      "patchedSize": 1482,
+      "originalSha256": "bc4ca3d15c58ea16cccc2ad9491526e631b89fb8b96aeb54145e4b487e178b36",
+      "patchedSha256": "e59c983d58fa852588f476675f927fb4424d5a4f1ecddb540f84d86de641b777"
+    },
+    {
+      "path": "SC_152.DAT",
+      "patch": "patches/SC_152.DAT.xdelta",
+      "originalSize": 806,
+      "patchedSize": 776,
+      "originalSha256": "705d342b9fdf0c4823d509f042a1c9330db9e3cb019e2074bfa6cbe259806665",
+      "patchedSha256": "60937f6c4a8c14caba41173825b75085da773c648b74c2f0324c540c2b620673"
+    },
+    {
+      "path": "SC_153.DAT",
+      "patch": "patches/SC_153.DAT.xdelta",
+      "originalSize": 1198,
+      "patchedSize": 1170,
+      "originalSha256": "efd2df8610eac677af41a5566171d542ab7cbc90ea87e116ac43481777471c3d",
+      "patchedSha256": "064de511bdbc4069f8f8dc0835f6100ba9c40adea88c06b7bdd3dd7dc307dc58"
+    },
+    {
+      "path": "SC_154.DAT",
+      "patch": "patches/SC_154.DAT.xdelta",
+      "originalSize": 1588,
+      "patchedSize": 1488,
+      "originalSha256": "0a879fe30577e614471751c64d7abc4dfc2c600b03a443fa15450fdd77894191",
+      "patchedSha256": "ffd65a477c9330e24876ca1e434ef451f3021ccdb783a15100bc771e257ca36c"
+    },
+    {
+      "path": "SC_160.DAT",
+      "patch": "patches/SC_160.DAT.xdelta",
+      "originalSize": 2658,
+      "patchedSize": 2508,
+      "originalSha256": "b5181d7de97d238942a2d2e24f44e741fa565e6cbd16d707ff6f73aade9b627c",
+      "patchedSha256": "ccd142a67a0cddeee751409e93093ba1f9c9c8bbdfbd108a14b0a653a9204e45"
+    },
+    {
+      "path": "SC_161.DAT",
+      "patch": "patches/SC_161.DAT.xdelta",
+      "originalSize": 602,
+      "patchedSize": 570,
+      "originalSha256": "71b2c0aa2d2af743e3cf5bb72dfc2b0adbb3911bbb6c72715da34e82a774f418",
+      "patchedSha256": "e5b3f96b6406ac1931ace4904df0cb43af82f3db2961aaf05119eff79b0c3163"
+    },
+    {
+      "path": "SC_162.DAT",
+      "patch": "patches/SC_162.DAT.xdelta",
+      "originalSize": 1548,
+      "patchedSize": 1504,
+      "originalSha256": "1ad8af3a8f7eefae669edf3cf9474fa2ef92a8d552b3e0223409afdeb6437571",
+      "patchedSha256": "a5d4ff4d01b8e0ecbf5750d1baf7f081853fd206877e32cb48e5f2e099abe337"
+    },
+    {
+      "path": "SC_163.DAT",
+      "patch": "patches/SC_163.DAT.xdelta",
+      "originalSize": 3618,
+      "patchedSize": 3522,
+      "originalSha256": "dcf0b0c90952f501e0540d54d01040533b6564b18f4299189937f7013ceee221",
+      "patchedSha256": "2f114c95243b5d148e5589eada0ada19f939c15ebea113b20af0ed697c5ecccb"
+    },
+    {
+      "path": "SC_164.DAT",
+      "patch": "patches/SC_164.DAT.xdelta",
+      "originalSize": 460,
+      "patchedSize": 454,
+      "originalSha256": "c9aeaae178495ced88bac185634deee802913c9231dc2852ec752c493c988c4d",
+      "patchedSha256": "39b5fc959d4baf3f8ca3f39c2f8bb0071d9a0202e2f524caa58769bd94f9298a"
+    },
+    {
+      "path": "SC_165.DAT",
+      "patch": "patches/SC_165.DAT.xdelta",
+      "originalSize": 1892,
+      "patchedSize": 1822,
+      "originalSha256": "48029a0a6b976f0d27c4817062da9239d3fed85a772d56b3e9e10a4429abb1e1",
+      "patchedSha256": "18dc293466c0278be3f1cc3a07332325bba081645a816d0dbf564238ad836b05"
+    },
+    {
+      "path": "SC_166.DAT",
+      "patch": "patches/SC_166.DAT.xdelta",
+      "originalSize": 1208,
+      "patchedSize": 1140,
+      "originalSha256": "2c4c1b3edb9a7cb9ad5811cd3c00805780323aa85178dd07240289ea1ce49f63",
+      "patchedSha256": "793adf76f3d96d799d5f1d52c4cd201b2c6c24920b61f78eaf475cec72b2f82f"
+    },
+    {
+      "path": "SC_210.DAT",
+      "patch": "patches/SC_210.DAT.xdelta",
+      "originalSize": 7502,
+      "patchedSize": 7772,
+      "originalSha256": "c63657ffb03b6117d49bc1e33b399f4abb3416583c9dd9e23d4d70367716cd10",
+      "patchedSha256": "e98e847371436c17aa1fd778b05dce0411e0feb0887c226a8cfd591fc24ad81f"
+    },
+    {
+      "path": "SC_211.DAT",
+      "patch": "patches/SC_211.DAT.xdelta",
+      "originalSize": 3460,
+      "patchedSize": 3456,
+      "originalSha256": "00a0e56948cd9c1ff49962ba5b8af33eaabd4f9ff36e937126d6032f97545730",
+      "patchedSha256": "550a0fd7fef9056c79e80078157f8441eff0d47130b2c215dfac42d7f9198c82"
+    },
+    {
+      "path": "SC_212.DAT",
+      "patch": "patches/SC_212.DAT.xdelta",
+      "originalSize": 2828,
+      "patchedSize": 2744,
+      "originalSha256": "4bac9150fcced553e508452e10620d48e845d48229871d84971f26bed24371c7",
+      "patchedSha256": "c6a39d0d54db77ffc71b51a6c1298293ca48d06f48f959513b9aa0a4c6c24ecc"
+    },
+    {
+      "path": "SC_220.DAT",
+      "patch": "patches/SC_220.DAT.xdelta",
+      "originalSize": 1082,
+      "patchedSize": 1012,
+      "originalSha256": "9cfecc24eaa597eb8cff7adfeafe548f1d672f31d5fe62252da5b9fda7999867",
+      "patchedSha256": "b7400d65d73a96362fb356ceeda46ebd968dfd51c18902ff363c8de9a6872e1c"
+    },
+    {
+      "path": "SC_221.DAT",
+      "patch": "patches/SC_221.DAT.xdelta",
+      "originalSize": 1034,
+      "patchedSize": 1036,
+      "originalSha256": "e14bb69f273f9ccf09e6e1b4a63fad5eb78f96a9edf4aeb7c27ea15953d5a3e7",
+      "patchedSha256": "c72a53f9599a6e3a3b57dfda45c0d018159f6095349dd333c43ed78e205e01c2"
+    },
+    {
+      "path": "SC_222.DAT",
+      "patch": "patches/SC_222.DAT.xdelta",
+      "originalSize": 4944,
+      "patchedSize": 4706,
+      "originalSha256": "525cec6a989c81108b8de086ea9a6388889d8b22b1bd52fd6a119ee9821f3f21",
+      "patchedSha256": "4c177f0fc2819b2ab2ec1db1f2f2375bec5d31aca22b1696f8d89333b6ef420d"
+    },
+    {
+      "path": "SC_223.DAT",
+      "patch": "patches/SC_223.DAT.xdelta",
+      "originalSize": 2234,
+      "patchedSize": 2060,
+      "originalSha256": "1f6df1b9a64d0abf613de43fe1fd04e3dd376dd5e144820baa12ef5996b0bffa",
+      "patchedSha256": "8a0a2b29a7eca5c5f6e6a8a3e0d797e6e4657695861be6a1ac3e662aabff65da"
+    },
+    {
+      "path": "SC_224.DAT",
+      "patch": "patches/SC_224.DAT.xdelta",
+      "originalSize": 1926,
+      "patchedSize": 1820,
+      "originalSha256": "d11118d5c5b9a8e644f76225ec0caa0ae301342fdabe6140bc36be2472bc7e38",
+      "patchedSha256": "c66cbbbc42ce1f0139de0925b6c1e8f8f254fb3f4a7aee413b32c77aedb099b1"
+    },
+    {
+      "path": "SC_230.DAT",
+      "patch": "patches/SC_230.DAT.xdelta",
+      "originalSize": 2972,
+      "patchedSize": 2868,
+      "originalSha256": "0ba45810d721c1a5a967a7b53719f10837dc78825347eacf499d746bd4c5cb6f",
+      "patchedSha256": "f317ed98ba94c190dc6cb8348cc0acd0640d6ae83cbccf329c532367495b1fae"
+    },
+    {
+      "path": "SC_231.DAT",
+      "patch": "patches/SC_231.DAT.xdelta",
+      "originalSize": 1340,
+      "patchedSize": 1274,
+      "originalSha256": "17339033bbe5a918baeab898cb3361a4f02a23dcc77922871d1f749429ff4f38",
+      "patchedSha256": "a89d38afaa8c99db0fc473caa9123de02fae2be2199bc60b5d1fc3a24896eeb3"
+    },
+    {
+      "path": "SC_232.DAT",
+      "patch": "patches/SC_232.DAT.xdelta",
+      "originalSize": 788,
+      "patchedSize": 812,
+      "originalSha256": "260f7110dbb32a945e75496f1fd4c463e8e48de2d7e59f3d023f79bb19e0a239",
+      "patchedSha256": "817ccc104d74fcc74e4ab6f2ab55d38961d58fd4ba493f4a4199bbec0003da06"
+    },
+    {
+      "path": "SC_233.DAT",
+      "patch": "patches/SC_233.DAT.xdelta",
+      "originalSize": 1228,
+      "patchedSize": 1158,
+      "originalSha256": "c482ec3062974ecd62e058741b27766bb89b51bacafaa9051b475041fb3aa224",
+      "patchedSha256": "958a4231a887bae68aad4440d3e01968943d7d052dd1dc257b1908332cc1a8c2"
+    },
+    {
+      "path": "SC_234.DAT",
+      "patch": "patches/SC_234.DAT.xdelta",
+      "originalSize": 1154,
+      "patchedSize": 1168,
+      "originalSha256": "af1a7551c9a593d985eb8d29480cf0598969f401bf32ee001d430019e82f8395",
+      "patchedSha256": "b99cb61cc83b6fe6c7cca8c3e53e578174e6b592267d029b46e6f10b5bb72510"
+    },
+    {
+      "path": "SC_235.DAT",
+      "patch": "patches/SC_235.DAT.xdelta",
+      "originalSize": 2786,
+      "patchedSize": 2670,
+      "originalSha256": "7ae81f354002ff750181589a53fb8b36e97099f71a741526b1b02a496f78a83e",
+      "patchedSha256": "964358af9dcca3eb13edcea264b7b6364a7539375c2a58dc91fff002c58ca170"
+    },
+    {
+      "path": "SC_236.DAT",
+      "patch": "patches/SC_236.DAT.xdelta",
+      "originalSize": 3914,
+      "patchedSize": 3884,
+      "originalSha256": "fc181b1694e782442075b6f9a5dd7baa140506bd0d5bbbb9425d53030de80f69",
+      "patchedSha256": "5936af9313a9c7787af40a0faba3a97389f56c6c85ba788b6ab22ffd40a8a098"
+    },
+    {
+      "path": "SC_240.DAT",
+      "patch": "patches/SC_240.DAT.xdelta",
+      "originalSize": 3284,
+      "patchedSize": 3280,
+      "originalSha256": "f2868ea8f1fc57257225dd23c182fe0dc0b8aeef3e7feb28d4c6533aff6f803e",
+      "patchedSha256": "a46b345a86c628fa3397da83b4a69447dbbfbd7e698ac6dd378a933a4bb48bee"
+    },
+    {
+      "path": "SC_241.DAT",
+      "patch": "patches/SC_241.DAT.xdelta",
+      "originalSize": 2554,
+      "patchedSize": 2474,
+      "originalSha256": "5b4455e2ee5f64586423a9f8bba76fb722e7026d0b329f89cfc8d531b216b3d5",
+      "patchedSha256": "d7e3f37ae0644ccc6ea5ace43115f945d76402ddd723d0f014e97efa4133a7ce"
+    },
+    {
+      "path": "SC_242.DAT",
+      "patch": "patches/SC_242.DAT.xdelta",
+      "originalSize": 264,
+      "patchedSize": 256,
+      "originalSha256": "244b2561e91b79b4286e683142425cbff1b9a382db37b4628746298d1443cffe",
+      "patchedSha256": "169169347f158b4ddd92e40892919f8da1ffac6dad3190c5843dc1add3f44863"
+    },
+    {
+      "path": "SC_243.DAT",
+      "patch": "patches/SC_243.DAT.xdelta",
+      "originalSize": 3146,
+      "patchedSize": 3136,
+      "originalSha256": "d2071143af8d0aa187a5ceadba79f54ac1add418c25d2e16d9325bc2986cf92c",
+      "patchedSha256": "389fdddbcd963d8d8dabe757e313f69c6bd7c80f7a79158556e5c5550d75fd45"
+    },
+    {
+      "path": "SC_244.DAT",
+      "patch": "patches/SC_244.DAT.xdelta",
+      "originalSize": 2666,
+      "patchedSize": 2590,
+      "originalSha256": "ae67409be989288679ce4dc0a4c235f0e37cd9b045afc5e34e714e3b9559974d",
+      "patchedSha256": "e45faef9736d3e08f7d0c526104adbda07b1cf560697fa43b6614227f8c4ea6d"
+    },
+    {
+      "path": "SC_250.DAT",
+      "patch": "patches/SC_250.DAT.xdelta",
+      "originalSize": 1374,
+      "patchedSize": 1344,
+      "originalSha256": "2acc19cbeb8f340ce176dd8883c67f1f66fa9b6476192c4a31cf18837d4ce5ec",
+      "patchedSha256": "58534d9c9a6e48732e1e68879103d34955463ca1a81e906f49a7e7ca1d528158"
+    },
+    {
+      "path": "SC_251.DAT",
+      "patch": "patches/SC_251.DAT.xdelta",
+      "originalSize": 1894,
+      "patchedSize": 1862,
+      "originalSha256": "b9adb5310c5ac5051cd1a734b8c0089fc0e919c9f248f52a54bcc492e06a799e",
+      "patchedSha256": "4993c1a9a68cb78d44c8ae59b38dd09eaadc612c61e7de37c776f709e575b105"
+    },
+    {
+      "path": "SC_252.DAT",
+      "patch": "patches/SC_252.DAT.xdelta",
+      "originalSize": 634,
+      "patchedSize": 610,
+      "originalSha256": "d560bfad0ff9f4c49a316d745926031d8400a906efed46034f6474859e0137ac",
+      "patchedSha256": "0d5ca634b86c1bc944d0f5c891150a699f232a0e6bc536f898ed484d5b40cc7d"
+    },
+    {
+      "path": "SC_253.DAT",
+      "patch": "patches/SC_253.DAT.xdelta",
+      "originalSize": 2156,
+      "patchedSize": 2104,
+      "originalSha256": "4b2e8c56c66bb9989c06cd20d71d06917b5430f4e74c179488637affeae4495f",
+      "patchedSha256": "b231c0c7c4b48a9ec1df26f20447b941dd28dbdb251a838f355a98b37dd49c4a"
+    },
+    {
+      "path": "SC_254.DAT",
+      "patch": "patches/SC_254.DAT.xdelta",
+      "originalSize": 2110,
+      "patchedSize": 2084,
+      "originalSha256": "b2cea5aa6a90470ff1d673b9616f944e4827976d4819668d368cb0925fa55877",
+      "patchedSha256": "b1f85ff7ffe43e23f1f7f9e8cb6e0cfefbee029d19c69e282f643c4e1ac4d7cb"
+    },
+    {
+      "path": "SC_255.DAT",
+      "patch": "patches/SC_255.DAT.xdelta",
+      "originalSize": 896,
+      "patchedSize": 878,
+      "originalSha256": "5fdbc89fc3129394f3dad014b24b9f51d5f49e55c03449645fed4ec6f06cd943",
+      "patchedSha256": "fced442eb320f52d6b206ed89d8098a1a1af9f64744a9c2e2bfe192886da47da"
+    },
+    {
+      "path": "SC_256.DAT",
+      "patch": "patches/SC_256.DAT.xdelta",
+      "originalSize": 2544,
+      "patchedSize": 2544,
+      "originalSha256": "346fff4e2f2276a47addb18fab2592484e2fefe2f92fed7cac273fde2ac0697e",
+      "patchedSha256": "8f1e3129061ba906e2b0567224f15e869945cfbbad673117e5360f8d825d3572"
+    },
+    {
+      "path": "SC_260.DAT",
+      "patch": "patches/SC_260.DAT.xdelta",
+      "originalSize": 2290,
+      "patchedSize": 2240,
+      "originalSha256": "cabdea46931f1a7f25a624b0669d4a94388b72d237260fb7e0bc2681a0ca32d0",
+      "patchedSha256": "967b87ac8c973b4c6682b99ac5f50182ff5bc22d8416db56c70e7176a41b5e87"
+    },
+    {
+      "path": "SC_261.DAT",
+      "patch": "patches/SC_261.DAT.xdelta",
+      "originalSize": 1466,
+      "patchedSize": 1370,
+      "originalSha256": "6f6f9c3c378f2c482171ebc47fcfd836361713eb699f65424f79f1189cf56a03",
+      "patchedSha256": "adefe2d4e3e6a9233f81e2b3fda54f28eb9c3d7ffbce082b80202d004e9c1a34"
+    },
+    {
+      "path": "SC_262.DAT",
+      "patch": "patches/SC_262.DAT.xdelta",
+      "originalSize": 4168,
+      "patchedSize": 4162,
+      "originalSha256": "5560be4b60fe789e26668d0ba52c1e6613a8b16bf38c7b82208753dae71142d5",
+      "patchedSha256": "ab0a6eb8fe684d8e830201f64e8e01448220e471fea6e53dde8c83e2253b1cf6"
+    },
+    {
+      "path": "SC_263.DAT",
+      "patch": "patches/SC_263.DAT.xdelta",
+      "originalSize": 11430,
+      "patchedSize": 11602,
+      "originalSha256": "cbf47727f5005081223a5b9891c6b631d15faee68f5c3073297a5cb69d71eb60",
+      "patchedSha256": "fda8d39b9daae035333888cb148a837a311a378f5654b13c589460b6f2be25bc"
+    },
+    {
+      "path": "SC_270.DAT",
+      "patch": "patches/SC_270.DAT.xdelta",
+      "originalSize": 2580,
+      "patchedSize": 2494,
+      "originalSha256": "ae3c6dc8c766baa7085eed8acc79e7563fcea2f6aa1d566f3873c28e4b272f5c",
+      "patchedSha256": "d77ffd9689b1a349adf556a8e7b816927ac488aef058176b78540fec9868e218"
+    },
+    {
+      "path": "SC_271.DAT",
+      "patch": "patches/SC_271.DAT.xdelta",
+      "originalSize": 1936,
+      "patchedSize": 1954,
+      "originalSha256": "66a4dae5191882e570cd2ac45fcc5b11f359695723c401fdbfcc3c227bda7170",
+      "patchedSha256": "51e058dd2238eeff9e055a8d5db14dc9b0b439a612a0b72271e7c76bdf74588b"
+    },
+    {
+      "path": "SC_272.DAT",
+      "patch": "patches/SC_272.DAT.xdelta",
+      "originalSize": 6920,
+      "patchedSize": 6660,
+      "originalSha256": "68473b90e76e05dcb2d4509cdadde50424d8ce75055570534daeab76a6ea6de9",
+      "patchedSha256": "ee9180f695a2d6db937cc65d55f2964012fadfb0450f76a8aa0d04fea07640eb"
+    },
+    {
+      "path": "SC_273.DAT",
+      "patch": "patches/SC_273.DAT.xdelta",
+      "originalSize": 2486,
+      "patchedSize": 2430,
+      "originalSha256": "8c43c969c31a690fd8436c0b603f4b56bd62627ddfd7d06e52b4d51b4af6687c",
+      "patchedSha256": "74f989ab1152b42f49b602057b1423ddac053472e89739e34c0ce21996f2ecea"
+    },
+    {
+      "path": "SC_280.DAT",
+      "patch": "patches/SC_280.DAT.xdelta",
+      "originalSize": 3326,
+      "patchedSize": 3170,
+      "originalSha256": "172bf365c4ed8e183ffedea12f1e545ac5166ec6514c9b52a95edacd9f68b419",
+      "patchedSha256": "987c4bfa50908b0667425c924eae0abff111765ee592c2926d961a31a2a78f3a"
+    },
+    {
+      "path": "SC_281.DAT",
+      "patch": "patches/SC_281.DAT.xdelta",
+      "originalSize": 460,
+      "patchedSize": 432,
+      "originalSha256": "4b87d4c791ff5bb605ccae190fda5876c5246861352001c1f473578cea992a88",
+      "patchedSha256": "ceaec8120c1b9f49394a28c53639f72bfb6333c71a586c7b01b6b8c0bf0230b3"
+    },
+    {
+      "path": "SC_282.DAT",
+      "patch": "patches/SC_282.DAT.xdelta",
+      "originalSize": 240,
+      "patchedSize": 242,
+      "originalSha256": "ad343be642f075053931cade9a06c2f236df1b46624d302b0fa1790fa9d372aa",
+      "patchedSha256": "70b8fb7ac5309d9a021f74cd8e42360300d4250e2cfb5e4de911c61933bb1995"
+    },
+    {
+      "path": "SC_283.DAT",
+      "patch": "patches/SC_283.DAT.xdelta",
+      "originalSize": 2888,
+      "patchedSize": 2800,
+      "originalSha256": "a704800d34e22ced875930c0067ef3b90e98e5934df4b498c68a762aa617abd8",
+      "patchedSha256": "a6e193278762cf9fcda87475d541b743604ea76afc8aef469f97c86ccb0b6318"
+    },
+    {
+      "path": "SC_284.DAT",
+      "patch": "patches/SC_284.DAT.xdelta",
+      "originalSize": 230,
+      "patchedSize": 230,
+      "originalSha256": "2720ceb99d765a9d4a417af3961cf6eacba634955ea20fbf6206a6f1aef4bbba",
+      "patchedSha256": "1ca1c9ef0aa1f91d512954ec9497f32522db53bbb6e6e78e0bba29afe660e77c"
+    },
+    {
+      "path": "SC_285.DAT",
+      "patch": "patches/SC_285.DAT.xdelta",
+      "originalSize": 666,
+      "patchedSize": 614,
+      "originalSha256": "4a167931c69be65e0d2f26a5989d8e3fa39ecb36e0b25662ea4795b890ca55c2",
+      "patchedSha256": "99cfb739a572285a056b775a9abb94ab12cdd8de8012937d14d22896600a9ae3"
+    },
+    {
+      "path": "SC_286.DAT",
+      "patch": "patches/SC_286.DAT.xdelta",
+      "originalSize": 142,
+      "patchedSize": 142,
+      "originalSha256": "ed0e3f869c88eafaf5372964ce2433428b15b6f8136d179bb61c9a0fdad06131",
+      "patchedSha256": "c09b1112a0baed13f9a81785bd6b5309ae861d26b1c668809cdd83deab8e8655"
+    },
+    {
+      "path": "SC_287.DAT",
+      "patch": "patches/SC_287.DAT.xdelta",
+      "originalSize": 536,
+      "patchedSize": 522,
+      "originalSha256": "decec0b0a8bbbf178841f57b40f2b46630bd5e21d9a88020f53f4de481e139a0",
+      "patchedSha256": "9dcb7b06e28069e6fa2dcb8b121df885fbb5ea745f8c5b6ed421668d43c15e7c"
+    },
+    {
+      "path": "SC_288.DAT",
+      "patch": "patches/SC_288.DAT.xdelta",
+      "originalSize": 266,
+      "patchedSize": 262,
+      "originalSha256": "6ad23877abe90eb5b8f04fff7748576104bfb0a7949b668171b674ede6770cc6",
+      "patchedSha256": "65f5c0cf6553b2aecca5c1bbaa0e7dbb36127d11a8f2898fbad134d24a17821f"
+    },
+    {
+      "path": "SC_289.DAT",
+      "patch": "patches/SC_289.DAT.xdelta",
+      "originalSize": 1688,
+      "patchedSize": 1586,
+      "originalSha256": "8294d9620376314050caf9661890028de76ebb632fc1d5e6f423ecb8c4a30d3e",
+      "patchedSha256": "3fa12432c02d52f7aa2bcf4d6de8a59deb13b437f2339b93fd5a5611603d0c16"
+    },
+    {
+      "path": "SC_290.DAT",
+      "patch": "patches/SC_290.DAT.xdelta",
+      "originalSize": 2064,
+      "patchedSize": 1986,
+      "originalSha256": "a8c4eb5b8e860536af5c2ef5f487fb82e31773741969e7897933c158e8933433",
+      "patchedSha256": "887c38f0584fef9ac743d57739bdc2c55f34baf1642a2a2a8bf009b40c480a53"
+    },
+    {
+      "path": "SC_291.DAT",
+      "patch": "patches/SC_291.DAT.xdelta",
+      "originalSize": 958,
+      "patchedSize": 902,
+      "originalSha256": "aea7717d7658519254f2b34db62a2088ca835ce60d8dbfc84ef098909bee1b0f",
+      "patchedSha256": "9b760361a64d6e309406f9f1ccb6fcd500817fd250403ec0cf4b6fa3d0bcaeb7"
+    },
+    {
+      "path": "SC_292.DAT",
+      "patch": "patches/SC_292.DAT.xdelta",
+      "originalSize": 2430,
+      "patchedSize": 2396,
+      "originalSha256": "406ae6842c78ab2b9f1a0a31872dd7793a7a458a9d01e38d2595ee925611c77f",
+      "patchedSha256": "5fc81d4c9ebe1671f312354bf8a324834d24492ca7bfd8152067ccc91744786e"
+    },
+    {
+      "path": "SC_293.DAT",
+      "patch": "patches/SC_293.DAT.xdelta",
+      "originalSize": 3080,
+      "patchedSize": 2972,
+      "originalSha256": "f6c18c90626a9f84a706c189977ff787c7e964e15555f1c4e572614bd44f5f6c",
+      "patchedSha256": "b605b15b2b60ca9b0ddab35b00c3a0f79f9920ed2ce0b52f3386dd7ca3b7af9a"
+    },
+    {
+      "path": "SC_294.DAT",
+      "patch": "patches/SC_294.DAT.xdelta",
+      "originalSize": 2614,
+      "patchedSize": 2432,
+      "originalSha256": "18e4ccda34a1b745b905eaacfff9e1f34752b6dcce09ee9a5175fba0cbc719dd",
+      "patchedSha256": "fd9e875383581484acba6bfa8b2f82db814ee529ae147da5a21295d7d12e89ee"
+    },
+    {
+      "path": "SC_295.DAT",
+      "patch": "patches/SC_295.DAT.xdelta",
+      "originalSize": 358,
+      "patchedSize": 338,
+      "originalSha256": "ced4934294d5c476201ca5731f0774653fe90f25c4aa52a5e2b2ae525dcad99d",
+      "patchedSha256": "8c6819eb56115bf5224001285db55196a4a9089cb8af99bcade4d7952fb8cff6"
+    },
+    {
+      "path": "SC_300.DAT",
+      "patch": "patches/SC_300.DAT.xdelta",
+      "originalSize": 108,
+      "patchedSize": 102,
+      "originalSha256": "8178c02c8e36ab78ccdd4b696fa1dbca307f9914069cc063b5bb33a8e116118d",
+      "patchedSha256": "966f26c6d2c79a886a551073b75f87fb1f8fd5738d49fd054404df5da4c6f13e"
+    },
+    {
+      "path": "WEPON.DAT",
+      "patch": "patches/WEPON.DAT.xdelta",
+      "originalSize": 8192,
+      "patchedSize": 8192,
+      "originalSha256": "aed11e3d26af3e1b0cb28d30559b722eaaf3bd223f5a76fb930062a01c9cc10d",
+      "patchedSha256": "8948cecbca97605a98f90078b03933f3c724951667f9fd0b27c2f5c9e209533b"
+    }
+  ],
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ]
+}

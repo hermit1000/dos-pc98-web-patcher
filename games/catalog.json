@@ -1,5 +1,23 @@
 [
   {
+    "id": "gatchaman-pc98",
+    "title": "과학닌자대 갓챠맨 - 쓰러뜨려라! 갤랙터",
+    "originalTitle": "科学忍者隊ガッチャマン ~ 倒せ! ギャラクター",
+    "englishTitle": "Kagaku Ninjatai Gatchaman - Taose! Galactor",
+    "developer": "Family Soft",
+    "platform": "PC-98",
+    "genre": "전략",
+    "year": "1994",
+    "release": "1994-09-07",
+    "version": "2026.12.24",
+    "date": "2026.12.24",
+    "status": "배포 중",
+    "palette": "blue",
+    "mark": "G",
+    "cover": "games/gatchaman-pc98/images/cover.png",
+    "data": "games/gatchaman-pc98/game.json"
+  },
+  {
     "id": "necronomicon-cd-pc98",
     "title": "네크로노미콘 (CD판)",
     "originalTitle": "ネクロノミコン",

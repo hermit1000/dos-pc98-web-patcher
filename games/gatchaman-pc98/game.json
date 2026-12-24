@@ -1,0 +1,52 @@
+{
+  "id": "gatchaman-pc98",
+  "title": "과학닌자대 갓챠맨 - 쓰러뜨려라! 갤랙터",
+  "koreanTitle": "과학닌자대 갓챠맨 - 쓰러뜨려라! 갤랙터",
+  "originalTitle": "科学忍者隊ガッチャマン ~ 倒せ! ギャラクター",
+  "englishTitle": "Kagaku Ninjatai Gatchaman - Taose! Galactor",
+  "developer": "Family Soft",
+  "platform": "PC-98",
+  "genre": "전략",
+  "year": "1994",
+  "release": "1994-09-07",
+  "version": "2026.12.24",
+  "date": "2026.12.24",
+  "original": "일본어 HD",
+  "status": "배포 중",
+  "files": 115,
+  "patchModes": ["hdi", "files"],
+  "description": "PC-98용 과학닌자대 갓챠맨 - 쓰러뜨려라! 갤랙터 한글 패치입니다.",
+  "story": "게임의 대사, 메뉴와 일부 그래픽을 한글화했습니다. 원본 HDI 내부의 게임 파일을 검증한 뒤 115개 변경 파일에 패치를 적용합니다. 원본 이미지는 보존하고 패치된 새 HDI와 PC-98 공용 ThinDungGeunMo 폰트를 ZIP으로 제공합니다.",
+  "folderGuide": "직접 파일 패치는 수정되지 않은 원본 게임 파일이 들어 있는 GACCHA 폴더를 선택하세요. HDI 패치는 원본 HDI 한 개를 선택하면 내부 파일을 검사해 새 HDI와 공용 폰트를 ZIP으로 제공합니다.",
+  "installSteps": [
+    "일본어판 원본 HDI 한 개를 선택합니다. 원본 이미지는 변경되지 않습니다.",
+    "내부 게임 파일의 크기와 SHA-256 검사가 끝나면 패치 ZIP을 만듭니다.",
+    "ZIP을 풀고 새 HDI를 에뮬레이터에 연결합니다. 함께 제공되는 ThinDungGeunMo.bmp를 에뮬레이터의 폰트 설정에서 선택하세요."
+  ],
+  "verifiedOriginals": [
+    {
+      "label": "Family Soft/Kagaku Ninjatai Gatchaman - Taose! Galactor/Kagaku Ninjatai Gatchaman - Taose! Galactor [HD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    { "src": "games/gatchaman-pc98/images/cover.png", "alt": "PC-98 과학닌자대 갓챠맨 한글 타이틀 화면", "caption": "한글 타이틀 화면" },
+    { "src": "games/gatchaman-pc98/images/screen-2.png", "alt": "PC-98 과학닌자대 갓챠맨 한글 대사 화면", "caption": "대사 화면" },
+    { "src": "games/gatchaman-pc98/images/screen-3.png", "alt": "PC-98 과학닌자대 갓챠맨 한글 전투 화면", "caption": "전투 화면" },
+    { "src": "games/gatchaman-pc98/images/screen-4.png", "alt": "PC-98 과학닌자대 갓챠맨 한글 이벤트 화면", "caption": "이벤트 화면" },
+    { "src": "games/gatchaman-pc98/images/screen-5.png", "alt": "PC-98 과학닌자대 갓챠맨 한글 스태프롤 화면", "caption": "스태프롤" }
+  ],
+  "history": [
+    { "date": "2026.12.24", "version": "초기판", "note": "과학닌자대 갓챠맨 PC-98 한글 패치 초기 업데이트" }
+  ],
+  "credits": [
+    { "role": "한글화", "name": "천수도인" }
+  ],
+  "references": [
+    { "type": "legacy-post", "url": "https://cafe.naver.com/koeimod/1027" }
+  ],
+  "palette": "blue",
+  "mark": "G",
+  "cover": "games/gatchaman-pc98/images/cover.png",
+  "package": "packages/gatchaman-pc98/manifest.json"
+}
