@@ -23,7 +23,8 @@ function gameCard(game, index) {
     <div class="card-body">
       <div class="card-kicker"><span>${escapeHtml(game.genre)}</span><span>${escapeHtml(game.status)}</span></div>
       <h3>${escapeHtml(game.title)}</h3>
-      <p>${escapeHtml(game.originalTitle)}</p>
+      <p class="card-original-title">${escapeHtml(game.originalTitle)}</p>
+      <p class="card-developer">${escapeHtml(game.developer || '')}</p>
       <div class="card-footer"><span>${escapeHtml(game.version)}</span><span>패치 페이지로 <b>↗</b></span></div>
     </div>
   </a>`;

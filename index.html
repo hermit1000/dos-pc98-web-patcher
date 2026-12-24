@@ -6,6 +6,7 @@
   <meta name="description" content="PC-98과 IBM PC를 위한 브라우저 기반 한국어 패치 아카이브">
   <title>2KOR LAB — PC-98 · IBM PC 한국어 패치</title>
   <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/refresh.css">
   <script src="src/app.js?v=20260823-1" defer></script>
 </head>
 <body data-page="catalog">
@@ -17,15 +18,16 @@
     <nav aria-label="주 메뉴">
       <a class="active" href="index.html">패치 목록</a>
       <a href="#about">이용 안내</a>
-      <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a href="#catalog-search">작품 찾아보기 ↗</a>
     </nav>
   </header>
 
   <main>
     <section class="catalog-hero">
-      <div class="eyebrow">2KOR LAB · RETRO TRANSLATION ARCHIVE</div>
-      <h1>기억 속의 명작을<br><em>우리말로 다시.</em></h1>
-      <p>2KOR LAB은 PC-98과 IBM PC 작품을 우리말로 다시 만나는 레트로 번역소입니다. 원본 파일은 서버로 전송되지 않으며, 모든 작업은 브라우저 안에서 이루어집니다.</p>
+      <div class="hero-copy">
+        <h1>기억 속의 명작을 <em>우리말로 다시.</em></h1>
+        <p>PC-98 · IBM PC 한글 패치를 찾고, 브라우저에서 바로 적용하세요.</p>
+      </div>
       <div class="hero-stats" aria-label="아카이브 통계">
         <span><strong id="game-count">0</strong>개의 패치</span>
         <span><strong>2</strong>개 플랫폼</span>
@@ -33,19 +35,11 @@
       </div>
     </section>
 
-    <section class="catalog-section" aria-labelledby="catalog-title">
-      <div class="section-heading">
-        <div>
-          <span class="section-number">01</span>
-          <h2 id="catalog-title">패치 아카이브</h2>
-        </div>
-        <p id="result-count" aria-live="polite"></p>
-      </div>
-
+    <section id="catalog-search" class="catalog-section" aria-label="패치 검색 및 목록">
       <div class="catalog-tools">
         <label class="search-box">
           <span class="sr-only">작품 검색</span>
-          <input id="search-input" type="search" placeholder="작품 제목을 검색하세요" autocomplete="off">
+          <input id="search-input" type="search" placeholder="제목, 제작사, 장르로 검색" autocomplete="off">
           <span aria-hidden="true">⌕</span>
         </label>
         <div class="catalog-actions">
@@ -74,6 +68,7 @@
         </div>
       </div>
 
+      <p id="result-count" class="catalog-result-count" aria-live="polite"></p>
       <div id="game-grid" class="game-grid"></div>
       <div id="empty-state" class="empty-state" hidden>
         <strong>일치하는 작품이 없습니다.</strong>
