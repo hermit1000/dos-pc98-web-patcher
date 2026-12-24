@@ -33,6 +33,12 @@ function initializeCatalog() {
   const grid = document.querySelector('#game-grid');
   const search = document.querySelector('#search-input');
   const sortSelect = document.querySelector('#sort-select');
+  const genreFilter = document.querySelector('#genre-filter');
+  const developerFilter = document.querySelector('#developer-filter');
+  for (const [select, field] of [[genreFilter, 'genre'], [developerFilter, 'developer']]) {
+    const values = [...new Set(games.map(game => game[field]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ko'));
+    for (const value of values) select.add(new Option(value, value));
+  }
   const filters = [...document.querySelectorAll('.filter-button')];
   const empty = document.querySelector('#empty-state');
   const resultCount = document.querySelector('#result-count');
@@ -45,7 +51,9 @@ function initializeCatalog() {
     const visible = games.filter((game) => {
       const matchesPlatform = platform === 'all' || game.platform === platform;
       const haystack = `${game.title} ${game.originalTitle} ${game.englishTitle || ''} ${game.developer || ''} ${game.genre}`.toLocaleLowerCase('ko');
-      return matchesPlatform && haystack.includes(query);
+      const matchesGenre = !genreFilter.value || game.genre === genreFilter.value;
+      const matchesDeveloper = !developerFilter.value || game.developer === developerFilter.value;
+      return matchesPlatform && matchesGenre && matchesDeveloper && haystack.includes(query);
     });
     const sorters = {
       released: (a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, 'ko'),
@@ -61,6 +69,8 @@ function initializeCatalog() {
 
   search.addEventListener('input', render);
   sortSelect.addEventListener('change', render);
+  genreFilter.addEventListener('change', render);
+  developerFilter.addEventListener('change', render);
   filters.forEach((button) => button.addEventListener('click', () => {
     platform = button.dataset.platform;
     filters.forEach((item) => item.classList.toggle('active', item === button));
