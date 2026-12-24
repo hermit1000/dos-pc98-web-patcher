@@ -388,7 +388,9 @@ async function initializeDetail() {
     let hdi = null;
     if (installMode) {
       setResult('설치 원본 검사', game.title, '디스크를 확인하고 HDI 사본에 게임 파일을 설치하고 있습니다.');
-      hdi = await window.ImageInstall.prepare([...fileList], installRecipe, sha256);
+      hdi = installRecipe.type === 'fd-cd'
+        ? await window.CdInstall.prepare([...fileList], installRecipe, sha256)
+        : await window.ImageInstall.prepare([...fileList], installRecipe, sha256);
       if (currentSelection !== selectionId) return;
       const image = hdi.image;
       fileList = image.files.map(entry => ({ name: entry.name, size: entry.size, webkitRelativePath: `HDI/${entry.path}`, hdiEntry: entry, arrayBuffer: async () => image.read(entry).buffer }));
@@ -610,8 +612,8 @@ async function initializeDetail() {
           zipEntries.push({name:item.target.path,data:bytes});
         }
       }
-      const placementGuide = outputHdi ? 'ZIP의 새 HDI를 에뮬레이터에서 여세요. 원본 HDI는 보존되어 있습니다.' : manifest.outputGuide || game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
-      const versionGuide = manifest.outputKind === 'fd' ? 'KPATCH.TXT는 ZIP의 패치 버전 안내입니다. HDM 내부에 따로 넣을 필요는 없습니다.' : outputHdi ? `KPATCH.TXT는 HDI 내부의 패치 대상 폴더에 기록되어 있습니다.${installRecipe ? ` DOS에서 A:\\${installRecipe.launcher || 'DUEL.BAT'}를 실행할 수도 있습니다.` : ''}` : '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
+      const placementGuide = selectedHdi?.finish ? '새 FD로 부팅하고 새 HDI와 원본 음원 CD를 함께 연결하세요. 원본 이미지는 보존되어 있습니다.' : outputHdi ? 'ZIP의 새 HDI를 에뮬레이터에서 여세요. 원본 HDI는 보존되어 있습니다.' : manifest.outputGuide || game.outputGuide || 'ZIP 안의 게임 파일을 원본 게임 폴더에 덮어쓰기 전에 반드시 백업해 주세요.';
+      const versionGuide = selectedHdi?.finish ? 'KPATCH.TXT는 새 HDI의 최상위에 기록되어 있습니다. 새 FD로 부팅하고 HDI는 C:로 연결하세요. CD는 기존 음원 CD를 그대로 사용하세요.' : manifest.outputKind === 'fd' ? 'KPATCH.TXT는 ZIP의 패치 버전 안내입니다. HDM 내부에 따로 넣을 필요는 없습니다.' : outputHdi ? `KPATCH.TXT는 HDI 내부의 패치 대상 폴더에 기록되어 있습니다.${installRecipe ? ` DOS에서 A:\\${installRecipe.launcher || 'DUEL.BAT'}를 실행할 수도 있습니다.` : ''}` : '버전 확인용 KPATCH.TXT를 게임 폴더에 함께 복사해 주세요. 디스크 이미지를 사용하는 경우 이미지 안에도 넣어 주세요.';
       const versionRecord = new TextEncoder().encode(`게임: ${game.title}\r\n한글 패치 버전: ${manifest.patchVersion}\r\n`);
       if (outputHdi) {
         if (game.hdiStartup) window.ImageInstall.redirectCdStartup(outputHdi, game.hdiStartup);
@@ -626,7 +628,8 @@ async function initializeDetail() {
           const entry = verified.files.find(e => e.p === item.file.hdiEntry.p);
           if (!entry || await sha256(verified.read(entry)) !== item.target.patchedSha256) throw Error('최종 HDI 검증 실패');
         }
-        zipEntries.push({ name: `${selectedHdi.name.replace(/\.hdi$/i, '')}-korean-${String(manifest.patchVersion).replace(/[^a-zA-Z0-9._-]/g,'_')}.hdi`, data: outputHdi.bytes });
+        if (selectedHdi.finish) zipEntries.push(...await selectedHdi.finish(outputHdi));
+        else zipEntries.push({ name: `${selectedHdi.name.replace(/\.hdi$/i, '')}-korean-${String(manifest.patchVersion).replace(/[^a-zA-Z0-9._-]/g,'_')}.hdi`, data: outputHdi.bytes });
       }
       zipEntries.push({ name: 'KPATCH.TXT', data: versionRecord });
       const guide = new TextEncoder().encode(`${game.title} 한국어 패치 ${manifest.patchVersion}\r\n\r\n[상업적 이용 금지]\r\n본 한글 패치와 이를 적용한 결과물을 판매, 유료 배포하거나 영리 목적으로 이용하지 마십시오.\r\n이를 위반하여 발생하는 법적·금전적 책임은 이용자 본인에게 있습니다.\r\n\r\n${placementGuide}\r\n${versionGuide}${fontGuide ? `\r\n${fontGuide}` : ''}\r\n`);

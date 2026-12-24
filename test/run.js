@@ -6,6 +6,7 @@ const { createZip, crc32 } = require('../src/zip');
 const { matchMissingTargetsByHash, findCompleteSourceRoot, findOriginalVariant, matchesSourceSize } = require('../src/file-match');
 require('./folder-selection');
 require('./hdi');
+require('./cd-iso');
 const variantTarget = { originalSize: 3, originalSha256: 'base', sourceVariants: [{originalSize:4, originalSha256:'alternate', patch:'alternate.xdelta'}] };
 assert.equal(findOriginalVariant(variantTarget,'base'),variantTarget);
 assert.equal(findOriginalVariant(variantTarget,'alternate').patch,'alternate.xdelta');

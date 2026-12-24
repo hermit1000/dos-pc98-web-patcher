@@ -1,0 +1,856 @@
+{
+  "type": "fd-cd",
+  "title": "FD + CD → FD + HDI 설치 패치",
+  "description": "원본 CD 부팅 FD(HDM/FDI)와 CD 이미지(IMG/BIN/ISO)가 담긴 폴더를 선택하세요. 게임 파일을 약 40MB HDI에 설치하고 한글 패치를 적용합니다. 새 FD·HDI와 전용 폰트를 ZIP으로 제공합니다. 실행 시 새 FD로 부팅하고 HDI가 C:가 되도록 연결한 뒤 기존 CD도 연결하세요. CCD·SUB는 그대로 보관하세요.",
+  "outputName": "ballade-cd",
+  "outputFd": "Ballade-cd-KOR-FD.hdm",
+  "outputHd": "ballade-cd-KOR-HD.hdi",
+  "inputTypes": [
+    "hdm",
+    "fdi",
+    "img",
+    "bin",
+    "iso"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "fdBootSha256": "c548e9521df3d3124d46e551361ca8bdda830dc9a01a28e3f4b2fde85f3f8d78",
+  "fdFiles": [
+    {
+      "path": "SAVE9821.026",
+      "size": 2048,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad",
+      "attributes": 35
+    },
+    {
+      "path": "CONFIG.SYS",
+      "size": 359,
+      "sha256": "21a0141d0207903cdf88d15d1ac0262cba84dcfa1a6836bb3b73a600b0264bb9",
+      "attributes": 32
+    },
+    {
+      "path": "AUTOEXEC.BAT",
+      "size": 64,
+      "sha256": "85003a6827e481c15cceac8d47a784b0fb0c900c1879cf41ea57e917e59b3cd8",
+      "attributes": 32
+    },
+    {
+      "path": "SHELL21.COM",
+      "size": 1737,
+      "sha256": "6b50eb8e571fb9a78c9accc3c24140d4056dc8673f9ba6e6e6d019d9720afb11",
+      "attributes": 32
+    },
+    {
+      "path": "SHELL21.CNF",
+      "size": 149,
+      "sha256": "155ca72c2e4100ba685f0c8360e28a335aec3e1097b752d3e8b9e4cef24e8b12",
+      "attributes": 32
+    },
+    {
+      "path": "ABIOS21.OVL",
+      "size": 26512,
+      "sha256": "9884112a682d2cd8fd5cc32026a74774f85ef87a046378fc72660d4fb8f04503",
+      "attributes": 32
+    },
+    {
+      "path": "ADV21.OVL",
+      "size": 6992,
+      "sha256": "eddb5e8b421faf3630d003df53bd3123d91146640f4fd3574f35e76d74208c15",
+      "attributes": 32
+    },
+    {
+      "path": "LOGOMAIN.OVL",
+      "size": 35248,
+      "sha256": "1092ca375eedb21c3030d70c0c780cfeacc35f77975632d113e11616134dade1",
+      "attributes": 32
+    },
+    {
+      "path": "INST98.EXE",
+      "size": 5782,
+      "sha256": "9266fc842ec258d826ef2f9a666e9d7ca229dd259a79bf8e3878b2ce095ef305",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/EXREG.DAT",
+      "size": 2048,
+      "sha256": "fb9e1d5b809ee8d998d779a4741ad451bb20e79def1dc78b3bd7358f7f4f7a1b",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG0",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG1",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG2",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG3",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG4",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG5",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG6",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "MARIA21/FLAG7",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "IO.SYS",
+      "size": 65536,
+      "sha256": "4e74b1cd05d2c409c3ebdf46b1d80b6209c5a58fdf52b1f4fa4c3d7867fb6cc4",
+      "attributes": 39
+    },
+    {
+      "path": "MSDOS.SYS",
+      "size": 39644,
+      "sha256": "89fe84213c38285a638328c1a6465261db6d43c9ef5d8eae1970a4e2ecc596db",
+      "attributes": 39
+    },
+    {
+      "path": "COMMAND.COM",
+      "size": 54988,
+      "sha256": "fb2ccff4ad1531b72657a237a3717ac35d4095e0d2bc566ac6724bd34d58a340",
+      "attributes": 32
+    },
+    {
+      "path": "MSCDEX.EXE",
+      "size": 25862,
+      "sha256": "cd3266e793795975dfa37058db97010b1ca88bd2371c34da7ab3cf5f9e1e2927",
+      "attributes": 33
+    },
+    {
+      "path": "NECCD.SYS",
+      "size": 17616,
+      "sha256": "42be4477cde60d53e6d210769d8310f1acf17348e0ee062c70006b14e3dcc3c4",
+      "attributes": 32
+    },
+    {
+      "path": "EMM386.EXE",
+      "size": 108638,
+      "sha256": "08cd8edc9ce1a2cd29c74287e5caf800a40481e22e971382919ed934d2e59d51",
+      "attributes": 33
+    },
+    {
+      "path": "HIMEM.SYS",
+      "size": 30615,
+      "sha256": "616da9db7f444a676ebbabda99c731109f689b1bdc91bb07d0343530a8c5747c",
+      "attributes": 33
+    }
+  ],
+  "cdFiles": [
+    {
+      "path": "MARIA21/MARIA.000",
+      "size": 11772,
+      "sha256": "86c82a09897a2dd1c47a21c188e363ec31648c1f9e427c4838b3e250157be5a0"
+    },
+    {
+      "path": "MARIA21/MARIA.001",
+      "size": 273743,
+      "sha256": "2b5d4ee9d373417f60c4cf2bd9a65681ad44ea32e3469821478ff751e84114b4"
+    },
+    {
+      "path": "MARIA21/MARIA.002",
+      "size": 438969,
+      "sha256": "190a39a57f5434a18a56fca53e3447b711f1ede6a0001e0b6dda4e49818f4916"
+    },
+    {
+      "path": "MARIA21/MARIA.003",
+      "size": 365395,
+      "sha256": "29df027b2e878cf87c766b8485f5504e779a69276e6cb6e41a0dcef36d94ab3f"
+    },
+    {
+      "path": "MARIA21/MARIA.004",
+      "size": 477189,
+      "sha256": "c3aa5492454985361d912d170727baa5739822d5614fe7b05551abfa3fdc0182"
+    },
+    {
+      "path": "MARIA21/MARIA.005",
+      "size": 361694,
+      "sha256": "6636bda3b7c7f4f3e23541b487ca932fac0c6f4490c1c86ac5fce62f7f01f758"
+    },
+    {
+      "path": "MARIA21/MARIA.006",
+      "size": 640975,
+      "sha256": "99ee2756e7db7c4868df750eca81f0008301a026223458c8d2be60140245c1db"
+    },
+    {
+      "path": "MARIA21/MARIA.007",
+      "size": 122735,
+      "sha256": "dc0a8f28cf7b0ea5640ef8d70002d993dab3dc36eb014a813f8eea4fa5f20f58"
+    },
+    {
+      "path": "MARIA21/MARIA.008",
+      "size": 587352,
+      "sha256": "216c7d2933b59529216b39e599eb53e57db26492a99b35a22d99b5b14dbb28d7"
+    },
+    {
+      "path": "MARIA21/MARIA.009",
+      "size": 183715,
+      "sha256": "050ef1290e142374762488fe79f4cf149d995cd52c26ce56fd4b6a6784f2db39"
+    },
+    {
+      "path": "MARIA21/MARIA.010",
+      "size": 427559,
+      "sha256": "8afde30ed7b49d8aad736a805a686c0d4fc4cf5771723075b053f49893f62c85"
+    },
+    {
+      "path": "MARIA21/MARIA.011",
+      "size": 568457,
+      "sha256": "577c34aecefd4506d794e6008a93f4ac91c306d1bd8865f4b2c5f44be93d0f94"
+    },
+    {
+      "path": "MARIA21/MARIA.012",
+      "size": 596048,
+      "sha256": "3cb3a64cbf1f5bdf52e88f2983d352f9853e14105bfbaf84cafdeb90470a1495"
+    },
+    {
+      "path": "MARIA21/MARIA.013",
+      "size": 316641,
+      "sha256": "c9d6b374c7e63106309dc857817ef060fa09ab500ac21d3881f76b9f9a90877a"
+    },
+    {
+      "path": "MARIA21/MARIA.014",
+      "size": 636222,
+      "sha256": "9b7d3f0284995ceeef819d74a531ba9451aa7bf18195d73dd8a960f64401dc79"
+    },
+    {
+      "path": "MARIA21/MARIA.015",
+      "size": 385946,
+      "sha256": "0d4883f77ea75c6650b838f84b858d985653ee0bc53aa69beb94c51eb45268d3"
+    },
+    {
+      "path": "MARIA21/MARIA.016",
+      "size": 391545,
+      "sha256": "69629f4ea2e0a025eeac46f618b37be08206da09f33af8264a425bb871af2868"
+    },
+    {
+      "path": "MARIA21/MARIA.017",
+      "size": 504706,
+      "sha256": "4250138232d34610caa30964e4966afe5913516bb7605beb5eab596464214f28"
+    },
+    {
+      "path": "MARIA21/MARIA.018",
+      "size": 150586,
+      "sha256": "806231812d9e066c1e5787cc329c4042810ea11d39d5e63220ef19cdd2270811"
+    },
+    {
+      "path": "MARIA21/MARIA.019",
+      "size": 462363,
+      "sha256": "22a15aec6103148fe67f38d7cda5d802a904ad44eca2d1518b2a0162c426ea78"
+    },
+    {
+      "path": "MARIA21/MARIA.020",
+      "size": 640652,
+      "sha256": "1622968039fc05642d9032572d386c33390f3b14473f4c54b1ac6f7fafa1a9f0"
+    },
+    {
+      "path": "MARIA21/MARIA.021",
+      "size": 335054,
+      "sha256": "e315946d617f6ec0892a0b98688b3082ca30da99cbf7d3814764c70d69a5e4b9"
+    },
+    {
+      "path": "MARIA21/MARIA.022",
+      "size": 639310,
+      "sha256": "db9e57fe330d6889c08b070e2aca6797a3f35dcea2cfe0455f91fefa10bd34ef"
+    },
+    {
+      "path": "MARIA21/MARIA.023",
+      "size": 354321,
+      "sha256": "e48a1aa6a382de25e2f6abb6f29494fe11dfc9da89586cf42dbfc546895126b7"
+    },
+    {
+      "path": "MARIA21/MARIA.024",
+      "size": 309822,
+      "sha256": "d7c8d7754618858d04535c2c83673fd28d3916a81ad2e894c13dc63196001f92"
+    },
+    {
+      "path": "MARIA21/MARIA.025",
+      "size": 201719,
+      "sha256": "e88204978d928ec0f7ea510e811b92a566f42fb36d4aae879825c9d3204631e2"
+    },
+    {
+      "path": "MARIA21/MARIA.026",
+      "size": 284551,
+      "sha256": "79f28e8334dc6f9e9ba4bb0ce7d1d1803215b206fe5de7d4b0439cef8275945c"
+    },
+    {
+      "path": "MARIA21/MARIA.027",
+      "size": 143006,
+      "sha256": "360827e1e69a085e65f20c28c9da61f31eb0f6aa4d27e66c18e2d54ebe6d201d"
+    },
+    {
+      "path": "MARIA21/MARIA.028",
+      "size": 221993,
+      "sha256": "7283b31d210ed3c000aad089f87755df40fea8f0c865306ca7208c8d4804b95f"
+    },
+    {
+      "path": "MARIA21/MARIA.029",
+      "size": 589882,
+      "sha256": "7d56c7d153c3d3a3a317b6a8bf88f6514f33d05179110f839d84e710b826f3b7"
+    },
+    {
+      "path": "MARIA21/MARIA.030",
+      "size": 629328,
+      "sha256": "04e0117f450a3c1ec7942fd524f53f6c9665cb2cf3efbeaa37d1bc2d7988d050"
+    },
+    {
+      "path": "MARIA21/MARIA.031",
+      "size": 425460,
+      "sha256": "8437e7147499ac55e26f7fa21993ad9459c663e242f12568b39d2e77de122d46"
+    },
+    {
+      "path": "MARIA21/MARIA.032",
+      "size": 315192,
+      "sha256": "68fa22fa65ab863eaac210ad8d96e2982ab73588a9c7773f40fdd3c65d97a782"
+    },
+    {
+      "path": "MARIA21/MARIA.033",
+      "size": 298833,
+      "sha256": "2efad334360e01f28785565aa7a2f4cc7636a61f8f9992c3967d114ddfae89e3"
+    },
+    {
+      "path": "MARIA21/MARIA.034",
+      "size": 595573,
+      "sha256": "04be07b34beb530a52938e2986e2d63eb4fdaf22d86b96cc68fe0a4bb467969c"
+    },
+    {
+      "path": "MARIA21/MARIA.035",
+      "size": 388586,
+      "sha256": "b471211e69706841b0d19fa5017c1203a1d35ea7766347b1f601a2568cd7b530"
+    },
+    {
+      "path": "MARIA21/MARIA.036",
+      "size": 610500,
+      "sha256": "042590fea58d558c69607058aaf154839200647b1b449962b0c57b9d4db02e42"
+    },
+    {
+      "path": "MARIA21/MARIA.037",
+      "size": 340749,
+      "sha256": "45d42f043cf9ef8ec23d7796bdc96b4d11f9612f3ed49a8c44d24b3de40a3fdb"
+    },
+    {
+      "path": "MARIA21/MARIA.038",
+      "size": 384900,
+      "sha256": "14de565214c0bb2548bbc4c569f5a7ae93cbcd1f18b26342e7bc5a4c97bde7c0"
+    },
+    {
+      "path": "MARIA21/MARIA.039",
+      "size": 551999,
+      "sha256": "8ac3e0c72ab3b646fff4280f27bf16c6fed70f67f1629bedae43079347e84974"
+    },
+    {
+      "path": "MARIA21/MARIA.040",
+      "size": 642652,
+      "sha256": "db95b21d233bf3c49a0eb3d82bd14752fa05f2e5d809989b4e490aee4b8179d0"
+    },
+    {
+      "path": "MARIA21/MARIA.041",
+      "size": 371274,
+      "sha256": "5e0c178d48ecf050031fb3537389da1b681ce94a1681b9dc7fa20eb7a2f3951f"
+    },
+    {
+      "path": "MARIA21/MARIA.042",
+      "size": 291729,
+      "sha256": "7745d8442f41930765477a2bf8476446d3217ef1505627f4ca458b4897fce0bb"
+    },
+    {
+      "path": "MARIA21/MARIA.043",
+      "size": 546527,
+      "sha256": "8d1076518c61cc64858f2bb07fe2c905abe6e9f08282f56c53f296e84202541b"
+    },
+    {
+      "path": "MARIA21/MARIA.044",
+      "size": 480845,
+      "sha256": "c843924a19861f7215f3e00c63deacab309d0106fb50f6376682ecad26db5aad"
+    },
+    {
+      "path": "MARIA21/MARIA.045",
+      "size": 632954,
+      "sha256": "5f63e8bfd9ce3dae991f81fb3b961c3d07371ed1fa036deb904c6b82441dfd31"
+    },
+    {
+      "path": "MARIA21/MARIA.INI",
+      "size": 208,
+      "sha256": "a766280d87e2a297f59da8e26a96ec07f0bad044f1df732e26f5c79b48e544aa"
+    },
+    {
+      "path": "MARIA21.TXT",
+      "size": 1024,
+      "sha256": "092b1b8311078c81c5fce07b0506dcf16713b5a3067102da5e0a176cd6707b63"
+    }
+  ],
+  "fdOverrides": [
+    {
+      "path": "AUTOEXEC.BAT",
+      "hex": "404543484f204f46460d0a50524f4d505420245024470d0a4d5343444558202f443a43445f313031202f4c3a510d0a484f535444525620430d0a4543484f204f4e0d0a5348454c4c32311a"
+    },
+    {
+      "path": "MARIA21/EXREG.DAT",
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080039103b803b903ba03bb03bc03bd03be03df03e003e103e203e303e403e503e603e703e803e903ea03eb03ec03ed03ee03ef03f003f103f203f303f403f503f603f703f803f903fa03fb03fc03fd03fe03ff0300040104020403040404050406040704080409040a040b040c040d040e040f0410041104120413041404150493c28d96814088a68b55814090f893620093c28d96814088a68b55814090f89362814081408140202032362f31302f33312031393a31330000000000000093c28d96814088a68b55814090f89362814081408140202032362f31302f33310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004144562d4558542e"
+    },
+    {
+      "path": "MARIA21/FLAG1",
+      "hex": "03007023000000000000040000000000000000000000000000ff7ff0ff1e00fcfd0f00fffff3000000000000000000000000000000000000000000000000f0ffff1ffcffdf000100000000000000000000000000000000f0810f3f1c30c001071c000007c10700000000000000000000000000000000000000000000000f0420ff0008060204102d1f0400000c00030000000009050511010300623a5c6d65735c3531325f31372e6d6573000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005ff"
+    }
+  ],
+  "fdAssets": [
+    {
+      "path": "HOSTDRV.COM",
+      "size": 1031,
+      "sha256": "acafaa74c7e35c0a3517566aefc22c78250149633d8175503fe766ff7a91ef43",
+      "source": "packages/ballade-for-maria-cd-pc98/install/HOSTDRV.COM"
+    }
+  ],
+  "hdPaths": [
+    "MARIA21/MARIA.008",
+    "MARIA21/MARIA.009",
+    "MARIA21/MARIA.010",
+    "MARIA21/MARIA.011",
+    "MARIA21/MARIA.012",
+    "MARIA21/MARIA.013",
+    "MARIA21/MARIA.014",
+    "MARIA21/MARIA.015",
+    "MARIA21/MARIA.016",
+    "MARIA21/MARIA.017",
+    "MARIA21/MARIA.018",
+    "MARIA21/MARIA.019",
+    "MARIA21/MARIA.020",
+    "MARIA21/MARIA.021",
+    "MARIA21/MARIA.022",
+    "MARIA21/MARIA.023",
+    "MARIA21/MARIA.024",
+    "MARIA21/MARIA.025",
+    "MARIA21/MARIA.026",
+    "MARIA21/MARIA.027",
+    "MARIA21/MARIA.028",
+    "MARIA21/MARIA.029",
+    "MARIA21/MARIA.030",
+    "MARIA21/MARIA.031",
+    "MARIA21/MARIA.032",
+    "MARIA21/MARIA.033",
+    "MARIA21/MARIA.034",
+    "MARIA21/MARIA.035",
+    "MARIA21/MARIA.036",
+    "MARIA21/MARIA.037",
+    "MARIA21/MARIA.038",
+    "MARIA21/MARIA.039",
+    "MARIA21/MARIA.040",
+    "MARIA21/MARIA.041",
+    "MARIA21/MARIA.042",
+    "MARIA21/MARIA.043",
+    "MARIA21/MARIA.044",
+    "MARIA21/MARIA.045",
+    "MARIA21/MARIA.INI",
+    "MARIA21/MARIA.000",
+    "MARIA21/MARIA.001",
+    "MARIA21/MARIA.002",
+    "MARIA21/MARIA.003",
+    "MARIA21/MARIA.004",
+    "MARIA21/MARIA.005",
+    "MARIA21/MARIA.006",
+    "MARIA21/MARIA.007"
+  ],
+  "hdCopies": [],
+  "expectedFd": [
+    {
+      "path": "SAVE9821.026",
+      "size": 2048,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+    },
+    {
+      "path": "CONFIG.SYS",
+      "size": 359,
+      "sha256": "21a0141d0207903cdf88d15d1ac0262cba84dcfa1a6836bb3b73a600b0264bb9"
+    },
+    {
+      "path": "AUTOEXEC.BAT",
+      "size": 75,
+      "sha256": "11cfc71e0cee4546d167b8107c49b215f14bddb809aad6b31fc9a682067963ea"
+    },
+    {
+      "path": "SHELL21.COM",
+      "size": 1737,
+      "sha256": "6b50eb8e571fb9a78c9accc3c24140d4056dc8673f9ba6e6e6d019d9720afb11"
+    },
+    {
+      "path": "SHELL21.CNF",
+      "size": 171,
+      "sha256": "ca9a3033ad8c3bd97ca6120331b5da28c32ab2253d16f5211aca8f200881cb0a"
+    },
+    {
+      "path": "ABIOS21.OVL",
+      "size": 26512,
+      "sha256": "9884112a682d2cd8fd5cc32026a74774f85ef87a046378fc72660d4fb8f04503"
+    },
+    {
+      "path": "ADV21.OVL",
+      "size": 6992,
+      "sha256": "eddb5e8b421faf3630d003df53bd3123d91146640f4fd3574f35e76d74208c15"
+    },
+    {
+      "path": "LOGOMAIN.OVL",
+      "size": 35248,
+      "sha256": "1092ca375eedb21c3030d70c0c780cfeacc35f77975632d113e11616134dade1"
+    },
+    {
+      "path": "INST98.EXE",
+      "size": 5782,
+      "sha256": "9266fc842ec258d826ef2f9a666e9d7ca229dd259a79bf8e3878b2ce095ef305"
+    },
+    {
+      "path": "MARIA21/EXREG.DAT",
+      "size": 2048,
+      "sha256": "f5ff31e2d89b79e29d792f70b0b495fc726feeb7894d7fc1194be41466635c8d"
+    },
+    {
+      "path": "MARIA21/FLAG0",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "MARIA21/FLAG1",
+      "size": 256,
+      "sha256": "d4558d06391c47d23d33c9433e3d1d9e0b436daaeb23f35d1543a36001139797"
+    },
+    {
+      "path": "MARIA21/FLAG2",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "MARIA21/FLAG3",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "MARIA21/FLAG4",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "MARIA21/FLAG5",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "MARIA21/FLAG6",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "MARIA21/FLAG7",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "IO.SYS",
+      "size": 65536,
+      "sha256": "4e74b1cd05d2c409c3ebdf46b1d80b6209c5a58fdf52b1f4fa4c3d7867fb6cc4"
+    },
+    {
+      "path": "MSDOS.SYS",
+      "size": 39644,
+      "sha256": "89fe84213c38285a638328c1a6465261db6d43c9ef5d8eae1970a4e2ecc596db"
+    },
+    {
+      "path": "COMMAND.COM",
+      "size": 54988,
+      "sha256": "fb2ccff4ad1531b72657a237a3717ac35d4095e0d2bc566ac6724bd34d58a340"
+    },
+    {
+      "path": "MSCDEX.EXE",
+      "size": 25862,
+      "sha256": "cd3266e793795975dfa37058db97010b1ca88bd2371c34da7ab3cf5f9e1e2927"
+    },
+    {
+      "path": "NECCD.SYS",
+      "size": 17616,
+      "sha256": "42be4477cde60d53e6d210769d8310f1acf17348e0ee062c70006b14e3dcc3c4"
+    },
+    {
+      "path": "EMM386.EXE",
+      "size": 108638,
+      "sha256": "08cd8edc9ce1a2cd29c74287e5caf800a40481e22e971382919ed934d2e59d51"
+    },
+    {
+      "path": "HIMEM.SYS",
+      "size": 30615,
+      "sha256": "616da9db7f444a676ebbabda99c731109f689b1bdc91bb07d0343530a8c5747c"
+    },
+    {
+      "path": "HOSTDRV.COM",
+      "size": 1031,
+      "sha256": "acafaa74c7e35c0a3517566aefc22c78250149633d8175503fe766ff7a91ef43"
+    }
+  ],
+  "expectedHd": [
+    {
+      "path": "MARIA21/MARIA.008",
+      "size": 581652,
+      "sha256": "b85d8a71e34ec834391f9e87adf7bf1fb32f75250104dbbc8f8f4980d0717c57"
+    },
+    {
+      "path": "MARIA21/MARIA.009",
+      "size": 183042,
+      "sha256": "fe2cf0a2476e979769b6e5fbc57e2ed0f290e9f948ce99bda9830257f86cb005"
+    },
+    {
+      "path": "MARIA21/MARIA.010",
+      "size": 427367,
+      "sha256": "2e0c2cfbb07bd5ec1c550681ccf8302ff6d4a10bbdec3669bb28bb43a0f883e1"
+    },
+    {
+      "path": "MARIA21/MARIA.011",
+      "size": 563484,
+      "sha256": "d94d5d717bccdff272d1f2a135e7e9e67cd42e724e0bfe062af78beb63f102ec"
+    },
+    {
+      "path": "MARIA21/MARIA.012",
+      "size": 590264,
+      "sha256": "ae12ca39ece9bfeefe08b30baaf5282a9ae3d35166cdfbe98a2f572b64cac951"
+    },
+    {
+      "path": "MARIA21/MARIA.013",
+      "size": 312689,
+      "sha256": "d5d2444d2ac9528683cad7f65d9b9fef39184ba1597113e1cd964bd4390fce91"
+    },
+    {
+      "path": "MARIA21/MARIA.014",
+      "size": 626292,
+      "sha256": "b2a6bea231e5482ac879b1b58a20fada726942f8d5f462e91a74d7b4c6014acf"
+    },
+    {
+      "path": "MARIA21/MARIA.015",
+      "size": 381922,
+      "sha256": "195651fa1972d0408a1ff6188ecafb72e7f76323c3eae3b222a74ca323f5ebf5"
+    },
+    {
+      "path": "MARIA21/MARIA.016",
+      "size": 388416,
+      "sha256": "51911f41ec6acb68699ecb1797526b25ef892c779c15ebb34fc0889dc6282602"
+    },
+    {
+      "path": "MARIA21/MARIA.017",
+      "size": 502156,
+      "sha256": "d4341a23bdb1310ad4199146ecbb421362da75ee943c704bbe75d750f13e394e"
+    },
+    {
+      "path": "MARIA21/MARIA.018",
+      "size": 150410,
+      "sha256": "292dfb749b14e7c5fa093340659f49e88668ce0ee47b58b36f1f8690d3dcfd91"
+    },
+    {
+      "path": "MARIA21/MARIA.019",
+      "size": 458602,
+      "sha256": "68d0cd3d8f5ab8c6d4c4a39f0def28f79b47dd89b8adfa7d8c40f8c690047b5a"
+    },
+    {
+      "path": "MARIA21/MARIA.020",
+      "size": 634357,
+      "sha256": "973ed19ed716aa79af5ccbd7278694bacccca7e383acc85d5a9a159b17f25133"
+    },
+    {
+      "path": "MARIA21/MARIA.021",
+      "size": 331302,
+      "sha256": "ea3f710a42dea9abba70f6a307c74a166b3fa97d3d1707cae94a57375c1aaeba"
+    },
+    {
+      "path": "MARIA21/MARIA.022",
+      "size": 632285,
+      "sha256": "b7e75fd109582dccc606d633e419b1b44138f3ca12118658da683a83a9f543a6"
+    },
+    {
+      "path": "MARIA21/MARIA.023",
+      "size": 350761,
+      "sha256": "58f6980f4f0aba2b574879a6fac1e94c152e8c799bcecfd762b06cad0475d6c3"
+    },
+    {
+      "path": "MARIA21/MARIA.024",
+      "size": 306082,
+      "sha256": "b37accf339bfc572c6ebc9a3c9056fcfe35cddbbfa64d2a84404dd56f818147b"
+    },
+    {
+      "path": "MARIA21/MARIA.025",
+      "size": 201476,
+      "sha256": "5550b75bf07d4d4ac33dd095a50a0921d23b296959bfd85f7db266d05cf0b1c7"
+    },
+    {
+      "path": "MARIA21/MARIA.026",
+      "size": 283434,
+      "sha256": "cc4bf95c12612f149e4b712c73458e6c260a21d1910c9c56de607549ef8a48f1"
+    },
+    {
+      "path": "MARIA21/MARIA.027",
+      "size": 142922,
+      "sha256": "244bbb978df70d9d9653d3089ea43503e727b738a7d8ba2442a9710405444e35"
+    },
+    {
+      "path": "MARIA21/MARIA.028",
+      "size": 221999,
+      "sha256": "582b390253293861a44dd71d5ab65b02589524949d2c92598538c4f54051b6a5"
+    },
+    {
+      "path": "MARIA21/MARIA.029",
+      "size": 584550,
+      "sha256": "2d3fe44c907a04f44ffeb05b424e85b8ab7d7eea7097215592f73daa3fd8ee85"
+    },
+    {
+      "path": "MARIA21/MARIA.030",
+      "size": 623482,
+      "sha256": "933f436884eb46d9d5ac1247ffb636c5faa45fe13bee187e388b4cb73923ee3e"
+    },
+    {
+      "path": "MARIA21/MARIA.031",
+      "size": 421539,
+      "sha256": "6c07c79c5dc6299561f991bd1bf9070476cb56d1cdd04f3dff5db2b2419d0985"
+    },
+    {
+      "path": "MARIA21/MARIA.032",
+      "size": 311280,
+      "sha256": "48a118426f68479433ae6f35d138141d835aa1792ad4cf23e0a84d790457958c"
+    },
+    {
+      "path": "MARIA21/MARIA.033",
+      "size": 295198,
+      "sha256": "7c99c74759d222279d8b24a15e6a52f502ef7be3fd92794b9f972ecc16639bda"
+    },
+    {
+      "path": "MARIA21/MARIA.034",
+      "size": 588690,
+      "sha256": "439adee6d53f40cf329e77268abd6f5ac07458824b927d2d182efcb1454aae84"
+    },
+    {
+      "path": "MARIA21/MARIA.035",
+      "size": 384866,
+      "sha256": "1ffc8de30c23060d816aac08bf8a1b7500a09b62f3013da07a3b86d7ca72396c"
+    },
+    {
+      "path": "MARIA21/MARIA.036",
+      "size": 607656,
+      "sha256": "84996a2bf0694c98944489fd5059ea7cf46165771cbeb4101deb09bd338f59c6"
+    },
+    {
+      "path": "MARIA21/MARIA.037",
+      "size": 340493,
+      "sha256": "f80364ebd51201eeb113ad0e7854a206ad4de7d0cb253c941092491d92d58ee8"
+    },
+    {
+      "path": "MARIA21/MARIA.038",
+      "size": 383737,
+      "sha256": "729602de3e097b11ff46e8bed9d470ffeedc72ea4dc2504f2bf3d7336e673c81"
+    },
+    {
+      "path": "MARIA21/MARIA.039",
+      "size": 545885,
+      "sha256": "10e0ba7f6efa7a9aa9d7dabdd1aa378bf98d22671dc8232718f4b08a5908c24c"
+    },
+    {
+      "path": "MARIA21/MARIA.040",
+      "size": 635936,
+      "sha256": "2ffb6970aeb5de3b5824354d0e5c3b1e3d6aded584194c795dbc9220e12d0d73"
+    },
+    {
+      "path": "MARIA21/MARIA.041",
+      "size": 367607,
+      "sha256": "a9550407b77d5d8d4a1f074897d981aa58ad0ef1bc6242fe16f1673b2c3d8a5c"
+    },
+    {
+      "path": "MARIA21/MARIA.042",
+      "size": 288208,
+      "sha256": "b174f28542a98a8f184e9f0488b3088aa71ee2482be92d47c71d5790783f77f5"
+    },
+    {
+      "path": "MARIA21/MARIA.043",
+      "size": 545531,
+      "sha256": "aff49c77ebaaddb62f9eace1cd3ab5f54425f8ca1550e03d3dc02d2bad2a0b12"
+    },
+    {
+      "path": "MARIA21/MARIA.044",
+      "size": 480618,
+      "sha256": "f2e4cef123cdeb8dbe632ef0a540c314edad7260bb3e711b9ddcab796811c784"
+    },
+    {
+      "path": "MARIA21/MARIA.045",
+      "size": 631974,
+      "sha256": "22865328bc4b86daae998a50fe16f1589ecd841e43dbfeb47058e046fb50bab5"
+    },
+    {
+      "path": "MARIA21/MARIA.INI",
+      "size": 208,
+      "sha256": "a766280d87e2a297f59da8e26a96ec07f0bad044f1df732e26f5c79b48e544aa"
+    },
+    {
+      "path": "MARIA21/MARIA.000",
+      "size": 11772,
+      "sha256": "86c82a09897a2dd1c47a21c188e363ec31648c1f9e427c4838b3e250157be5a0"
+    },
+    {
+      "path": "MARIA21/MARIA.001",
+      "size": 272330,
+      "sha256": "f81eab25c4a49f8c0742dc615ac07f4493ba76ab4ec49e54afef3808d72757c6"
+    },
+    {
+      "path": "MARIA21/MARIA.002",
+      "size": 434577,
+      "sha256": "f14e819d37f7185f355bb91e11addaa07dfb7cb8bdb06c256488f6fa8d92e294"
+    },
+    {
+      "path": "MARIA21/MARIA.003",
+      "size": 358084,
+      "sha256": "6251a4f1d05a9a32ffbd3ecd7a46a189ee24989bf7cc7ab99685d0502f14f03c"
+    },
+    {
+      "path": "MARIA21/MARIA.004",
+      "size": 471668,
+      "sha256": "c8d01632ea5602cf7b0c6f577872572f22af45cd6fe1a4cb681d789b89786497"
+    },
+    {
+      "path": "MARIA21/MARIA.005",
+      "size": 358535,
+      "sha256": "51e13812e1fd1e48b04e23359cebcc754c35e0dcff1fe3a5bb0ac85e2d3ca4ee"
+    },
+    {
+      "path": "MARIA21/MARIA.006",
+      "size": 635558,
+      "sha256": "dca3a7bacae74fb2daef07ff521707be77a173be4a9fef54cde9c47065062c32"
+    },
+    {
+      "path": "MARIA21/MARIA.007",
+      "size": 122147,
+      "sha256": "eb33e5befc54dcf34e0b68f0504d907b1404e324d27f5b4fb55fdfc632b796b2"
+    }
+  ]
+}

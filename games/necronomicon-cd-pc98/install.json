@@ -1,0 +1,1954 @@
+{
+  "type": "fd-cd",
+  "title": "FD + CD → FD + HDI 설치 패치",
+  "description": "원본 CD 부팅 FD(HDM/FDI)와 CD 이미지(IMG/BIN/ISO)가 담긴 폴더를 선택하세요. CD의 게임 파일을 약 40MB HDI에 설치하고 한글 패치를 적용합니다. 새 FD·HDI와 전용 폰트를 ZIP으로 제공합니다. 실행 시 새 FD로 부팅하고 HDI가 C:가 되도록 연결한 뒤 기존 음원 CD도 연결하세요. CCD·SUB는 그대로 보관하세요.",
+  "inputTypes": [
+    "hdm",
+    "fdi",
+    "img",
+    "bin",
+    "iso"
+  ],
+  "template": {
+    "source": "assets/hdi/dos-base.hdi",
+    "size": 10479616,
+    "sha256": "67ce08cfa0fa1d5b8617e3d4c53b454f89c4e85b20fb97e12d9c85f74d781ae3"
+  },
+  "fdFiles": [
+    {
+      "path": "FLAGDISK.01D",
+      "size": 2048,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad",
+      "attributes": 35
+    },
+    {
+      "path": "CONFIG.SYS",
+      "size": 274,
+      "sha256": "21729562f1d32ef542eb55cedb372e30cdb0ebb9571dfcf04b0fc592dc82eb52",
+      "attributes": 32
+    },
+    {
+      "path": "AUTOEXEC.BAT",
+      "size": 64,
+      "sha256": "85003a6827e481c15cceac8d47a784b0fb0c900c1879cf41ea57e917e59b3cd8",
+      "attributes": 32
+    },
+    {
+      "path": "SHELL21.COM",
+      "size": 1683,
+      "sha256": "3572f87548b03075af830eba5610767ca2ee09713ba11109fd4a87f094bfaa98",
+      "attributes": 32
+    },
+    {
+      "path": "SHELL21.CNF",
+      "size": 241,
+      "sha256": "27a853b6c15161b13b72665dd0965ff43f909551299be73629ce799900856fe3",
+      "attributes": 32
+    },
+    {
+      "path": "LOGOMAIN.OVL",
+      "size": 35232,
+      "sha256": "dc6177ec44258926cfbaea4a9e637aea16445dc483bc012b3499064ebee363f1",
+      "attributes": 32
+    },
+    {
+      "path": "ABIOS21.OVL",
+      "size": 25056,
+      "sha256": "5587edacd571114e52f82e756a81ab6d30c2ce736bb376f9519f452b075427dd",
+      "attributes": 32
+    },
+    {
+      "path": "ADV21.OVL",
+      "size": 6672,
+      "sha256": "594d892c4c345d237d6da09d9a63fb6f32a0feee144a70d8700ba3dc4550b8f4",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG0",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG1",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG2",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG3",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG4",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG5",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG6",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "FLAG7",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "attributes": 32
+    },
+    {
+      "path": "INST98.EXE",
+      "size": 5382,
+      "sha256": "84834f5b580cf2230aded996df00033a8fbb93f196436c617e46ddb9b9881a0e",
+      "attributes": 32
+    },
+    {
+      "path": "IO.SYS",
+      "size": 65536,
+      "sha256": "4e74b1cd05d2c409c3ebdf46b1d80b6209c5a58fdf52b1f4fa4c3d7867fb6cc4",
+      "system": {
+        "source": "packages/necronomicon-cd-pc98/install/IO.SYS",
+        "size": 65536,
+        "sha256": "4e74b1cd05d2c409c3ebdf46b1d80b6209c5a58fdf52b1f4fa4c3d7867fb6cc4"
+      },
+      "attributes": 39
+    },
+    {
+      "path": "MSDOS.SYS",
+      "size": 39644,
+      "sha256": "89fe84213c38285a638328c1a6465261db6d43c9ef5d8eae1970a4e2ecc596db",
+      "system": {
+        "source": "packages/necronomicon-cd-pc98/install/MSDOS.SYS",
+        "size": 39644,
+        "sha256": "89fe84213c38285a638328c1a6465261db6d43c9ef5d8eae1970a4e2ecc596db"
+      },
+      "attributes": 39
+    },
+    {
+      "path": "COMMAND.COM",
+      "size": 54988,
+      "sha256": "fb2ccff4ad1531b72657a237a3717ac35d4095e0d2bc566ac6724bd34d58a340",
+      "system": {
+        "source": "packages/necronomicon-cd-pc98/install/COMMAND.COM",
+        "size": 54988,
+        "sha256": "fb2ccff4ad1531b72657a237a3717ac35d4095e0d2bc566ac6724bd34d58a340"
+      },
+      "attributes": 33
+    },
+    {
+      "path": "MSCDEX.EXE",
+      "size": 25767,
+      "sha256": "882710b35e3aa6f7567a7137d236c51a1dd5c49e4be4efed22ea7ea2f1b60bac",
+      "system": {
+        "source": "packages/necronomicon-cd-pc98/install/MSCDEX.EXE",
+        "size": 25767,
+        "sha256": "882710b35e3aa6f7567a7137d236c51a1dd5c49e4be4efed22ea7ea2f1b60bac"
+      },
+      "attributes": 33
+    },
+    {
+      "path": "NECCD.SYS",
+      "size": 17616,
+      "sha256": "42be4477cde60d53e6d210769d8310f1acf17348e0ee062c70006b14e3dcc3c4",
+      "system": {
+        "source": "packages/necronomicon-cd-pc98/install/NECCD.SYS",
+        "size": 17616,
+        "sha256": "42be4477cde60d53e6d210769d8310f1acf17348e0ee062c70006b14e3dcc3c4"
+      },
+      "attributes": 33
+    },
+    {
+      "path": "EMM386.EXE",
+      "size": 116830,
+      "sha256": "65ba92f7ab7d757c46dc19f809b7bac55d70b36f127ae4fa1f4429d1c38d85b8",
+      "system": {
+        "source": "packages/necronomicon-cd-pc98/install/EMM386.EXE",
+        "size": 116830,
+        "sha256": "65ba92f7ab7d757c46dc19f809b7bac55d70b36f127ae4fa1f4429d1c38d85b8"
+      },
+      "attributes": 33
+    },
+    {
+      "path": "HIMEM.SYS",
+      "size": 27424,
+      "sha256": "7a93dc579f0db9181ec2204ee0adf9ed967a83b35cd5705bbd08174bb02661b6",
+      "system": {
+        "source": "packages/necronomicon-cd-pc98/install/HIMEM.SYS",
+        "size": 27424,
+        "sha256": "7a93dc579f0db9181ec2204ee0adf9ed967a83b35cd5705bbd08174bb02661b6"
+      },
+      "attributes": 33
+    }
+  ],
+  "cdFiles": [
+    {
+      "path": "MENU/MENU.000",
+      "size": 34253,
+      "sha256": "095debc9cc163ab95640c4c755be50d6374c52954f788249a94de0a7d0d83c35"
+    },
+    {
+      "path": "MENU/MENU.INI",
+      "size": 166,
+      "sha256": "d4c18ae0fe8f0e08324301a888f95d13c6909096b1bd7b96a9e4f11c82df2f59"
+    },
+    {
+      "path": "NECRO/NECRO.000",
+      "size": 6201,
+      "sha256": "f08ea320e08a9527dabed2c4a63dccd6186ec59b3508bc3ac2b5218f1b94a2a0"
+    },
+    {
+      "path": "NECRO/NECRO.001",
+      "size": 452150,
+      "sha256": "f3529cb4176dc1dceefee29077d4579031c9e14120ab98990142d9563e47c5a3"
+    },
+    {
+      "path": "NECRO/NECRO.002",
+      "size": 491515,
+      "sha256": "6eb463ea2554787a807a952d469db3d7eb9a4595e36bab830a338c8b6a760323"
+    },
+    {
+      "path": "NECRO/NECRO.003",
+      "size": 479964,
+      "sha256": "5ee7a4413610f1f61e1fc73e528974a19a5a76401b5be79ee9695a2fed10e041"
+    },
+    {
+      "path": "NECRO/NECRO.004",
+      "size": 305489,
+      "sha256": "2d5483e3b1c3fbc8485aaa44a3c5c4356012440677ecb036bc7811501936ac07"
+    },
+    {
+      "path": "NECRO/NECRO.005",
+      "size": 579118,
+      "sha256": "57d0842b58492d3b783701891a611f07b941bd75a1a159775f87671b3a62f6ed"
+    },
+    {
+      "path": "NECRO/NECRO.006",
+      "size": 599880,
+      "sha256": "151bcc0fba4f37ee82019a95e5d32865c067aa337147ec9c2108fb153604033b"
+    },
+    {
+      "path": "NECRO/NECRO.007",
+      "size": 126432,
+      "sha256": "69114cf22591472f01d92fd91a5fffd62ebc804ddda4a78b6a3db2e5aae06a65"
+    },
+    {
+      "path": "NECRO/NECRO.008",
+      "size": 172163,
+      "sha256": "e7306b5c377301fc1407cf27abb183731ba4cfd3f0ede9c1bc16b0603d4969ef"
+    },
+    {
+      "path": "NECRO/NECRO.009",
+      "size": 147426,
+      "sha256": "2d4512a9b8f367c0ba28931817683156c2c41eaf748e2a757a94a2438a8fad97"
+    },
+    {
+      "path": "NECRO/NECRO.00A",
+      "size": 193691,
+      "sha256": "36b853511c088d281aefd90708521442064112252e2968216bfd0ed089b074a2"
+    },
+    {
+      "path": "NECRO/NECRO.00B",
+      "size": 182880,
+      "sha256": "d6acb3cdc94a77e1a720e145f1073459b73bf90140654bcf7aaa358a91a964b2"
+    },
+    {
+      "path": "NECRO/NECRO.00C",
+      "size": 169851,
+      "sha256": "c7956ab03a49f38acb25efaacc8e74751286eddccac26e3b85ca680a3f8acbfc"
+    },
+    {
+      "path": "NECRO/NECRO.00D",
+      "size": 198957,
+      "sha256": "39dc66bbd064bdb98be0dcd1444fe772f1bd74bd8b32b50bd0b98d3418d60fba"
+    },
+    {
+      "path": "NECRO/NECRO.00E",
+      "size": 156848,
+      "sha256": "cd818286e45316deedf0b1dbd10b0e9f98d0fa5e94de949e03ae63f5813a394e"
+    },
+    {
+      "path": "NECRO/NECRO.00F",
+      "size": 147295,
+      "sha256": "8fd707b6238b45ca8b63d3b9dfdb605bf0002e467a5ee1cacac1f78d15e1b2bb"
+    },
+    {
+      "path": "NECRO/NECRO.010",
+      "size": 157428,
+      "sha256": "3d8494eb14ad2d3e7eca13022c62401b438d820b89f74ab2a350c890fcecb529"
+    },
+    {
+      "path": "NECRO/NECRO.011",
+      "size": 143993,
+      "sha256": "d40f896132dff0d7d90dc90a94417737aca412eae7027021f9bfe3abf0bdea34"
+    },
+    {
+      "path": "NECRO/NECRO.012",
+      "size": 172823,
+      "sha256": "857a19a9aacd9933fcebf6cd65d16a1d9c08d6734746d0e21c32c36c563f09b0"
+    },
+    {
+      "path": "NECRO/NECRO.013",
+      "size": 142936,
+      "sha256": "fc89e8db4503526d942240d0f6707683bb0e26f3d7768d95da3eb994d96b7910"
+    },
+    {
+      "path": "NECRO/NECRO.014",
+      "size": 156119,
+      "sha256": "c6d96262b4781665e55956529f54b04ea93c4c708fb95420e144dc28afa047b2"
+    },
+    {
+      "path": "NECRO/NECRO.015",
+      "size": 156720,
+      "sha256": "a8f0b5e770f96ab468f385858f0dace6ee7d8ced4410771822f05ce6dc943019"
+    },
+    {
+      "path": "NECRO/NECRO.016",
+      "size": 176632,
+      "sha256": "0e15edb8089a5d52b89b9b0dda5e938782689168b7f77434be1a3294a0498ef9"
+    },
+    {
+      "path": "NECRO/NECRO.017",
+      "size": 156289,
+      "sha256": "3eb445d19ae96ca790253068e7c3ceaf34365c2293f097221f0e6feb2163048c"
+    },
+    {
+      "path": "NECRO/NECRO.018",
+      "size": 173724,
+      "sha256": "bdb08cbc026b5f8a18d99a4eaf0072a52453b3c7e69c473b750221862b4740ee"
+    },
+    {
+      "path": "NECRO/NECRO.019",
+      "size": 171161,
+      "sha256": "16de84e296104ea2c4e3af2fbae1347570746f15d5690d3fa354799d2fc6637b"
+    },
+    {
+      "path": "NECRO/NECRO.01A",
+      "size": 155026,
+      "sha256": "f124ac984bbf52005a292e99896fb48f7cb61b181f90e34e6930f9db19658943"
+    },
+    {
+      "path": "NECRO/NECRO.01B",
+      "size": 171443,
+      "sha256": "9dc6082b03e6eb38e792c2ee4d93466289e4458287bb42204b7bf596c183013c"
+    },
+    {
+      "path": "NECRO/NECRO.01C",
+      "size": 148194,
+      "sha256": "6751a0a2ed1b038bce4a2803bd88ebd790c4aeabad3999cecde277c03263964f"
+    },
+    {
+      "path": "NECRO/NECRO.01D",
+      "size": 146772,
+      "sha256": "598c398794fb2992f9202923a22f330532e0176b4d5be99d7b9664b8c6ed76a3"
+    },
+    {
+      "path": "NECRO/NECRO.01E",
+      "size": 166531,
+      "sha256": "aa58adfa2eca82ba3d3ce4d120661c174040580faa8779bd0de24de8a39bd850"
+    },
+    {
+      "path": "NECRO/NECRO.01F",
+      "size": 209286,
+      "sha256": "1658bacf8bc6d368e553e1ed4958a5d8fcda4cb5b81854f725ebe57395cfee63"
+    },
+    {
+      "path": "NECRO/NECRO.020",
+      "size": 160130,
+      "sha256": "72f47910e251c5999520aef10fa222cd9c74785b6fb8ad906181beec62d7fdc1"
+    },
+    {
+      "path": "NECRO/NECRO.021",
+      "size": 187060,
+      "sha256": "b592e44647e0b3ea3697782d0542d748c3d968b3945ff7fc7b9877fecf4b0388"
+    },
+    {
+      "path": "NECRO/NECRO.022",
+      "size": 235756,
+      "sha256": "1b52f95e5bf72e6626280252589cd092485a4b1b8011f262f8a434251f9c468b"
+    },
+    {
+      "path": "NECRO/NECRO.023",
+      "size": 144238,
+      "sha256": "42e896e004b9b4038f02d2fb836a7d268e5d462084d81ac6a55986b87777b7eb"
+    },
+    {
+      "path": "NECRO/NECRO.024",
+      "size": 161915,
+      "sha256": "172621166d5f87fa6c24272b454d23672d97fe41cb4bdce05266a66fd03ecfe8"
+    },
+    {
+      "path": "NECRO/NECRO.025",
+      "size": 154060,
+      "sha256": "f34a61a6270c796c5866c83b1d9d979d6756a74c5e152d818c70ae219289fbf2"
+    },
+    {
+      "path": "NECRO/NECRO.026",
+      "size": 299488,
+      "sha256": "ad86319237b9474d8745b6ce52d14a81407fd63ded10c565c04184debeebc046"
+    },
+    {
+      "path": "NECRO/NECRO.027",
+      "size": 160585,
+      "sha256": "3a42d9b4bee264ab65bfb077b4027e9603b97ca18aafb4912bd9db71df661198"
+    },
+    {
+      "path": "NECRO/NECRO.028",
+      "size": 156421,
+      "sha256": "10984f31d17d6474934a52ab6644304dfae4a63b130cdf99f5873f0f5cd48075"
+    },
+    {
+      "path": "NECRO/NECRO.029",
+      "size": 528122,
+      "sha256": "d8d5e3773592b25639004f931e53fced2ce0a7fafffc549113e509ecbcfaf4cd"
+    },
+    {
+      "path": "NECRO/NECRO.02A",
+      "size": 187522,
+      "sha256": "8dd10885083d9f053f7b69b2ebf74d0755525b933e4f9da33e1b30556ba2e591"
+    },
+    {
+      "path": "NECRO/NECRO.02B",
+      "size": 185506,
+      "sha256": "da1cf667d213ca0a7af0c21c53df1cb738730b66149c4017ea40ce21687271c5"
+    },
+    {
+      "path": "NECRO/NECRO.02C",
+      "size": 147480,
+      "sha256": "a862b355b919055200d06c8d7828822e904ff935c7b3fd31f61d902db23d16b0"
+    },
+    {
+      "path": "NECRO/NECRO.02D",
+      "size": 212707,
+      "sha256": "16acb8ff60ad7a70011be15b2bc5154b30fd75292d89205df1819c4ff46ab102"
+    },
+    {
+      "path": "NECRO/NECRO.02E",
+      "size": 200768,
+      "sha256": "b8428e0f5fbb0e4e59ac9baaaf05866fbcc5b43345a9e367af13c65270c64cee"
+    },
+    {
+      "path": "NECRO/NECRO.02F",
+      "size": 207412,
+      "sha256": "c441b006528c17169dc2dba4755a4e8f494d913fb2fffa7280ae0f1edd7c2b23"
+    },
+    {
+      "path": "NECRO/NECRO.030",
+      "size": 171508,
+      "sha256": "f28819445c83915cb6d8aa5cb94b90ee59fdb6a8061186a3f0488542495fcc86"
+    },
+    {
+      "path": "NECRO/NECRO.031",
+      "size": 276601,
+      "sha256": "c482ca769bd9cd22e06f7c52b09769c0601bd62814387690ab7e946a78a5cdc6"
+    },
+    {
+      "path": "NECRO/NECRO.032",
+      "size": 197207,
+      "sha256": "54f7482e36b343bfdcaabc078b4b6759f3556ee78d5330f436122bae3ac7778a"
+    },
+    {
+      "path": "NECRO/NECRO.033",
+      "size": 180564,
+      "sha256": "dab4a3002046b3a42aff230584f5b64c589a09665031199cd57af843ddadf6cb"
+    },
+    {
+      "path": "NECRO/NECRO.034",
+      "size": 197731,
+      "sha256": "a7b029ae06b6fde61de65419f41e17ad9cfaf63474120bcb1a24c9eb2170da2b"
+    },
+    {
+      "path": "NECRO/NECRO.035",
+      "size": 184637,
+      "sha256": "a46d994ee0064f815bfa53d47a4c699d2e52f6bf05bf7afed48ff4ab545baa63"
+    },
+    {
+      "path": "NECRO/NECRO.036",
+      "size": 188346,
+      "sha256": "17e04ffa9b2fd7e6fa77c80a5a39ad455d2918c3878281872211650e6a590477"
+    },
+    {
+      "path": "NECRO/NECRO.037",
+      "size": 180426,
+      "sha256": "7085948213c3d69d867da1feb2027017e22f6f20e10c275e1ec01be74948ad64"
+    },
+    {
+      "path": "NECRO/NECRO.038",
+      "size": 339201,
+      "sha256": "745ef640dee573769a30b6fe9d99a3854aa975e1c08bbc6cff894962ff38e161"
+    },
+    {
+      "path": "NECRO/NECRO.039",
+      "size": 152934,
+      "sha256": "6e5ec3aae588eb7b72abd3164ca62f55f550563af23f43060a04c1627e78c378"
+    },
+    {
+      "path": "NECRO/NECRO.03A",
+      "size": 173909,
+      "sha256": "cde3b8b6de694eb03d58832c2a4055ef8be7bdff1eaff94fe216b97220c5c7e7"
+    },
+    {
+      "path": "NECRO/NECRO.03B",
+      "size": 358960,
+      "sha256": "2e18a4334dee6f8d6ab82ff002db7ddecc75c60918a70783c4f797a8763f2568"
+    },
+    {
+      "path": "NECRO/NECRO.03C",
+      "size": 282510,
+      "sha256": "a4b03cfa55ad1c705b032f8c0148344586d52ac224df7e8c85f87be55447bf4f"
+    },
+    {
+      "path": "NECRO/NECRO.03D",
+      "size": 152658,
+      "sha256": "4d793f7fb97134f398bd7812c4070c653352658b41b074681a38c4ea0e37b3f7"
+    },
+    {
+      "path": "NECRO/NECRO.03E",
+      "size": 154301,
+      "sha256": "d52b4e57f806fb6d89175c08fa3558415e5a6dca34ffed963560ef68eedc089d"
+    },
+    {
+      "path": "NECRO/NECRO.03F",
+      "size": 240590,
+      "sha256": "0b0c9697cd1a0195174dda55a5a04c0fc1f32a0a12a23cd10cc123d4513ce12c"
+    },
+    {
+      "path": "NECRO/NECRO.040",
+      "size": 260767,
+      "sha256": "603358f2460fbeb812e6482347cb719050d0848331dee2eb492190e509625ad0"
+    },
+    {
+      "path": "NECRO/NECRO.041",
+      "size": 283742,
+      "sha256": "2bc43e21dd4ca9e0a2ca08e3a838d0888b8d3f726c9d3080725390690e633dd1"
+    },
+    {
+      "path": "NECRO/NECRO.042",
+      "size": 210719,
+      "sha256": "8726a2495654626b945e79da217694fe241aa549b8365f5749d769a274262f22"
+    },
+    {
+      "path": "NECRO/NECRO.043",
+      "size": 170187,
+      "sha256": "49d083b2688f2eba577a1c6e7ca96e0a43c1dda9acefc2bc4fb8743803aaa25f"
+    },
+    {
+      "path": "NECRO/NECRO.044",
+      "size": 175355,
+      "sha256": "cc8a54c9c3d353854fbc6aaf9bee1e16ac8f6725be543dd4e50b5ea3bb03aae8"
+    },
+    {
+      "path": "NECRO/NECRO.045",
+      "size": 153905,
+      "sha256": "745fe104526d2d0c6499bf290001f38e1a25062bbb0530b49a73df5ed217b2a6"
+    },
+    {
+      "path": "NECRO/NECRO.046",
+      "size": 255428,
+      "sha256": "2c21a1e328d17ed6b121f3acc18fdb732281149b6b9960a2468ded1eb563c62e"
+    },
+    {
+      "path": "NECRO/NECRO.047",
+      "size": 145667,
+      "sha256": "695f92f255715fb70efcac509d308312ac982fffc4bd9010ae47948051bf5099"
+    },
+    {
+      "path": "NECRO/NECRO.048",
+      "size": 147427,
+      "sha256": "b81eeee6bb70a69a660c3535f1998e223d1c4f145aa9c4baa4c889a85bc070fb"
+    },
+    {
+      "path": "NECRO/NECRO.049",
+      "size": 134771,
+      "sha256": "7e4af8271206f9b283a199606877c9fc12f1d1cfb51059952a4bc75743f58fec"
+    },
+    {
+      "path": "NECRO/NECRO.04A",
+      "size": 193026,
+      "sha256": "d024a9f762b27cf1961dfcab810d54b60a5994200c1fc23cba88fe598464404f"
+    },
+    {
+      "path": "NECRO/NECRO.04B",
+      "size": 156143,
+      "sha256": "00eda80363d644b037e598e8ebc28b7558ca825c8ceb276c7add3902ef54a77c"
+    },
+    {
+      "path": "NECRO/NECRO.04C",
+      "size": 211862,
+      "sha256": "b9870327b9f16a49f618869e6a2e2552470e18132d3817126b6ed91d622e2abe"
+    },
+    {
+      "path": "NECRO/NECRO.04D",
+      "size": 186608,
+      "sha256": "0d412c34d7630d88f020e66c965f7c4229593cbd609d3a9c5fa5e3d0441b24a3"
+    },
+    {
+      "path": "NECRO/NECRO.04E",
+      "size": 280897,
+      "sha256": "fd35e295c25d9c07e31675d6e047d7daf64949bfd6536aba8e86e1fab3adda04"
+    },
+    {
+      "path": "NECRO/NECRO.04F",
+      "size": 477600,
+      "sha256": "f4879db684ed39f84c61b0b86b7101602a8da6fe52a761228e63bfe2bdffdcdd"
+    },
+    {
+      "path": "NECRO/NECRO.050",
+      "size": 224143,
+      "sha256": "fbaae40b746e1f2db4961f069fc361ab0eefcc84fe43a3f6f6c1796704c7fd64"
+    },
+    {
+      "path": "NECRO/NECRO.051",
+      "size": 210282,
+      "sha256": "f6b577cf7c88683a6ad3ee63f28284af61d8b76dc44b385d1a539314d14640bb"
+    },
+    {
+      "path": "NECRO/NECRO.052",
+      "size": 246933,
+      "sha256": "832300f73c1faf85be7430ac43cd569592241dd1d79befd9fdc142fb8eaf4fa7"
+    },
+    {
+      "path": "NECRO/NECRO.053",
+      "size": 181039,
+      "sha256": "7e7bbed891911c2b4951d4694a33c88b9ddd38bd6cf620d6cbfc9d3e96d926d9"
+    },
+    {
+      "path": "NECRO/NECRO.054",
+      "size": 156281,
+      "sha256": "0583883e30b9c3c2258dc86273ab36a38ddf5d07a6275b03ea770b406f6c6626"
+    },
+    {
+      "path": "NECRO/NECRO.055",
+      "size": 185504,
+      "sha256": "a92c55b1560c2d9901fb36b3dfc21562b5cc6c8b4b261dd136f81a6077a00efe"
+    },
+    {
+      "path": "NECRO/NECRO.056",
+      "size": 171230,
+      "sha256": "50e388b12bb7d8fbef0b79d4f0496e9255e5677bc4ca898b4b6daf0c8d29c269"
+    },
+    {
+      "path": "NECRO/NECRO.057",
+      "size": 207237,
+      "sha256": "bf4eb7ecdfac5eb3ee9921218773290e130b4ce0510315eef4e7a289cfe223f7"
+    },
+    {
+      "path": "NECRO/NECRO.058",
+      "size": 414224,
+      "sha256": "56b741e0e333c18a807a789d811db1afbbb32a23a40db8351a0516764cac82f1"
+    },
+    {
+      "path": "NECRO/NECRO.059",
+      "size": 454944,
+      "sha256": "ce570904ea9072e4311c8b7873c44dad7a15ff212178e3cdc9065d2d3bff1c71"
+    },
+    {
+      "path": "NECRO/NECRO.05A",
+      "size": 199541,
+      "sha256": "2324ae8703d7e767829266860de4d42978677ec27803454b5ed3c6164172a677"
+    },
+    {
+      "path": "NECRO/NECRO.05B",
+      "size": 178555,
+      "sha256": "4d69abff5dc6944f3dbf6e3d9c642cd25c6a3fe8f9f3a66037b5f757e09cc118"
+    },
+    {
+      "path": "NECRO/NECRO.05C",
+      "size": 179591,
+      "sha256": "a76b8ce5681911e52b9792a298e34cc710197f84677faf5824ffe709e89285c0"
+    },
+    {
+      "path": "NECRO/NECRO.05D",
+      "size": 177479,
+      "sha256": "c6454622b44378fe72da875d29642e3b3189e53468f10e96dce34b1ceadd0ddd"
+    },
+    {
+      "path": "NECRO/NECRO.05E",
+      "size": 441019,
+      "sha256": "0a4439c599a242616c1e565636f7e3fa39ef3c22326cf0e8c43a3a7fd85aaabf"
+    },
+    {
+      "path": "NECRO/NECRO.05F",
+      "size": 426605,
+      "sha256": "6d9cdd0909ed559733f85365628cb36b7ccab8732d9178a8038a59bc2f05e5bc"
+    },
+    {
+      "path": "NECRO/NECRO.060",
+      "size": 218376,
+      "sha256": "1863cd6760aa4f5a9c43f31571f90ed9e75c483ab09ed89bcae2005facdcd7ef"
+    },
+    {
+      "path": "NECRO/NECRO.061",
+      "size": 279206,
+      "sha256": "b9b63d0c55e1773225f4034bb3dd88e85a377cba175a6d92362428470c45f5e3"
+    },
+    {
+      "path": "NECRO/NECRO.062",
+      "size": 154673,
+      "sha256": "6393197263b4816ba2130a9d84c531cbf6e78f1adf6481fde3c16b5fbbf897e1"
+    },
+    {
+      "path": "NECRO/NECRO.063",
+      "size": 158626,
+      "sha256": "02d9dbe2dac7018acb694ae4f641f86f3ddaeb1b62bbbedb84b3e6bc6dec09ec"
+    },
+    {
+      "path": "NECRO/NECRO.064",
+      "size": 160679,
+      "sha256": "4e12a92f17f24b4b02fddfa1415a52b6a31a65175d399232636cef9709d1f104"
+    },
+    {
+      "path": "NECRO/NECRO.065",
+      "size": 205874,
+      "sha256": "a5ced74afd735fd6764908dc36c5347a1b270e66073a4e7f6c52d7330494cd8d"
+    },
+    {
+      "path": "NECRO/NECRO.066",
+      "size": 167511,
+      "sha256": "e6917ab915ee7f91df6ca3afb70fa166be44b92e7e6ec509b58d6a6f9423febc"
+    },
+    {
+      "path": "NECRO/NECRO.067",
+      "size": 161801,
+      "sha256": "10089f565931fc573734ef4b910cd8a919a215d4da98af7e304228b852576003"
+    },
+    {
+      "path": "NECRO/NECRO.068",
+      "size": 181750,
+      "sha256": "0b449162751e1c58457b4ff2c2efd149d7c268653696d765993591f2a7f2e95b"
+    },
+    {
+      "path": "NECRO/NECRO.069",
+      "size": 167252,
+      "sha256": "07fb4f3fa138d1e8ac3ed430004af99f0e2abb7770a8f42880e52669180fc90a"
+    },
+    {
+      "path": "NECRO/NECRO.06A",
+      "size": 129151,
+      "sha256": "3336462be1a19b9004089374e9ff234a0804e82044218c8936c3a91ff6182b41"
+    },
+    {
+      "path": "NECRO/NECRO.06B",
+      "size": 179058,
+      "sha256": "d4f6698dc6f9e0c033eac54388669dde76401bf50fd9726201ef520a7810d784"
+    },
+    {
+      "path": "NECRO/NECRO.06C",
+      "size": 172688,
+      "sha256": "0424bcab1026d0a8dd2e41d543ba8a02c5e55d3ff6cff843cb893f2a5a693ca7"
+    },
+    {
+      "path": "NECRO/NECRO.06D",
+      "size": 219657,
+      "sha256": "f4de90b289f37c5a6f80f591a2a404fac414722d7eaffa245d9d7941d2f102c1"
+    },
+    {
+      "path": "NECRO/NECRO.06E",
+      "size": 174073,
+      "sha256": "c6acf17b04802681b8be2902688eda41b61aa5f7c6d3034b0a8c3f6ee4b1ba7c"
+    },
+    {
+      "path": "NECRO/NECRO.06F",
+      "size": 148703,
+      "sha256": "629cbb0850741e61036eb93b2164d7d0f66573ded68f8777afd0620cfed9355c"
+    },
+    {
+      "path": "NECRO/NECRO.070",
+      "size": 260961,
+      "sha256": "2f1625249441b2105dbe31ab3ef960f57cd60bdcb5aba38943952f5839c7bfaa"
+    },
+    {
+      "path": "NECRO/NECRO.071",
+      "size": 177899,
+      "sha256": "53465cf703846d2d91071ff3226eb20b74209d421323fc77e4353e4d18bd2d72"
+    },
+    {
+      "path": "NECRO/NECRO.072",
+      "size": 162830,
+      "sha256": "3aafe7d2fba688fec9d087c32b0c0afcc37096c01eb9c1d7014ff90d0520d958"
+    },
+    {
+      "path": "NECRO/NECRO.073",
+      "size": 154180,
+      "sha256": "74018ed3f7a23cf8f47d8a43d0a938187cdbbe9832b4409499de12f6f18bc3d7"
+    },
+    {
+      "path": "NECRO/NECRO.074",
+      "size": 178932,
+      "sha256": "27cc904729a168c2d371b72fd08a3815b09776271040cd7362971cff98bd4f4e"
+    },
+    {
+      "path": "NECRO/NECRO.075",
+      "size": 172079,
+      "sha256": "9489652e13c466561627284be4854c836687a62c624c73025d87dc285b934d89"
+    },
+    {
+      "path": "NECRO/NECRO.076",
+      "size": 148924,
+      "sha256": "4aeebb08813815d6f883ef388d85ff0739b2c66e789422eb21f74a1c2a35645b"
+    },
+    {
+      "path": "NECRO/NECRO.077",
+      "size": 149381,
+      "sha256": "f5d89ab76c16560d5930c5bff5651dae3317c3be5ef04b97365e86051275ff89"
+    },
+    {
+      "path": "NECRO/NECRO.078",
+      "size": 151331,
+      "sha256": "46b0d5bf277b9cf6498034f495c1580dcbada61fe17f4fa8eb83c1eaab2f5b2c"
+    },
+    {
+      "path": "NECRO/NECRO.079",
+      "size": 160582,
+      "sha256": "83b13d32856b6c8f8ab5f5dd73d1d35eacc108b8bdcbc5aaec1abb85cdbf1dd8"
+    },
+    {
+      "path": "NECRO/NECRO.07A",
+      "size": 162609,
+      "sha256": "64d3cf8f371f7eeb4303907459ecbade7a3ab3de06525fb2cbd8ada80e749416"
+    },
+    {
+      "path": "NECRO/NECRO.07B",
+      "size": 154404,
+      "sha256": "92a49836759646cb7eb4cc1f553af326373822a4cb32776f9326daff6803b338"
+    },
+    {
+      "path": "NECRO/NECRO.07C",
+      "size": 182416,
+      "sha256": "604bfa50f48082ce147a5b09afdf1cd57b8e51b7fd681ac7d38e02cc981602f8"
+    },
+    {
+      "path": "NECRO/NECRO.07D",
+      "size": 277997,
+      "sha256": "7adeaaad57a56cbef6defac62772a9130e64d92833ed8bc303b4b1b9d4d0c056"
+    },
+    {
+      "path": "NECRO/NECRO.07E",
+      "size": 148917,
+      "sha256": "7b19548d20b1374c3ced0ed759345c351a34e05fc9db174402cf5b73e04b3e48"
+    },
+    {
+      "path": "NECRO/NECRO.07F",
+      "size": 148692,
+      "sha256": "56cc5a625049e992c4c9f2006c6cf9c82e5e56f9abc81e770cc648ac68c284c3"
+    },
+    {
+      "path": "NECRO/NECRO.080",
+      "size": 149118,
+      "sha256": "512c092b6eeb3ef07dfd73ea8171ff70a38c4925674af4c0581fb921cb73a32b"
+    },
+    {
+      "path": "NECRO/NECRO.081",
+      "size": 164744,
+      "sha256": "3e8114b5cfbd8eea77a97d816c9286693a8b444673be9da86b20e539bc44a18f"
+    },
+    {
+      "path": "NECRO/NECRO.082",
+      "size": 149397,
+      "sha256": "4da2dd79c5263dca7bd179e8046e619afd9e9b6c6a3fc528bfc5fe6353d3f8b9"
+    },
+    {
+      "path": "NECRO/NECRO.083",
+      "size": 163728,
+      "sha256": "0a18094f001e88f5a0c291b718bb126fbbc909feb2c76de70df37810ff4ae369"
+    },
+    {
+      "path": "NECRO/NECRO.084",
+      "size": 149389,
+      "sha256": "f01d9c8fe4496fd59d739132fe23752c5196ae7377a6bd385e1d267e1e67469e"
+    },
+    {
+      "path": "NECRO/NECRO.085",
+      "size": 159537,
+      "sha256": "745a9253b87bfe6cd144ff36b3251a858ea9d06f66d587d794daa09d24884f24"
+    },
+    {
+      "path": "NECRO/NECRO.086",
+      "size": 157191,
+      "sha256": "175728b9fc65e6b1c0e4c7eb642f4d45d4468a7ac655f5c5219e21e01597aca9"
+    },
+    {
+      "path": "NECRO/NECRO.087",
+      "size": 179170,
+      "sha256": "809c45dd75b05e5863b05fdbb5ac4ad62d282aef80ac4643f469c5f10a00fd7f"
+    },
+    {
+      "path": "NECRO/NECRO.088",
+      "size": 315797,
+      "sha256": "738d5bb51d4f492cbf05e18d539590f7c711c47471be946c122341b13f6fb33c"
+    },
+    {
+      "path": "NECRO/NECRO.089",
+      "size": 261436,
+      "sha256": "fb3142d292a3c3fc49a7af9269f638a9a33a20cf6670681065e44b42f80bc54c"
+    },
+    {
+      "path": "NECRO/NECRO.08A",
+      "size": 302906,
+      "sha256": "6b7d5d02346f2eca0bec5bd001be36776e12065c05536e328832868eee45257f"
+    },
+    {
+      "path": "NECRO/NECRO.08B",
+      "size": 254292,
+      "sha256": "21e78eeff70b26186a765b9c01c70883f5ef5d393ac6eccd69628916e86125bc"
+    },
+    {
+      "path": "NECRO/NECRO.08C",
+      "size": 224716,
+      "sha256": "df9ca97fae5e9359a9c72d68738ac11985287c56e8f397b75ef352edd60077d1"
+    },
+    {
+      "path": "NECRO/NECRO.08D",
+      "size": 253578,
+      "sha256": "af1d8d93170f0acad6dcadc4d3b85f8c6cae436c5f102679830d78c16030b107"
+    },
+    {
+      "path": "NECRO/NECRO.08E",
+      "size": 165358,
+      "sha256": "7384a0d0e280760e4595f8fdd0b8ecd76acb0bed0ad16429b150fbbb9c2b6efd"
+    },
+    {
+      "path": "NECRO/NECRO.08F",
+      "size": 178377,
+      "sha256": "a04838e7b4c71275a96dcd11f4c2e85c515fba228ee69729f94a8dae905a22dc"
+    },
+    {
+      "path": "NECRO/NECRO.090",
+      "size": 162141,
+      "sha256": "1a989d51f210a44cf62e0b18b98871812612f491ff21f1ccff4f8d16c9b7ea31"
+    },
+    {
+      "path": "NECRO/NECRO.091",
+      "size": 162601,
+      "sha256": "ad6af703e4f30a7aa607bcb3222a53935f931e7be74df2981809d33cfc624e48"
+    },
+    {
+      "path": "NECRO/NECRO.092",
+      "size": 512420,
+      "sha256": "149418a88941dc258962a13646bd742519ad298300ea14760af58a4fde34bda1"
+    },
+    {
+      "path": "NECRO/NECRO.093",
+      "size": 262817,
+      "sha256": "ae2cddb1f003b3eed1925aab6ad3fe939749f2fcfe2d39306f695ece39c34552"
+    },
+    {
+      "path": "NECRO/NECRO.094",
+      "size": 431186,
+      "sha256": "14ef2500bd1fca19f9c924a64651233349f48cac783c72df0f7261b13647e23c"
+    },
+    {
+      "path": "NECRO/NECRO.095",
+      "size": 238515,
+      "sha256": "20a8678b0447f522174451d14fb18062dc29b0992d8adeb7caae9880405bc422"
+    },
+    {
+      "path": "NECRO/NECRO.096",
+      "size": 273572,
+      "sha256": "c74cc0ebf4e7ee513a570056742f52ec1d070500132e333adfe2416bc554aee8"
+    },
+    {
+      "path": "NECRO/NECRO.097",
+      "size": 398625,
+      "sha256": "0bb30068ed0a4ce01e4d6849cdc114e9abc937dd26ecbabd87a3052cd9bb4c43"
+    },
+    {
+      "path": "NECRO/NECRO.098",
+      "size": 533424,
+      "sha256": "0bb32b4a053234d1710186aa29639a973b2f14ddd9eb39d725b64f903fed6438"
+    },
+    {
+      "path": "NECRO/NECRO.099",
+      "size": 521054,
+      "sha256": "5763ba55963a4d9fad56ae9a7180041766fc8f903e65360d7be4636aa132e63d"
+    },
+    {
+      "path": "NECRO/NECRO.09A",
+      "size": 295656,
+      "sha256": "06c37182f0f9b07c3132004c8d5424615b551182595c0a8383b80b132abf80b8"
+    },
+    {
+      "path": "NECRO/NECRO.09B",
+      "size": 574241,
+      "sha256": "63c49024bba6f615da74ad0bc0db425948512924d137df39c7aaff7bd5ecf649"
+    },
+    {
+      "path": "NECRO/NECRO.09C",
+      "size": 385544,
+      "sha256": "117b4b89c2314250328a3d2e21c68627ef813a9d88401d9faac299cd62abc146"
+    },
+    {
+      "path": "NECRO/NECRO.INI",
+      "size": 195,
+      "sha256": "08af7b2b7e1936dabb491f2bd6b6d466554d3a90650948ec4fdf55620b019afc"
+    },
+    {
+      "path": "NECRO.TXT",
+      "size": 1024,
+      "sha256": "942e4074b4c005912b889be60915d843750440076b248d6c91cc442b80cb4c38"
+    }
+  ],
+  "fdOverrides": [
+    {
+      "path": "AUTOEXEC.BAT",
+      "hex": "404543484f204f46460d0a50524f4d505420245024470d0a4d5343444558202f443a43445f313031202f4c3a510d0a5348454c4c32310d0a"
+    },
+    {
+      "path": "FLAG0",
+      "hex": "000000000000fc9faf3ff7eb87c17fff0ff07f0fff0184ff6ff81c1ef6f51f00e0a7f5f3ffcf0e12c8379f9efefffffd03ca07e8ff023f00000000000000f0ffff7bce3cfd5bd93572c42c739682c5bf2be81f2601000000000000000000000000000000000000000000000000000000f0ff03000000000000000000e00301000000000000000000000000000500000000000000000200000001423a4d45535c4e4b5f3034422e4d455300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004ff"
+    },
+    {
+      "path": "FLAG7",
+      "hex": "000000000000fc9faf3ff7eb87c17fff0ff07f0fff0184ff6ff81c1ef6f51f00e0a7f5f3ffcf0e12c8379f9efefffffd03ca07e8ff02bf00000000000000f0ffff7bce3cfd5bd93572c42c739686c5bf2be8ff2701000000000000000000000000000000000000000000000000000000f0ff03000000000000000000800301000200000000000000000000000800000000000100000000000001423a4d45535c454e445f432e4d45530000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004ff"
+    }
+  ],
+  "expectedFd": [
+    {
+      "path": "FLAGDISK.01D",
+      "size": 2048,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+    },
+    {
+      "path": "CONFIG.SYS",
+      "size": 274,
+      "sha256": "21729562f1d32ef542eb55cedb372e30cdb0ebb9571dfcf04b0fc592dc82eb52"
+    },
+    {
+      "path": "AUTOEXEC.BAT",
+      "size": 56,
+      "sha256": "e673803013dbfc3f3eac6a0eda069dbd2f60365e60cee207c2cab348f9d31996"
+    },
+    {
+      "path": "SHELL21.COM",
+      "size": 1683,
+      "sha256": "3572f87548b03075af830eba5610767ca2ee09713ba11109fd4a87f094bfaa98"
+    },
+    {
+      "path": "SHELL21.CNF",
+      "size": 270,
+      "sha256": "21574804fd75444e8d16ce6eefe033f57751578f277210688cc5c715ac73ed31"
+    },
+    {
+      "path": "LOGOMAIN.OVL",
+      "size": 35232,
+      "sha256": "dc6177ec44258926cfbaea4a9e637aea16445dc483bc012b3499064ebee363f1"
+    },
+    {
+      "path": "ABIOS21.OVL",
+      "size": 25056,
+      "sha256": "5587edacd571114e52f82e756a81ab6d30c2ce736bb376f9519f452b075427dd"
+    },
+    {
+      "path": "ADV21.OVL",
+      "size": 6672,
+      "sha256": "594d892c4c345d237d6da09d9a63fb6f32a0feee144a70d8700ba3dc4550b8f4"
+    },
+    {
+      "path": "FLAG0",
+      "size": 256,
+      "sha256": "7a1cdab69d9b291f06eba01579789fc14b8e368ee1f7ee5c8dab56ef7ae0ee72"
+    },
+    {
+      "path": "FLAG1",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "FLAG2",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "FLAG3",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "FLAG4",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "FLAG5",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "FLAG6",
+      "size": 256,
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    },
+    {
+      "path": "FLAG7",
+      "size": 256,
+      "sha256": "908e49e1c56f2cab1939fd61bb510ed8a5ad9fef3773d8a170af4c48b8e118ba"
+    },
+    {
+      "path": "INST98.EXE",
+      "size": 5382,
+      "sha256": "84834f5b580cf2230aded996df00033a8fbb93f196436c617e46ddb9b9881a0e"
+    },
+    {
+      "path": "IO.SYS",
+      "size": 65536,
+      "sha256": "4e74b1cd05d2c409c3ebdf46b1d80b6209c5a58fdf52b1f4fa4c3d7867fb6cc4"
+    },
+    {
+      "path": "MSDOS.SYS",
+      "size": 39644,
+      "sha256": "89fe84213c38285a638328c1a6465261db6d43c9ef5d8eae1970a4e2ecc596db"
+    },
+    {
+      "path": "COMMAND.COM",
+      "size": 54988,
+      "sha256": "fb2ccff4ad1531b72657a237a3717ac35d4095e0d2bc566ac6724bd34d58a340"
+    },
+    {
+      "path": "MSCDEX.EXE",
+      "size": 25767,
+      "sha256": "882710b35e3aa6f7567a7137d236c51a1dd5c49e4be4efed22ea7ea2f1b60bac"
+    },
+    {
+      "path": "NECCD.SYS",
+      "size": 17616,
+      "sha256": "42be4477cde60d53e6d210769d8310f1acf17348e0ee062c70006b14e3dcc3c4"
+    },
+    {
+      "path": "EMM386.EXE",
+      "size": 116830,
+      "sha256": "65ba92f7ab7d757c46dc19f809b7bac55d70b36f127ae4fa1f4429d1c38d85b8"
+    },
+    {
+      "path": "HIMEM.SYS",
+      "size": 27424,
+      "sha256": "7a93dc579f0db9181ec2204ee0adf9ed967a83b35cd5705bbd08174bb02661b6"
+    }
+  ],
+  "expectedHd": [
+    {
+      "path": "MENU.INI",
+      "size": 166,
+      "sha256": "d4c18ae0fe8f0e08324301a888f95d13c6909096b1bd7b96a9e4f11c82df2f59"
+    },
+    {
+      "path": "NECRO.TXT",
+      "size": 1024,
+      "sha256": "942e4074b4c005912b889be60915d843750440076b248d6c91cc442b80cb4c38"
+    },
+    {
+      "path": "MENU/MENU.000",
+      "size": 28531,
+      "sha256": "9abfab4d3b64b5df5bd15a7c29cc518cf4fc24a1792cc2bb0bfb6c1974f9b9c7"
+    },
+    {
+      "path": "MENU/MENU.INI",
+      "size": 166,
+      "sha256": "d4c18ae0fe8f0e08324301a888f95d13c6909096b1bd7b96a9e4f11c82df2f59"
+    },
+    {
+      "path": "NECRO/NECRO.000",
+      "size": 6201,
+      "sha256": "f08ea320e08a9527dabed2c4a63dccd6186ec59b3508bc3ac2b5218f1b94a2a0"
+    },
+    {
+      "path": "NECRO/NECRO.001",
+      "size": 451686,
+      "sha256": "91f14080d9e51a371942bc20356b4a6f14abf57ddb4251080ffd9cf2c8fe6f46"
+    },
+    {
+      "path": "NECRO/NECRO.002",
+      "size": 490965,
+      "sha256": "086e6de0a9ef11f8223c17f05897ba21d1ea7f3b1278a1cb3d3d9006d2dd05f8"
+    },
+    {
+      "path": "NECRO/NECRO.003",
+      "size": 479494,
+      "sha256": "1ccfffff5101fdcfd9f0ace854baca28a652acbdcfce53e0f6487996346a12b3"
+    },
+    {
+      "path": "NECRO/NECRO.004",
+      "size": 305367,
+      "sha256": "9e5c979747c3dfbca0fe3e73b83cecf2638439b50a6b31f3597e7d35fe8408ae"
+    },
+    {
+      "path": "NECRO/NECRO.005",
+      "size": 578527,
+      "sha256": "b5369d7ac2a23323a64b3594ac83357745631e3b9721d6587fde6564544be83f"
+    },
+    {
+      "path": "NECRO/NECRO.006",
+      "size": 599775,
+      "sha256": "7a888837125c6b75e34ba9c329af2952e4b8df76fe696a10d05fd673a7b01242"
+    },
+    {
+      "path": "NECRO/NECRO.007",
+      "size": 126422,
+      "sha256": "4fff321b015b969214a0bb2e801fb607a843359dc0a693c335460c5a0d4f8ba3"
+    },
+    {
+      "path": "NECRO/NECRO.008",
+      "size": 172103,
+      "sha256": "bdb8633096f932a076ef75e3f1a2e71531322d9731536b93c35a9c619c7c0f2e"
+    },
+    {
+      "path": "NECRO/NECRO.009",
+      "size": 147429,
+      "sha256": "30e2f74b5cf553363c5f9fee60db38d316ba3c36eaa09dba40001fdc1fb387aa"
+    },
+    {
+      "path": "NECRO/NECRO.00A",
+      "size": 193281,
+      "sha256": "3bcc8634fe140356a676851bcae9ef977624962c6d50b8bfd4e378011f8afe3a"
+    },
+    {
+      "path": "NECRO/NECRO.00B",
+      "size": 182470,
+      "sha256": "3ffbaa591c5bcea3bd0fbc8a7cd0d6ada996f214e79e8bb5d461b4a62b7a6ceb"
+    },
+    {
+      "path": "NECRO/NECRO.00C",
+      "size": 169386,
+      "sha256": "56a9f8ce48d8866a58da50817ad77455749b76c6e44ed055c005616d5d62c32d"
+    },
+    {
+      "path": "NECRO/NECRO.00D",
+      "size": 198216,
+      "sha256": "2e7c6da7f44bdf35a9318922b8979236720409d791a5ea28b30d4767e2d11f06"
+    },
+    {
+      "path": "NECRO/NECRO.00E",
+      "size": 156774,
+      "sha256": "e8af6fe66429d71f1ca8335f2712073519739e2905ef851ef4ef1fd0da7048c0"
+    },
+    {
+      "path": "NECRO/NECRO.00F",
+      "size": 147392,
+      "sha256": "1aff3b7d77d26b1b0a64c3133edbda60302d4ae8ae81422de0ccda9f8d79a70d"
+    },
+    {
+      "path": "NECRO/NECRO.010",
+      "size": 157124,
+      "sha256": "092bc932269859264215a0f079d05c53373a8731b31774f1b2e4265debe3bed1"
+    },
+    {
+      "path": "NECRO/NECRO.011",
+      "size": 144062,
+      "sha256": "cdac27481b2e4d294880a5d43af5c52131da0499aad45f738a93103fab07cf0b"
+    },
+    {
+      "path": "NECRO/NECRO.012",
+      "size": 172442,
+      "sha256": "153c600c0c243f3fddc4c7e398a55629b4dcecc163703e48f64ca5cf52dc8fe7"
+    },
+    {
+      "path": "NECRO/NECRO.013",
+      "size": 142949,
+      "sha256": "dada301bd7f0536f020c525a992622ce9478d41a923f6b0fad8b72ac4002bc63"
+    },
+    {
+      "path": "NECRO/NECRO.014",
+      "size": 155847,
+      "sha256": "361250b380ac2f40f3d9452a1295a63105620815a9dd1f2a821417171d4f4a6c"
+    },
+    {
+      "path": "NECRO/NECRO.015",
+      "size": 156633,
+      "sha256": "e16b7b6a1fa56419b126fa176a8463477d289c83e369f9e7c73dba1223c1ae5d"
+    },
+    {
+      "path": "NECRO/NECRO.016",
+      "size": 175856,
+      "sha256": "fe5894e4481ebf4f1cb05f39b78d0deff26ed9eb37c8efba99fb7c6c8697bc54"
+    },
+    {
+      "path": "NECRO/NECRO.017",
+      "size": 155759,
+      "sha256": "49a7bdc51df678192015d25e10dc4e41094c8758d1449760ada922c0ade886e9"
+    },
+    {
+      "path": "NECRO/NECRO.018",
+      "size": 173493,
+      "sha256": "460c83f6c8ee1bbca91b3a962fc13136656af2f76dc6c23700ffcaf257cb0aed"
+    },
+    {
+      "path": "NECRO/NECRO.019",
+      "size": 170649,
+      "sha256": "f8fb5bd4da37693ac99aec930235d076d935a5016bbd465265028e2b90f4cae5"
+    },
+    {
+      "path": "NECRO/NECRO.01A",
+      "size": 154605,
+      "sha256": "b7cd272e36cb42a521af461441805e814c33b382b2d2f84fbe724553b1797a1e"
+    },
+    {
+      "path": "NECRO/NECRO.01B",
+      "size": 171572,
+      "sha256": "6be04384fece9d681af1dc6270718d4200a75f6d0d61a1dcdfe3686db68cf01d"
+    },
+    {
+      "path": "NECRO/NECRO.01C",
+      "size": 148298,
+      "sha256": "8307309342618980ae368ed197cb06075a31ab9660a506350798a64b00a9847f"
+    },
+    {
+      "path": "NECRO/NECRO.01D",
+      "size": 146871,
+      "sha256": "d37736f8fa25693a5926075953069966134db5966760e56f9928ed75994339a0"
+    },
+    {
+      "path": "NECRO/NECRO.01E",
+      "size": 165938,
+      "sha256": "ccd25d5d93e4c21e2cbe80521921231479a85866462ea609450ceac45e535982"
+    },
+    {
+      "path": "NECRO/NECRO.01F",
+      "size": 208535,
+      "sha256": "dd5fae5e5884d2bd5eca875d86a41c8caa39c6ac1661633e7e163f8f53d2e06e"
+    },
+    {
+      "path": "NECRO/NECRO.020",
+      "size": 159834,
+      "sha256": "cdd5b0fdb536845a3cf0f024b78087f4a5b84fb66f53304186c9c9494599c475"
+    },
+    {
+      "path": "NECRO/NECRO.021",
+      "size": 186521,
+      "sha256": "158a985d64f2151bbda5ed4f107d8c184b6b9a138e3543e7fa014be3bc5b8d90"
+    },
+    {
+      "path": "NECRO/NECRO.022",
+      "size": 235497,
+      "sha256": "3a4cd1645b5e2bfd6a51c1a2406d6ac4c3006e4a6f6300275848668675f31d51"
+    },
+    {
+      "path": "NECRO/NECRO.023",
+      "size": 144182,
+      "sha256": "2e4f539e5a7f8a8b86b60fc36a1c5c736a5059c863ed037f729a89d55b6e6f1f"
+    },
+    {
+      "path": "NECRO/NECRO.024",
+      "size": 161391,
+      "sha256": "a5cb0e58f1307b7323dcc3b42967e3958507802400b22d7895434f665b9a34c0"
+    },
+    {
+      "path": "NECRO/NECRO.025",
+      "size": 153869,
+      "sha256": "f0b2f796de91bdc11c5a9875169350562a0903d794fd7fab8d8c50a73f98a635"
+    },
+    {
+      "path": "NECRO/NECRO.026",
+      "size": 298370,
+      "sha256": "346671bf7d1cfb45b0db6bcb471e762533b8d3a921dac155331f2ffc02df0ddc"
+    },
+    {
+      "path": "NECRO/NECRO.027",
+      "size": 160330,
+      "sha256": "0f9ac97bf53a8d8d2a45eb1fafa4ea8c439eb98972922f7c02d68b5e8e0c089f"
+    },
+    {
+      "path": "NECRO/NECRO.028",
+      "size": 156029,
+      "sha256": "b1e10b1a526f72f74408914c430b9f7676758228d1d083ad43faa0c1554a6c8b"
+    },
+    {
+      "path": "NECRO/NECRO.029",
+      "size": 527487,
+      "sha256": "824a6152b267d6dc8eb285a7bb60099fd1afa9a9ab0f76416beb1078f5f00a74"
+    },
+    {
+      "path": "NECRO/NECRO.02A",
+      "size": 186715,
+      "sha256": "5bbc1b346b3790806423d9d1b07f7e6b21861b46c6bc16d2e96e46fad5086043"
+    },
+    {
+      "path": "NECRO/NECRO.02B",
+      "size": 185781,
+      "sha256": "4936fea0322a9b161784469e91080d747692e228927abf986e8ff0a3c9ea753b"
+    },
+    {
+      "path": "NECRO/NECRO.02C",
+      "size": 147573,
+      "sha256": "c094b0ea980c590a68ad5959ec519850a66c5f5802393ad0786e6c7820f2215e"
+    },
+    {
+      "path": "NECRO/NECRO.02D",
+      "size": 211874,
+      "sha256": "5470138a68b9cc8d3fa7d37f2c127a110e107bf1816c0a6cbe196275053eb87b"
+    },
+    {
+      "path": "NECRO/NECRO.02E",
+      "size": 199966,
+      "sha256": "6466b2b13738076041e5089be791b9487e76de153797307843ca9f13c3566dba"
+    },
+    {
+      "path": "NECRO/NECRO.02F",
+      "size": 206780,
+      "sha256": "1227c0e0f836e01316335b86f3151ef89bdba03a89904c27ac5330d2820bab79"
+    },
+    {
+      "path": "NECRO/NECRO.030",
+      "size": 171524,
+      "sha256": "77460e3b6902318832fe797d0fddc879285e21d1cc51bf987818c2e65c44fbbb"
+    },
+    {
+      "path": "NECRO/NECRO.031",
+      "size": 276208,
+      "sha256": "43d977d6d0bae22cafe0c4a21cc363c70c82d5b09da2e7f1396c171272d92009"
+    },
+    {
+      "path": "NECRO/NECRO.032",
+      "size": 197376,
+      "sha256": "75e33b6a5b4104ee6ba4d6eabac607ac70cb5de01efc796a73d8b83505ab5982"
+    },
+    {
+      "path": "NECRO/NECRO.033",
+      "size": 180097,
+      "sha256": "adfd9eaadc317ee565bdc6577e0929805b33e63c975edb9fcde32b688676d546"
+    },
+    {
+      "path": "NECRO/NECRO.034",
+      "size": 197921,
+      "sha256": "c28bb7761f542dc6d356dc769343d0c9921fce41a4620123b02ceabd8c8f54a6"
+    },
+    {
+      "path": "NECRO/NECRO.035",
+      "size": 183891,
+      "sha256": "9bd22d31671a35c4d3d0fd7ea328e4770759c5614028f25aae66b3bc59f877b3"
+    },
+    {
+      "path": "NECRO/NECRO.036",
+      "size": 187247,
+      "sha256": "4da4cccf063e56ec9e736b6302f3495209ef1b2e34a7d256b9ffcbb6cb3fbe1b"
+    },
+    {
+      "path": "NECRO/NECRO.037",
+      "size": 180188,
+      "sha256": "8c2b7a00a6670591cd1acd92905aaa87d1850a7163b16bf737c3891a00cea242"
+    },
+    {
+      "path": "NECRO/NECRO.038",
+      "size": 338881,
+      "sha256": "edfc945b84ad52b36395b52fc3b6cc7ec4550fb4c4e6e6001f42d61b49c579c5"
+    },
+    {
+      "path": "NECRO/NECRO.039",
+      "size": 153027,
+      "sha256": "a11ca6abd7980fcc79e975c58c2fd520a76edef32b9b81ec7d8d642086a51b31"
+    },
+    {
+      "path": "NECRO/NECRO.03A",
+      "size": 173128,
+      "sha256": "cb6462fa69e9bfd098b2b893a49788f7018ba236ab2b02766db7f9928197566a"
+    },
+    {
+      "path": "NECRO/NECRO.03B",
+      "size": 357426,
+      "sha256": "6a02fdf03cbe31faf31e10ede1c44eec0bf9e58e1a4dde49c573b05f58c7f4b1"
+    },
+    {
+      "path": "NECRO/NECRO.03C",
+      "size": 280990,
+      "sha256": "36e3c4b3da1681b968446fe6ea3d92b1a3e3da2a78532a40e2dbb5ecfe7b44c7"
+    },
+    {
+      "path": "NECRO/NECRO.03D",
+      "size": 152610,
+      "sha256": "721d5ab3480a88523ecb8977372e5dc120a82022026e66c3eb2b0c560b914130"
+    },
+    {
+      "path": "NECRO/NECRO.03E",
+      "size": 154392,
+      "sha256": "0c08f027b1ceca208537dd18d3eb77216ac15024da1701864440cce4bae77561"
+    },
+    {
+      "path": "NECRO/NECRO.03F",
+      "size": 239048,
+      "sha256": "d7c45107857d32785e2e337118c4e7378a1ca73b86b02d72af3707c3cb053410"
+    },
+    {
+      "path": "NECRO/NECRO.040",
+      "size": 259684,
+      "sha256": "ca18cf56cd72211f433508f52f7203fe302d28cd8a383171637cdfa735c0285c"
+    },
+    {
+      "path": "NECRO/NECRO.041",
+      "size": 282535,
+      "sha256": "d7e6e5b2fbbbd95e3970ee30b02d2413988168f8e0e5d31cadad844286e59f3f"
+    },
+    {
+      "path": "NECRO/NECRO.042",
+      "size": 210580,
+      "sha256": "6f674054b23c04e14ac18b51b4acc065bf3caee87f650c108881b1c050d3098d"
+    },
+    {
+      "path": "NECRO/NECRO.043",
+      "size": 169666,
+      "sha256": "12a1beab99e55bd900b102077614a0f6b8c500ad00d2b8b01517abf257a250c6"
+    },
+    {
+      "path": "NECRO/NECRO.044",
+      "size": 175275,
+      "sha256": "f3fb2c36b1928b6d526e0f6f0c2be12c2c02e325ba19ee4124c320f31f12291c"
+    },
+    {
+      "path": "NECRO/NECRO.045",
+      "size": 154009,
+      "sha256": "2480618de89fa2297508abe72c81c840d5c33cfab71d6c206674c44140545758"
+    },
+    {
+      "path": "NECRO/NECRO.046",
+      "size": 254146,
+      "sha256": "10d35babb91ac6fdda572492cbf13c13234b49269367ba058d0fded0942269bf"
+    },
+    {
+      "path": "NECRO/NECRO.047",
+      "size": 145360,
+      "sha256": "9d3e26961346bb8655c52e870e8859691335cbc01887e8819cac63269322773b"
+    },
+    {
+      "path": "NECRO/NECRO.048",
+      "size": 146974,
+      "sha256": "c66981e5f7b85dc8cc5188bb9c8310f4ce26710ed4c3ac053aa676033a015539"
+    },
+    {
+      "path": "NECRO/NECRO.049",
+      "size": 134774,
+      "sha256": "9dbe68cfc44ff908898bc427288bccd88533c706017625a14ef35fe6b59fb3ff"
+    },
+    {
+      "path": "NECRO/NECRO.04A",
+      "size": 192318,
+      "sha256": "ab7f4ad96598b99b14001dae23e509b0b8cf256026621d357d99a99253320e87"
+    },
+    {
+      "path": "NECRO/NECRO.04B",
+      "size": 156143,
+      "sha256": "ce31e99d2ae5980d137d30ee75cb37d0cc229eed0f5726ecaf5cc833d99a4208"
+    },
+    {
+      "path": "NECRO/NECRO.04C",
+      "size": 211435,
+      "sha256": "34da57d986e6795de739470817f6d0ebcf0cf9125e15df1e7499db4cdaf08395"
+    },
+    {
+      "path": "NECRO/NECRO.04D",
+      "size": 186560,
+      "sha256": "1c5dbc81e3b41cd2822d56cf999cbff31ae13330c6cdfd80e31e8b1568257d81"
+    },
+    {
+      "path": "NECRO/NECRO.04E",
+      "size": 280775,
+      "sha256": "1ad3472c1184cd68d0495ae51a84cdc0d5129835bea0ca6e4fbbb0fcee638b7e"
+    },
+    {
+      "path": "NECRO/NECRO.04F",
+      "size": 476719,
+      "sha256": "97bfe9adbebb3bb60917bc52ded5972565a642dad7206ba49fbde1f7c93f0ab4"
+    },
+    {
+      "path": "NECRO/NECRO.050",
+      "size": 222430,
+      "sha256": "570285bc057afdb6e759dd610728e5658cbb5f6d4c7a2b9331250cc8ff596d48"
+    },
+    {
+      "path": "NECRO/NECRO.051",
+      "size": 209626,
+      "sha256": "3af447424db06b717287da771b244dec3b3d07bb0cfa8b7c744fc5c221ffc3b0"
+    },
+    {
+      "path": "NECRO/NECRO.052",
+      "size": 246861,
+      "sha256": "9419f49d2663c56fe9fec15caf43d181fc63c8e35d5472d02ac58ac373a9ab85"
+    },
+    {
+      "path": "NECRO/NECRO.053",
+      "size": 180914,
+      "sha256": "0cd82144634775f7de66a8b8a3c071ece48fc58cea35708b5ba8640d6efff91e"
+    },
+    {
+      "path": "NECRO/NECRO.054",
+      "size": 156316,
+      "sha256": "5cb277d225c9cc0ad1b9044f1b88b9566f470e05ab31487f618fab0118ac1661"
+    },
+    {
+      "path": "NECRO/NECRO.055",
+      "size": 184839,
+      "sha256": "79c33fe9b89a9333f203c1807dd3096782d9dca83ba10658c0512398660af7fa"
+    },
+    {
+      "path": "NECRO/NECRO.056",
+      "size": 171271,
+      "sha256": "192a5018780d32540c5727550f5f5391b69e883bfde6d77efc23176d422e7db7"
+    },
+    {
+      "path": "NECRO/NECRO.057",
+      "size": 207230,
+      "sha256": "c7f9a8ca29fafa74f3429c5e8ae8e149f4efc166de122d25f8f380b19d6baf31"
+    },
+    {
+      "path": "NECRO/NECRO.058",
+      "size": 414848,
+      "sha256": "9b761347d905402586bb4e057f69d38262c4ebebf4346334000e1de333a636c2"
+    },
+    {
+      "path": "NECRO/NECRO.059",
+      "size": 454588,
+      "sha256": "a49cda13b194efdc591ddcfa13709dd686a3df5937e12b8e14d049a020dcf4d8"
+    },
+    {
+      "path": "NECRO/NECRO.05A",
+      "size": 199416,
+      "sha256": "58c42f81b15b8905334f0132f5e3c8c942c19f1a245e708218f7de6b96af2805"
+    },
+    {
+      "path": "NECRO/NECRO.05B",
+      "size": 178941,
+      "sha256": "840e2fbbcbb669c06f4b8098046bb4487f732dd2c9abbeb6c5c75929e748b521"
+    },
+    {
+      "path": "NECRO/NECRO.05C",
+      "size": 179501,
+      "sha256": "40a8461c960dd6016d90d247c8ef77f2db38b8f3d97c50bb1f2176a03b58e21e"
+    },
+    {
+      "path": "NECRO/NECRO.05D",
+      "size": 177379,
+      "sha256": "a12c4f8d867bdbf4676b92d9f739af2d8dfcc381babba1b833b6f97e5b4081f3"
+    },
+    {
+      "path": "NECRO/NECRO.05E",
+      "size": 440992,
+      "sha256": "5ade5a7f011a56af848fd1ce44f3d85a7652549b74dff54fcfc37f86308cba2a"
+    },
+    {
+      "path": "NECRO/NECRO.05F",
+      "size": 427921,
+      "sha256": "851a1472ad30a1d33bc42dbfcfabcf579912bd0d743e395480bfde56bcbba841"
+    },
+    {
+      "path": "NECRO/NECRO.060",
+      "size": 218327,
+      "sha256": "b3603a6a467f4416f30535e2fba911506044e9d555e806776bae2cb45e254a2b"
+    },
+    {
+      "path": "NECRO/NECRO.061",
+      "size": 279756,
+      "sha256": "49b6ca4935219d6efe433b6febd5da219fc73283fcbf1e1134eae1a7adf98ab6"
+    },
+    {
+      "path": "NECRO/NECRO.062",
+      "size": 154534,
+      "sha256": "9445b968d07820060e6dd7ae6ff77317de2893ed642ab6d3953cd0d007c2c385"
+    },
+    {
+      "path": "NECRO/NECRO.063",
+      "size": 158712,
+      "sha256": "7204a5f8bdc9765590bba45f2b561b53d798c541b3c692a10ad7373141188bfe"
+    },
+    {
+      "path": "NECRO/NECRO.064",
+      "size": 160875,
+      "sha256": "0739a168d1d483f316e3b4168f4e1d2ba337716dd9b4936f090b1e8ebfea55f8"
+    },
+    {
+      "path": "NECRO/NECRO.065",
+      "size": 205407,
+      "sha256": "9257b0de5fe7279744666516aeefc903214654700acbd4babdc249a9d7555547"
+    },
+    {
+      "path": "NECRO/NECRO.066",
+      "size": 167683,
+      "sha256": "3c6f1475c4fe52dc9e8c9bd48f5c84b38163dfe9755fc2c9cc78c1a2dd908589"
+    },
+    {
+      "path": "NECRO/NECRO.067",
+      "size": 162005,
+      "sha256": "0146c56f939f300fce15120d59dddcd07781d749cdb3b2abf22d7c7eac26af02"
+    },
+    {
+      "path": "NECRO/NECRO.068",
+      "size": 181902,
+      "sha256": "ad047932fc001e5956b3606c7c77526f6aaa65bb9f6c22ae5ab6cf9f60f8cda0"
+    },
+    {
+      "path": "NECRO/NECRO.069",
+      "size": 167441,
+      "sha256": "3e6ecbc0e0fb41faba78ee69a92fd30217db0b20a2948834fdc97580094d8d2f"
+    },
+    {
+      "path": "NECRO/NECRO.06A",
+      "size": 129160,
+      "sha256": "0576abc102057fbd180e5d45452079e26419b46c634e78411da283e474d56da9"
+    },
+    {
+      "path": "NECRO/NECRO.06B",
+      "size": 179013,
+      "sha256": "4f6fe19d5fefbdd6f9dd1cc8e0ca637a1120ee33989a2eceaa6df976f7042ecb"
+    },
+    {
+      "path": "NECRO/NECRO.06C",
+      "size": 172585,
+      "sha256": "6ee493517b9a9d6202d5063db45a14dd1d7ad59a6ebf571ead007bb07f25d700"
+    },
+    {
+      "path": "NECRO/NECRO.06D",
+      "size": 219415,
+      "sha256": "7327d7485cf140f2d6df1fe20766b311c552cbbb20e603217fd209376d56b92b"
+    },
+    {
+      "path": "NECRO/NECRO.06E",
+      "size": 174224,
+      "sha256": "141c010a463de0708499c4e34e2d11f31eb2e88098b74c8c4b042a7f9e05fdb1"
+    },
+    {
+      "path": "NECRO/NECRO.06F",
+      "size": 148761,
+      "sha256": "82917ceba2a0898609e64ee99937cbac97f5f2b7651473953f3e0fa03dece5ed"
+    },
+    {
+      "path": "NECRO/NECRO.070",
+      "size": 260926,
+      "sha256": "73d09121fd82fefb2c7c4efffd9b055a4abb8edf8416b5240c2a77a8540c8d20"
+    },
+    {
+      "path": "NECRO/NECRO.071",
+      "size": 177943,
+      "sha256": "2f3bbf6f19b7650f1f292ce0d2f16c5fa6fbff3c60e8fb61a04948fcdc0d4303"
+    },
+    {
+      "path": "NECRO/NECRO.072",
+      "size": 162895,
+      "sha256": "af459e8559b02c94448d1482c35c9f1428fdc546d05a9cf8d283ec7083babd8e"
+    },
+    {
+      "path": "NECRO/NECRO.073",
+      "size": 154094,
+      "sha256": "1a0ef40bcea3a5c6b050aa8a8f18f9dc1920a1c82274011eb4dd16b229c47b1c"
+    },
+    {
+      "path": "NECRO/NECRO.074",
+      "size": 178961,
+      "sha256": "ea8849c032c5d2e6013955a84ab5f67a074be2c75d674a32bc2b6248ec04e8d1"
+    },
+    {
+      "path": "NECRO/NECRO.075",
+      "size": 172155,
+      "sha256": "94f990e4ca5de1a64d9d70e04b533af0621fa9750c0e9cb8ce73fc57943390ea"
+    },
+    {
+      "path": "NECRO/NECRO.076",
+      "size": 148945,
+      "sha256": "69a83616f2f9d6c531a021b4fe406d436ff4e3ceda66d846649fafa54049f34e"
+    },
+    {
+      "path": "NECRO/NECRO.077",
+      "size": 149075,
+      "sha256": "5908a4b3d6fa6ce706d6b89e571037b47a17dff8599ee12b4c48adb684e1d6fd"
+    },
+    {
+      "path": "NECRO/NECRO.078",
+      "size": 151064,
+      "sha256": "9a35dc316239b7eb46f1706ce815624f43023895d4f98565d34a3d80421a9242"
+    },
+    {
+      "path": "NECRO/NECRO.079",
+      "size": 160445,
+      "sha256": "978febca84629d01437d0017de99e96499c393db7272043102174134292a060b"
+    },
+    {
+      "path": "NECRO/NECRO.07A",
+      "size": 162298,
+      "sha256": "157a99d2ad0a18fe034559c7f2fb0d961e219d3ec2e28f2cf90c3f09ad3dcea9"
+    },
+    {
+      "path": "NECRO/NECRO.07B",
+      "size": 154107,
+      "sha256": "28f31a9b0417d269a5518bbacdf776c00dd96c5e71fd083b29a0da413836b790"
+    },
+    {
+      "path": "NECRO/NECRO.07C",
+      "size": 181929,
+      "sha256": "65f622281a37b41a46220aae195f1603a3cd14d4e710ed2a04049ac6d5070fd8"
+    },
+    {
+      "path": "NECRO/NECRO.07D",
+      "size": 277631,
+      "sha256": "f111f616f72e65fb36375ae0528290d352c74ec59b303f7b000db5432f88c3c5"
+    },
+    {
+      "path": "NECRO/NECRO.07E",
+      "size": 148921,
+      "sha256": "341a50e8903f660e1bbf4358488cb2943b10281f716b9dcd82bbf035f68a6f03"
+    },
+    {
+      "path": "NECRO/NECRO.07F",
+      "size": 148756,
+      "sha256": "ef209aa2e9acf62706c1bf9f52661a45c124e18c9dbb9134e607e0ca86ff19fa"
+    },
+    {
+      "path": "NECRO/NECRO.080",
+      "size": 149241,
+      "sha256": "5928d7117c69c2f2a75bf310528269a6e23d952e2e646564673cec7f00e085e3"
+    },
+    {
+      "path": "NECRO/NECRO.081",
+      "size": 164691,
+      "sha256": "dde71b55a1ed15bd00119b58e1bcbafa43b7fc0a5bd6b2b9e38dc0dd4e0083c3"
+    },
+    {
+      "path": "NECRO/NECRO.082",
+      "size": 149494,
+      "sha256": "f6e3103b598bac082e56017cfc43fd5ec7c896893fd36ec605ad6a5af26b0bb8"
+    },
+    {
+      "path": "NECRO/NECRO.083",
+      "size": 163617,
+      "sha256": "3f44533b4ea9776b98a18f36c243ec0c6989c4c2d6828c8b3322e26675ad077f"
+    },
+    {
+      "path": "NECRO/NECRO.084",
+      "size": 149521,
+      "sha256": "f84171f6ca2b40ec0c4b84404a18f91e320522ea456714e5171794522c1d0556"
+    },
+    {
+      "path": "NECRO/NECRO.085",
+      "size": 159431,
+      "sha256": "59ba9f4adc9f257f18433577cb9b926992e04d64b23b80c2d9a9e1ef929abe13"
+    },
+    {
+      "path": "NECRO/NECRO.086",
+      "size": 157072,
+      "sha256": "94ad7f0c1deef6439383e298fe88af73f212dcdab3a0b3a82e4668c6435d228d"
+    },
+    {
+      "path": "NECRO/NECRO.087",
+      "size": 178432,
+      "sha256": "402316a5c213d83e6feff15f5402d17cf0f454f9d7889e2f00fb332dc345107e"
+    },
+    {
+      "path": "NECRO/NECRO.088",
+      "size": 315233,
+      "sha256": "8e6fb927b1fac64d95d2a2740ca22232ea0918adac1cc8e5a9274d1b5798e17f"
+    },
+    {
+      "path": "NECRO/NECRO.089",
+      "size": 260530,
+      "sha256": "8d1a1a7b38fd73d79572f86d08fb83c1c49a607611dc6d021ec677f4fad06852"
+    },
+    {
+      "path": "NECRO/NECRO.08A",
+      "size": 302085,
+      "sha256": "ab8e5f8c548de6310ed18d7d15aa982a12c66776a700e8bf22d0f9efd9dc2891"
+    },
+    {
+      "path": "NECRO/NECRO.08B",
+      "size": 253153,
+      "sha256": "22f92f4b4da219beaf23216f5e3db2b9794eabef34a43de3dc655c4fe1034cc0"
+    },
+    {
+      "path": "NECRO/NECRO.08C",
+      "size": 223866,
+      "sha256": "f51fc50864c5f20862f290ebb4424524343febddda093a516847b48fb9cdd9d3"
+    },
+    {
+      "path": "NECRO/NECRO.08D",
+      "size": 253052,
+      "sha256": "bc9074b324ae18e9889b6a1aa3a8b870dcd45379cd3443a6d6ab60a4b99494d0"
+    },
+    {
+      "path": "NECRO/NECRO.08E",
+      "size": 164890,
+      "sha256": "3a3de8db6f95f074e321c4ae32f8d243da420d462d418eace39914e9a7d2f088"
+    },
+    {
+      "path": "NECRO/NECRO.08F",
+      "size": 177704,
+      "sha256": "c915bb727e6dd38877fc142ee65803827338b884cb86c33f83b69252bb3a4c3a"
+    },
+    {
+      "path": "NECRO/NECRO.090",
+      "size": 162162,
+      "sha256": "3cf034547a7d99f1e8f69db6bda5acccded4c3ed992ac3686498ff5267e3484b"
+    },
+    {
+      "path": "NECRO/NECRO.091",
+      "size": 162028,
+      "sha256": "d88909b697df462086219b197ce5e814547d38e658facf482aa72a11460b3c35"
+    },
+    {
+      "path": "NECRO/NECRO.092",
+      "size": 511045,
+      "sha256": "e9ff7873f705bd797367e73e17b5194123a2bb487010aeda73eb808fa37141e3"
+    },
+    {
+      "path": "NECRO/NECRO.093",
+      "size": 262455,
+      "sha256": "3c65149d0fe11fc6e89091506a9ce5f28a657b0ad9f992378fd340b604b50016"
+    },
+    {
+      "path": "NECRO/NECRO.094",
+      "size": 429744,
+      "sha256": "0f9cb74dab05d8b06f2646f8685acdb2b328157fcf44c22e220d11075af7bb1d"
+    },
+    {
+      "path": "NECRO/NECRO.095",
+      "size": 238478,
+      "sha256": "16be42373b5f6605f8f17d26b78c1e47acdc16f1003d122563c7bbe6cc08bfb7"
+    },
+    {
+      "path": "NECRO/NECRO.096",
+      "size": 272847,
+      "sha256": "52a2fdeb255892e7f3b5539da1f8ead714367cf81b0a741dbe14482252a35dcb"
+    },
+    {
+      "path": "NECRO/NECRO.097",
+      "size": 397493,
+      "sha256": "3264a0894cd111e42fe09a030558abe4a04d6fb614b4a65fed511ae8924e71dd"
+    },
+    {
+      "path": "NECRO/NECRO.098",
+      "size": 532546,
+      "sha256": "3d9c279dd4671e630f313e2ac081ae1ea852df17d321cec70cd0cf602a7033d4"
+    },
+    {
+      "path": "NECRO/NECRO.099",
+      "size": 519285,
+      "sha256": "66908e5f8b03c60fbd0862f8c9ac7fa33ee6f64761fe4bf157b0948a9b173399"
+    },
+    {
+      "path": "NECRO/NECRO.09A",
+      "size": 295754,
+      "sha256": "d6cf1510ff23f3ad3bf1cbaba1baa75f1038e9667cf17db7f1c4a6a01ef87465"
+    },
+    {
+      "path": "NECRO/NECRO.09B",
+      "size": 571854,
+      "sha256": "a4dc5ec54bc49ccffc6dc535b341b4daa361a02478b4b3c0dd1e95f32f24d8e7"
+    },
+    {
+      "path": "NECRO/NECRO.09C",
+      "size": 385541,
+      "sha256": "4df14fe1a488a272807178273efe421412e44e4750bfa4bfffd4420cabce8c62"
+    },
+    {
+      "path": "NECRO/NECRO.INI",
+      "size": 195,
+      "sha256": "08af7b2b7e1936dabb491f2bd6b6d466554d3a90650948ec4fdf55620b019afc"
+    }
+  ],
+  "fdBootSha256": "11b09875f76d3d3523c7b17543bd514164dbb4462b92d30669a5004d7b3385a5"
+}

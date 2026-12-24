@@ -1,6 +1,7 @@
 {
   "id": "necronomicon-cd-pc98",
-  "patchModes": ["files"],
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "games/necronomicon-cd-pc98/install.json",
   "title": "네크로노미콘 (CD판)",
   "koreanTitle": "네크로노미콘 (CD판)",
   "originalTitle": "ネクロノミコン",
@@ -16,12 +17,12 @@
   "status": "배포 중",
   "files": 159,
   "description": "PC-98용 네크로노미콘 CD판 한글 패치입니다.",
-  "story": "Fairytale의 PC-98 어드벤처 게임 네크로노미콘 CD판을 한글화했습니다. 플로피 파일은 FD 폴더에, CD 파일은 HD 폴더에 넣고 두 폴더를 담은 상위 폴더를 한 번 선택하면 두 매체의 파일을 함께 검사해 한 번에 패치합니다. 정상적인 한글 표시를 위해 전용 necro-ThinDungGeunMo 폰트를 함께 제공합니다.",
+  "story": "Fairytale의 PC-98 어드벤처 게임 네크로노미콘 CD판을 한글화했습니다. 1번 설치 패치는 원본 부팅 FD와 CD 이미지에서 필요한 파일을 찾아 한글 FD와 약 40MB HDI를 만듭니다. 게임 데이터는 HDI에서 읽고 기존 CD는 음원 재생에 사용합니다. 2번 직접 파일 패치도 유지합니다. 정상적인 한글 표시를 위해 전용 necro-ThinDungGeunMo 폰트를 함께 제공합니다.",
   "folderGuide": "플로피 파일을 FD, CD 파일을 HD 폴더에 넣으세요. 두 폴더를 담은 상위 폴더를 한 번 선택하면 FD와 HD를 함께 검사하고 한 번에 패치합니다.",
   "installSteps": [
-    "원본 플로피의 파일은 FD, 원본 CD의 파일은 HD 폴더에 넣고 두 폴더를 한 작업 폴더 아래에 둡니다.",
-    "FD와 HD를 함께 포함한 상위 작업 폴더를 한 번 선택하면 두 폴더를 함께 검사하고 한 번에 패치합니다.",
-    "결과 ZIP의 FD 파일은 플로피 쪽, HD 파일은 CD 쪽에 각각 적용합니다. 적용 전 원본을 백업하세요."
+    "1번은 원본 CD 부팅 FD(HDM/FDI)와 CD 데이터 이미지(IMG/BIN/ISO)를 담은 상위 폴더를 선택합니다. CCD·SUB 파일은 원본과 함께 보관하세요.",
+    "결과 ZIP을 풀고 새 FD로 부팅합니다. 새 HDI가 C:가 되도록 연결하고 기존 음원 CD도 연결합니다. 전용 폰트도 설정하세요. 원본 이미지는 변경되지 않습니다.",
+    "2번 직접 파일 패치는 추출한 플로피 파일을 FD, CD 파일을 HD 폴더에 넣고 두 폴더의 상위 폴더를 선택합니다. 결과를 각각의 매체에 적용하세요."
   ],
   "outputGuide": "원본을 백업한 뒤 ZIP의 FD 파일은 플로피 원본에서 추출한 파일에, HD 파일은 CD 원본에서 추출한 파일에 각각 적용하세요. FD와 HD의 내용물을 한 폴더에 섞지 마세요.",
   "verifiedOriginalsIntro": "플로피와 CD에서 추출한 아래 원본 파일들의 SHA-256 일치를 확인했습니다.",

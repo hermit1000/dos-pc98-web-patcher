@@ -22,6 +22,49 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 마리아에게 바치는 발라드 CD판 FD + CD 설치 패치
+
+1번은 원본 CD 부팅 HDM/FDI와 CD IMG/BIN(MODE1/2352) 또는 ISO가 담긴 폴더를
+선택한다. 네크로노미콘 CD판과 같은 부분 읽기 방식으로 CD의 48개 원본 파일을
+확인하고 46개 패치를 적용한다. 제공된 한글 이미지와 같은 배치로 FD 26개 파일과
+HDI 게임 파일 47개를 구성한다. `HOSTDRV.COM`, AUTOEXEC 및 초기 데이터 차이도
+설치 설정으로 반영한다. `MARIA21.TXT`는 원본 CD에 그대로 남겨 두고 HDI에는
+게임 폴더만 설치한다. 약 40MB로 확장한 공용 DOS HDI 사본을 사용하며 약 20MiB가 남는다.
+
+새 FD로 부팅하고 새 HDI를 C:로 연결하며 원본 CD와 전용 폰트를 함께 사용한다.
+원본 매체는 변경하지 않는다. 기존 직접 파일 패치는 2번으로 유지한다.
+
+```powershell
+node test/ballade-cd-install.js C:\work_han\workspace0
+```
+
+모든 패치 결과와 제공된 한글 FD/HDI의 파일 일치, 부트 섹터 및 공용 템플릿 파일
+보존, 전용 폰트를 검증한다. 확인용 결과는 `.tmp/ballade-cd-patched.zip`이다.
+실제 에뮬레이터에서 새 출력 이미지의 부팅과 음원 재생은 별도 확인한다.
+
+### 네크로노미콘 CD판 FD + CD 설치 패치
+
+1번은 원본 CD 부팅 HDM/FDI와 CD IMG/BIN(MODE1/2352) 또는 ISO가 담긴 폴더를
+선택한다. CCD/SUB는 읽거나 변경하지 않는다. ISO 9660 데이터 영역의 필요한
+161개 파일만 부분 읽기로 추출하며 CD 음원은 읽지 않는다. FD 내부 파일과
+부트 섹터, CD 파일의 해시를 검사한다. 이미지 전체 해시는 사용하지 않는다.
+original FD에 없는 DOS 파일 7개는 검증된 설치 자료로 보충한다.
+
+기존 10MB 공용 DOS HDI의 사본을 약 40MB로 확장하고 FAT12와 클러스터 크기를
+다시 구성한다. 기존 템플릿 파일을 재배치해 보존하며 공용 템플릿은 변경하지 않는다.
+게임 파일을 설치하고 159개 패치를 적용한다. FD의 AUTOEXEC 및 초기 저장 파일은
+제공된 한글 FD와 맞춘다. 새 FD와 HDI, 전용 폰트를 ZIP으로 제공하고 기존 직접
+파일 패치는 2번으로 유지한다. 실행은 새 FD로 부팅하고 HDI를 C:로 연결하며
+기존 CD를 음원으로 연결한다.
+
+```powershell
+node test/necronomicon-cd-install.js C:\work_han\workspace0
+```
+
+original/installed FD 모두에서 한글 FD 24개와 HDI 162개 파일 일치, 부트 섹터와
+원본 보존, 약 4MiB 여유 공간을 검증한다. 결과는 `.tmp/necronomicon-cd-*-patched.zip`이다.
+실제 에뮬레이터에서 새 출력 이미지의 부팅과 음원 재생은 별도 확인한다.
+
 ### 과학닌자대 갓챠맨 HDI 패치
 
 `gatchaman-pc98` 페이지는 제공된 일본어 HDI의 `GACCHA` 폴더를 대상으로

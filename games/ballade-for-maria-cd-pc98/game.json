@@ -1,6 +1,7 @@
 {
   "id": "ballade-for-maria-cd-pc98",
-  "patchModes": ["files"],
+  "patchModes": ["image-install", "files"],
+  "installRecipe": "games/ballade-for-maria-cd-pc98/install.json",
   "title": "마리아에게 바치는 발라드 (CD판)",
   "koreanTitle": "마리아에게 바치는 발라드 (CD판)",
   "originalTitle": "マリアに捧げるバラード",
@@ -16,7 +17,7 @@
   "status": "배포 중",
   "files": 46,
   "description": "PC-98용 마리아에게 바치는 발라드 CD판 한글 패치입니다.",
-  "story": "Fairytale의 PC-98 어드벤처 게임 마리아에게 바치는 발라드 CD판을 한글화했습니다. 플로피의 FD 폴더와 CD의 HD 폴더를 함께 패치하며, 한글 표시를 위한 전용 ballade-ThinDungGeunMo 폰트를 제공합니다.",
+  "story": "Fairytale의 PC-98 어드벤처 게임 마리아에게 바치는 발라드 CD판을 한글화했습니다. 1번 설치 패치는 원본 부팅 FD와 CD 이미지에서 필요한 파일을 찾아 한글 FD와 약 40MB HDI를 만듭니다. 게임 데이터는 HDI에서 읽고 기존 CD도 함께 연결합니다. 2번 직접 파일 패치와 한글 표시를 위한 전용 ballade-ThinDungGeunMo 폰트도 제공합니다.",
   "verifiedOriginals": [
     {
       "label": "Fairytale Hardcover/Ballade for Maria (Maria ni Sasageru Ballade)/Ballade for Maria (Maria ni Sasageru Ballade) [CD floppy]",
@@ -79,9 +80,9 @@
   "package": "packages/ballade-for-maria-cd-pc98/manifest.json",
   "folderGuide": "플로피의 FD 폴더와 CD의 HD 폴더를 한 작업 폴더 아래에 두고 함께 선택하면, 두 폴더를 한 번에 확인하고 패치합니다.",
   "installSteps": [
-    "원본 플로피에서 추출한 FD 폴더와 원본 CD에서 추출한 HD 폴더를 같은 작업 폴더 아래에 둡니다.",
-    "FD와 HD가 함께 들어 있는 작업 폴더를 선택하면 두 폴더를 함께 검사하고 한 번에 패치합니다.",
-    "결과 ZIP의 FD 폴더를 플로피에, HD 폴더를 CD 설치본에 각각 적용합니다."
+    "1번은 원본 CD 부팅 FD(HDM/FDI)와 CD 데이터 이미지(IMG/BIN/ISO)를 담은 상위 폴더를 선택합니다. CCD·SUB 파일은 원본과 함께 보관하세요.",
+    "결과 ZIP을 풀고 새 FD로 부팅합니다. 새 HDI가 C:가 되도록 연결하고 기존 CD도 연결합니다. 전용 폰트도 설정하세요. 원본 이미지는 변경되지 않습니다.",
+    "2번 직접 파일 패치는 추출한 플로피 파일을 FD, CD 파일을 HD 폴더에 넣고 두 폴더의 상위 폴더를 선택합니다. 결과를 각각의 매체에 적용하세요."
   ],
   "outputGuide": "결과 ZIP의 FD 폴더는 플로피 부팅본에 적용하고, HD 폴더는 CD 설치본에 적용하세요. FD와 HD는 한 세트입니다.",
   "verifiedOriginalsIntro": "플로피와 CD에서 추출한 아래 원본 폴더의 변경 파일들을 SHA-256 해시로 확인했습니다."
