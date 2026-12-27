@@ -1,8 +1,8 @@
 {
   "format": "folder-patch-v1",
   "game": "마리아에게 바치는 발라드 (CD판)",
-  "patchVersion": "2026.10.31",
-  "createdAt": "2026-10-31T00:00:00+09:00",
+  "patchVersion": "2026.12.27",
+  "createdAt": "2026-12-27T00:00:00+09:00",
   "sharedAssets": [
     {
       "id": "ballade-thin-dung-geun-mo-font",
@@ -29,9 +29,9 @@
       "path": "HD/MARIA21/MARIA.001",
       "patch": "patches/HD/MARIA21/MARIA.001.xdelta",
       "originalSize": 273743,
-      "patchedSize": 272330,
+      "patchedSize": 272348,
       "originalSha256": "2b5d4ee9d373417f60c4cf2bd9a65681ad44ea32e3469821478ff751e84114b4",
-      "patchedSha256": "f81eab25c4a49f8c0742dc615ac07f4493ba76ab4ec49e54afef3808d72757c6"
+      "patchedSha256": "385e3db6637990368da801647f949d6f86f406fdc6345e75f63713873cabd548"
     },
     {
       "path": "HD/MARIA21/MARIA.002",

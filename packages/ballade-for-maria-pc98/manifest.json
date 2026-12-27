@@ -1,8 +1,8 @@
 {
   "format": "folder-patch-v1",
   "game": "마리아에게 바치는 발라드",
-  "patchVersion": "2026.10.31",
-  "createdAt": "2026-10-31T00:00:00+09:00",
+  "patchVersion": "2026.12.27",
+  "createdAt": "2026-12-27T00:00:00+09:00",
   "sharedAssets": [
     {
       "id": "ballade-thin-dung-geun-mo-font",
@@ -2229,9 +2229,9 @@
       "path": "MES/SELECT.MES",
       "patch": "patches/MES/SELECT.MES.xdelta",
       "originalSize": 2744,
-      "patchedSize": 2710,
+      "patchedSize": 2728,
       "originalSha256": "dfed86e31b2c73d57939c51ddfbefe244e4509cf5ecaedc2f8e61fd1580b7e94",
-      "patchedSha256": "d6dd81cee41ce9cc50e5b65230af309f686c249a3b39220caeeede5262d69ffd"
+      "patchedSha256": "c7bb7e6064790c351caa0c9638447eff4cc32860a88079481f4ee88a69caa156"
     }
   ]
 }

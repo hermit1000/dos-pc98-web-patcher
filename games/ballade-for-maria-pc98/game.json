@@ -10,8 +10,8 @@
   "genre": "어드벤처",
   "year": "1995",
   "release": "1995-05-26",
-  "version": "2026.10.31",
-  "date": "2026.10.31",
+  "version": "2026.12.27",
+  "date": "2026.12.27",
   "original": "일본어 HD",
   "status": "배포 중",
   "files": 277,
@@ -51,6 +51,11 @@
     }
   ],
   "history": [
+    {
+      "date": "2026.12.27",
+      "version": "업데이트",
+      "note": "MES/SELECT.MES 수정 반영"
+    },
     {
       "date": "2026.10.31",
       "version": "초기 업데이트",
