@@ -1,0 +1,49 @@
+{
+  "id": "injuu-genmu-pc98",
+  "title": "음수환몽",
+  "koreanTitle": "음수환몽",
+  "originalTitle": "淫獣幻夢",
+  "englishTitle": "Injuu Genmu",
+  "developer": "Ringer Bell",
+  "platform": "PC-98",
+  "genre": "화투",
+  "year": "1993",
+  "release": "1993-12-15",
+  "version": "2026.12.28",
+  "date": "2026.12.28",
+  "original": "일본어 HD",
+  "status": "배포 중",
+  "files": 3,
+  "patchModes": ["hdi", "files"],
+  "description": "PC-98용 음수환몽 한글 패치입니다.",
+  "story": "Ringer Bell의 화투 게임 음수환몽을 한글화했습니다. 원본 실행 파일과 데이터 파일 3개를 검사한 뒤 패치를 적용합니다. 게임의 코이코이와 승부는 각각 고와 스톱을 뜻합니다. 한글 표시를 위해 함께 제공되는 PC-98 공용 ThinDungGeunMo 폰트를 사용하세요.",
+  "folderGuide": "직접 파일 패치는 수정하지 않은 GENM.EXE, GENM1.NSX, GENM2.NSX가 들어 있는 원본 게임 폴더를 선택하세요. HDI 패치는 대상 파일이 모두 담긴 원본 HDI 한 개를 선택하거나 끌어다 놓으세요.",
+  "installSteps": [
+    "1번 HDI 패치는 원본 HDI 한 개를 선택하거나 끌어다 놓습니다. 내부 게임 파일을 검사해 패치된 새 HDI와 공용 폰트를 ZIP으로 제공합니다. 원본 이미지는 변경되지 않습니다.",
+    "2번 직접 파일 패치는 원본 게임 폴더를 선택합니다. 결과 ZIP의 게임 파일과 KPATCH.TXT를 원본 게임 폴더에 복사하세요. 적용 전 원본을 백업하세요.",
+    "함께 제공되는 ThinDungGeunMo.bmp를 에뮬레이터의 폰트 설정에서 선택합니다. HDI 방식은 ZIP에 담긴 새 HDI로 실행하세요."
+  ],
+  "verifiedOriginals": [
+    { "label": "Ringer Bell/Injuu Genmu/Injuu Genmu [HD]", "hashVerified": true }
+  ],
+  "screenshots": [
+    { "src": "games/injuu-genmu-pc98/images/cover.png", "alt": "음수환몽 한글 타이틀 화면", "caption": "한글 타이틀 화면" },
+    { "src": "games/injuu-genmu-pc98/images/screen-2.png", "alt": "음수환몽 한글 대사 화면", "caption": "대사 화면" },
+    { "src": "games/injuu-genmu-pc98/images/screen-3.png", "alt": "음수환몽 인물 소개 화면", "caption": "인물 소개" },
+    { "src": "games/injuu-genmu-pc98/images/screen-4.png", "alt": "음수환몽 화투 대국 화면", "caption": "화투 대국" },
+    { "src": "games/injuu-genmu-pc98/images/screen-5.png", "alt": "음수환몽 족보와 코이코이 선택 화면", "caption": "족보 및 진행 선택" }
+  ],
+  "history": [
+    { "date": "2026.12.28", "version": "초기판", "note": "음수환몽 PC-98 한글 패치 초기 업데이트" }
+  ],
+  "credits": [
+    { "role": "한글화", "name": "천수도인" }
+  ],
+  "references": [
+    { "type": "legacy-post", "url": "https://cafe.naver.com/koeimod/1034" }
+  ],
+  "palette": "green",
+  "mark": "IG",
+  "cover": "games/injuu-genmu-pc98/images/cover.png",
+  "package": "packages/injuu-genmu-pc98/manifest.json"
+}

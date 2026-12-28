@@ -1,0 +1,45 @@
+{
+  "format": "folder-patch-v1",
+  "game": "음수환몽",
+  "patchVersion": "2026.12.28",
+  "createdAt": "2026-12-28T02:24:49.575Z",
+  "targets": [
+    {
+      "path": "GENM.EXE",
+      "patch": "patches/GENM.EXE.xdelta",
+      "originalSize": 148625,
+      "patchedSize": 148625,
+      "originalSha256": "3cddf782ed4a589a9011c394962a84e0bb20f39d168a52dc0fff4b0f74b4aa81",
+      "patchedSha256": "55ff3a475ac4dd926814980588185643b52095567847253874d246c4207c547e"
+    },
+    {
+      "path": "GENM1.NSX",
+      "patch": "patches/GENM1.NSX.xdelta",
+      "originalSize": 836170,
+      "patchedSize": 827719,
+      "originalSha256": "74a2ba7ab6801d29d9729af1d2c6e9022d4a8808659ff334e1f000d34275d49a",
+      "patchedSha256": "c0a6e8a701cb6487611e64d023d4039040ccb8bf1eba6512d8c3d9b17df3f6fd"
+    },
+    {
+      "path": "GENM2.NSX",
+      "patch": "patches/GENM2.NSX.xdelta",
+      "originalSize": 1234293,
+      "patchedSize": 1233914,
+      "originalSha256": "354a72cfc274aee4c1c25430fff5510746209b632630f651270533a6ba6c4e1e",
+      "patchedSha256": "4e78d4ddec8aab992a306668aaa5a3fe06683536d0502367fb14e65194c513c6"
+    }
+  ],
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ]
+}

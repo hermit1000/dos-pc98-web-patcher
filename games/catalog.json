@@ -1,5 +1,23 @@
 [
   {
+    "id": "injuu-genmu-pc98",
+    "title": "음수환몽",
+    "originalTitle": "淫獣幻夢",
+    "englishTitle": "Injuu Genmu",
+    "developer": "Ringer Bell",
+    "platform": "PC-98",
+    "genre": "화투",
+    "year": "1993",
+    "release": "1993-12-15",
+    "version": "2026.12.28",
+    "date": "2026.12.28",
+    "status": "배포 중",
+    "palette": "green",
+    "mark": "IG",
+    "cover": "games/injuu-genmu-pc98/images/cover.png",
+    "data": "games/injuu-genmu-pc98/game.json"
+  },
+  {
     "id": "gatchaman-pc98",
     "title": "과학닌자대 갓챠맨 - 쓰러뜨려라! 갤랙터",
     "originalTitle": "科学忍者隊ガッチャマン ~ 倒せ! ギャラクター",

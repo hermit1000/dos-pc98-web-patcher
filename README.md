@@ -22,6 +22,20 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 음수환몽 HDI 및 직접 파일 패치
+
+`injuu-genmu-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.
+지원 원본은 `Ringer Bell/Injuu Genmu/Injuu Genmu [HD]`이며 원본 HDI의
+`GENMU` 폴더에서 `GENM.EXE`, `GENM1.NSX`, `GENM2.NSX` 3개 파일을 검사한다.
+배포 버전은 `2026.12.28`이며 PC-98 공용 ThinDungGeunMo 폰트와 캡처 5장을 사용한다.
+
+```powershell
+node test/injuu-genmu-hdi.js C:\work_han\workspace4
+```
+
+제공된 한글 파일과 모든 패치 결과의 일치, 나머지 HDI 파일 및 원본 보존을 검증한다.
+확인용 결과는 `.tmp/injuu-genmu-patched.zip`이다. 에뮬레이터 실행은 별도 확인한다.
+
 ### 마리아에게 바치는 발라드 CD판 FD + CD 설치 패치
 
 1번은 원본 CD 부팅 HDM/FDI와 CD IMG/BIN(MODE1/2352) 또는 ISO가 담긴 폴더를
