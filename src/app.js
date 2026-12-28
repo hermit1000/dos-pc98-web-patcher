@@ -510,6 +510,18 @@ async function initializeDetail() {
 
   input.disabled = true;
   hdiInput.addEventListener('change', () => { showSelection(hdiInput.files, true).catch(error => setResult('HDI 검사 오류', game.title, error.message)); });
+  const hdiDropZone = document.querySelector('#hdi-drop-zone');
+  hdiDropZone.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); hdiInput.click(); }
+  });
+  for (const name of ['dragenter', 'dragover', 'dragleave', 'drop']) hdiDropZone.addEventListener(name, event => {
+    event.preventDefault();
+    hdiDropZone.classList.toggle('dragging', name === 'dragenter' || name === 'dragover');
+    if (name === 'drop' && !hdiInput.disabled && !busy) {
+      showSelection([...event.dataTransfer.files], true)
+        .catch(error => setResult('HDI 검사 오류', game.title, error.message));
+    }
+  });
   input.addEventListener('change', () => { showSelection(input.files).catch((error) => setResult('검사 오류', game.title, error.message)); });
   async function collectDroppedFiles(dataTransfer) {
     const items = [...(dataTransfer.items || [])];
