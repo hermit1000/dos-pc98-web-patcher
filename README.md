@@ -22,6 +22,21 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 화선궁 - 라이카 HDI 및 직접 파일 패치
+
+`raika-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.
+지원 원본은 `Ringer Bell/Raika - Kasenkyuu/Raika - Kasenkyuu [HD]`이며
+HDI의 `RAIKA` 폴더에서 `RK.EXE`, `RK1.NSX`, `RK2.NSX`, `RK3.NSX`를 검사한다.
+배포 버전은 `2026.12.29`이며 PC-98 공용 폰트와 캡처 5장을 사용한다.
+
+```powershell
+node test/raika-hdi.js C:\work_han\workspace6
+```
+
+4개 패치 결과와 한글판 일치, 원본 폴더 14개 파일과 HDI 일치, 나머지 54개
+HDI 파일 및 원본 보존을 검증한다. 확인용 ZIP은 `.tmp/raika-patched.zip`이다.
+에뮬레이터 실행은 별도 확인한다.
+
 ### 음수환몽 HDI 및 직접 파일 패치
 
 `injuu-genmu-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.

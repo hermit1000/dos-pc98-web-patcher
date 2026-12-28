@@ -1,5 +1,23 @@
 [
   {
+    "id": "raika-pc98",
+    "title": "화선궁 - 라이카",
+    "originalTitle": "花仙宮 ~ 蕾花",
+    "englishTitle": "Raika - Kasenkyuu",
+    "developer": "Ringer Bell",
+    "platform": "PC-98",
+    "genre": "화투",
+    "year": "1994",
+    "release": "1994-09-22",
+    "version": "2026.12.29",
+    "date": "2026.12.29",
+    "status": "배포 중",
+    "palette": "amber",
+    "mark": "RK",
+    "cover": "games/raika-pc98/images/cover.png",
+    "data": "games/raika-pc98/game.json"
+  },
+  {
     "id": "injuu-genmu-pc98",
     "title": "음수환몽",
     "originalTitle": "淫獣幻夢",

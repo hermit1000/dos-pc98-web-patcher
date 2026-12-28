@@ -1,0 +1,53 @@
+{
+  "format": "folder-patch-v1",
+  "game": "화선궁 - 라이카",
+  "patchVersion": "2026.12.29",
+  "createdAt": "2026-12-29T00:00:00+09:00",
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "RK.EXE",
+      "patch": "patches/RK.EXE.xdelta",
+      "originalSize": 192095,
+      "patchedSize": 192095,
+      "originalSha256": "2217ca69889ccb5fddb4e53b2e2f61a57ce528043d7392795e6f3807c66c1dcb",
+      "patchedSha256": "6d50cdd9283823b5a030dd2033e11b09102e4853e011c01527d4781bfc0912fa"
+    },
+    {
+      "path": "RK1.NSX",
+      "patch": "patches/RK1.NSX.xdelta",
+      "originalSize": 649981,
+      "patchedSize": 639939,
+      "originalSha256": "ba9acb0fa13fbe3e689dd84bca8476ff6ded71d705e8d5215598735b61b66094",
+      "patchedSha256": "257b035d367f7711b73d8b54c81d92d7715b95704ccae4a02710f2232fd03f61"
+    },
+    {
+      "path": "RK2.NSX",
+      "patch": "patches/RK2.NSX.xdelta",
+      "originalSize": 975642,
+      "patchedSize": 973196,
+      "originalSha256": "a0f5c98a1dd1a99b0a3f36d07dfaf1c9449ff5b34ab517b7ad086f136aa254f0",
+      "patchedSha256": "2d739d24b36c635e9db6fca1e6fa8197323463b20c31039fd80416c0e3c045dc"
+    },
+    {
+      "path": "RK3.NSX",
+      "patch": "patches/RK3.NSX.xdelta",
+      "originalSize": 1009119,
+      "patchedSize": 1000274,
+      "originalSha256": "b064c438ba7daa15a88711668dfea97121124ed390f5473bc7f09ce65c99232a",
+      "patchedSha256": "35432ea035b50a8675982258c8e892202014b8513f417e7cec233c66397d62c3"
+    }
+  ]
+}
