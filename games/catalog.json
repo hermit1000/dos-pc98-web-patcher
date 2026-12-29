@@ -1,5 +1,23 @@
 [
   {
+    "id": "injuu-genmu-2-pc98",
+    "title": "음수환몽2 - 브레인 버스트!!",
+    "originalTitle": "淫獣幻夢2 ~ Brain Burst!!",
+    "englishTitle": "Injuu Genmu II - Brain Burst!!",
+    "developer": "Ringer Bell",
+    "platform": "PC-98",
+    "genre": "퀴즈",
+    "year": "1994",
+    "release": "1994-04-28",
+    "version": "2026.12.29",
+    "date": "2026.12.29",
+    "status": "배포 중",
+    "palette": "violet",
+    "mark": "BB",
+    "cover": "games/injuu-genmu-2-pc98/images/cover.png",
+    "data": "games/injuu-genmu-2-pc98/game.json"
+  },
+  {
     "id": "raika-pc98",
     "title": "화선궁 - 라이카",
     "originalTitle": "花仙宮 ~ 蕾花",

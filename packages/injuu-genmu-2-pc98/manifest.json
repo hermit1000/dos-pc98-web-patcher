@@ -1,0 +1,37 @@
+{
+  "format": "folder-patch-v1",
+  "game": "음수환몽2 - 브레인 버스트!!",
+  "patchVersion": "2026.12.29",
+  "createdAt": "2026-12-29T00:00:00+09:00",
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "BB.EXE",
+      "patch": "patches/BB.EXE.xdelta",
+      "originalSize": 140419,
+      "patchedSize": 140419,
+      "originalSha256": "e9dabcf3de47ce7a28cc27e6fca95427d7d2ee39ba613f317a067f68547ac1a8",
+      "patchedSha256": "6fa28ce28ea0465c7fc7b5db44c0cad740ce3b02722609192000d32f57c06307"
+    },
+    {
+      "path": "BB1.NSX",
+      "patch": "patches/BB1.NSX.xdelta",
+      "originalSize": 768892,
+      "patchedSize": 756741,
+      "originalSha256": "cd588eeb65b3b03858001885d5ef0f093f996ddd35d1526ec4415d36fa9b852b",
+      "patchedSha256": "dac3eaef9240a2d8fb2e6b9bae459bfe16ca12a8c9c1b8eb3c8228d0472ac922"
+    }
+  ]
+}

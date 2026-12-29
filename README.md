@@ -22,6 +22,22 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 음수환몽2 - 브레인 버스트!! HDI 및 직접 파일 패치
+
+`injuu-genmu-2-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.
+지원 원본은 `Ringer Bell/Injuu Genmu II - Brain Burst!!/Injuu Genmu II - Brain Burst!! [HD]`이며
+HDI의 `GENMU2` 폴더에서 `BB.EXE`, `BB1.NSX` 2개를 검사하고 패치한다.
+한글판 폴더의 `BB2.NSX`, `BB3.NSX`, `BB4.NSX`는 원본과 같아 그대로 유지한다.
+배포 버전은 `2026.12.29`이며 PC-98 공용 폰트와 캡처 5장을 사용한다.
+
+```powershell
+node test/injuu-genmu-2-hdi.js C:\work_han\workspace5 .tmp\genmu2-original.hdi
+```
+
+두 번째 인수는 제공된 ZIP에서 추출한 원본 HDI다. 모든 한글판 파일 5개의 일치,
+원본 폴더 10개와 HDI 일치, 나머지 52개 HDI 파일 및 원본 보존을 검증한다.
+확인용 ZIP은 `.tmp/injuu-genmu-2-patched.zip`이며 에뮬레이터 실행은 별도 확인한다.
+
 ### 화선궁 - 라이카 HDI 및 직접 파일 패치
 
 `raika-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.
