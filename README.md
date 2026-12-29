@@ -58,7 +58,9 @@ HDI 파일 및 원본 보존을 검증한다. 확인용 ZIP은 `.tmp/raika-patch
 `injuu-genmu-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.
 지원 원본은 `Ringer Bell/Injuu Genmu/Injuu Genmu [HD]`이며 원본 HDI의
 `GENMU` 폴더에서 `GENM.EXE`, `GENM1.NSX`, `GENM2.NSX` 3개 파일을 검사한다.
-배포 버전은 `2026.12.28`이며 PC-98 공용 ThinDungGeunMo 폰트와 캡처 5장을 사용한다.
+배포 버전은 `2026.12.29`이며 이름 미입력 메시지 수정과 한글화 참여자 소울님 추가를 반영했다.
+기존 원본과 이번 `jpn-pc98`의 별도 `GENM2.NSX`를 모두 지원한다.
+PC-98 공용 ThinDungGeunMo 폰트와 캡처 5장을 사용한다.
 
 ```powershell
 node test/injuu-genmu-hdi.js C:\work_han\workspace4

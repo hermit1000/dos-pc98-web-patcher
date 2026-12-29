@@ -4,19 +4,20 @@ const {HdiImage}=require('../src/hdi'),{applyVcdiff}=require('../src/vcdiff'),{c
 const game=require('../games/injuu-genmu-pc98/game.json'),manifest=require('../packages/injuu-genmu-pc98/manifest.json');
 const source=process.argv[2];if(!source)throw Error('Usage: node test/injuu-genmu-hdi.js <source-folder>');
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-const original=fs.readFileSync(path.join(source,'Injuu Genmu.hdi')),before=hash(original),base=new HdiImage(original),image=new HdiImage(original);
+const inputPath=process.argv[3]||path.join(source,'Injuu Genmu.hdi');
+const original=fs.readFileSync(inputPath),before=hash(original),base=new HdiImage(original),image=new HdiImage(original);
 assert.deepEqual(game.patchModes,['hdi','files']);assert.equal(manifest.targets.length,3);
 for(const name of fs.readdirSync(path.join(source,'jpn-pc98-original'))){const e=base.files.find(e=>e.path==='GENMU/'+name);assert.ok(e,name);assert.equal(hash(base.read(e)),hash(fs.readFileSync(path.join(source,'jpn-pc98-original',name))),name);}
 assert.deepEqual(new Set(manifest.targets.map(t=>t.path)),new Set(fs.readdirSync(path.join(source,'kor-pc98'))));
 for(const t of manifest.targets){const e=image.files.find(e=>e.path==='GENMU/'+t.path),bytes=image.read(e);assert.equal(bytes.length,t.originalSize);assert.equal(hash(bytes),t.originalSha256);const out=applyVcdiff(bytes,fs.readFileSync(path.join(__dirname,'../packages/injuu-genmu-pc98',t.patch)),t.patchedSize);assert.equal(out.length,t.patchedSize);assert.equal(hash(out),t.patchedSha256);assert.deepEqual(Buffer.from(out),fs.readFileSync(path.join(source,'kor-pc98',t.path)));image.write(e,out);}
 const version=new TextEncoder().encode(`${game.title}\r\nPatch ${manifest.patchVersion}\r\n`);image.putVersion(image.files.find(e=>e.path==='GENMU/GENM.EXE'),version);
 const reopened=new HdiImage(image.bytes);
-for(const e of base.files){const target=manifest.targets.find(t=>'GENMU/'+t.path===e.path);assert.equal(hash(reopened.read(reopened.files.find(x=>x.path===e.path))),target?.patchedSha256||hash(base.read(e)),e.path);}
+for(const e of base.files){const target=manifest.targets.find(t=>'GENMU/'+t.path===e.path);assert.equal(hash(reopened.read(reopened.files.find(x=>x.path===e.path))),e.path==='GENMU/KPATCH.TXT'?hash(version):target?.patchedSha256||hash(base.read(e)),e.path);}
 assert.deepEqual(reopened.read(reopened.files.find(e=>e.path==='GENMU/KPATCH.TXT')),version);
-assert.equal(hash(fs.readFileSync(path.join(source,'Injuu Genmu.hdi'))),before);
-const entries=[{name:'injuu-genmu-korean-2026.12.28.hdi',data:image.bytes}];
+assert.equal(hash(fs.readFileSync(inputPath)),before);
+const entries=[{name:`injuu-genmu-korean-${manifest.patchVersion}.hdi`,data:image.bytes}];
 for(const a of manifest.sharedAssets){const bytes=fs.readFileSync(path.join(__dirname,'..',a.source));assert.equal(bytes.length,a.size);assert.equal(hash(bytes),a.sha256);assert.equal(hash(fs.readFileSync(path.join(source,a.fileName))),a.sha256);entries.push({name:a.fileName,data:bytes});}
 for(const shot of game.screenshots){const bytes=fs.readFileSync(path.join(__dirname,'..',shot.src));assert.equal(bytes.subarray(1,4).toString(),'PNG');assert.equal(bytes.readUInt32BE(16),640);assert.equal(bytes.readUInt32BE(20),400);}
-entries.push({name:'KPATCH.TXT',data:version},{name:'PATCH-README.txt',data:new TextEncoder().encode('Use the new HDI and configure ThinDungGeunMo.bmp as the emulator font. The original HDI is unchanged. Patch version: 2026.12.28.\r\n')});
+entries.push({name:'KPATCH.TXT',data:version},{name:'PATCH-README.txt',data:new TextEncoder().encode(`Use the new HDI and configure ThinDungGeunMo.bmp as the emulator font. The original HDI is unchanged. Patch version: ${manifest.patchVersion}.\r\n`)});
 fs.mkdirSync(path.join(__dirname,'../.tmp'),{recursive:true});fs.writeFileSync(path.join(__dirname,'../.tmp/injuu-genmu-patched.zip'),createZip(entries));
-console.log(`All 3 patches match Korean files; all 7 original folder files match HDI; ${base.files.length-3} other HDI files preserved; original unchanged; font and 5 screenshots verified. ZIP: .tmp/injuu-genmu-patched.zip`);
+console.log(`All 3 patches match Korean files; all 7 original folder files match HDI; ${base.files.filter(e=>e.path!=='GENMU/KPATCH.TXT'&&!manifest.targets.some(t=>'GENMU/'+t.path===e.path)).length} other HDI files preserved; original unchanged; font and 5 screenshots verified. ZIP: .tmp/injuu-genmu-patched.zip`);

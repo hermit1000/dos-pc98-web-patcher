@@ -9,8 +9,8 @@
   "genre": "화투",
   "year": "1993",
   "release": "1993-12-15",
-  "version": "2026.12.28",
-  "date": "2026.12.28",
+  "version": "2026.12.29",
+  "date": "2026.12.29",
   "original": "일본어 HD",
   "status": "배포 중",
   "files": 3,
@@ -34,10 +34,11 @@
     { "src": "games/injuu-genmu-pc98/images/screen-5.png", "alt": "음수환몽 족보와 코이코이 선택 화면", "caption": "족보 및 진행 선택" }
   ],
   "history": [
+    { "date": "2026.12.29", "version": "업데이트", "note": "이름 미입력 메시지 수정 (소울님 제보)" },
     { "date": "2026.12.28", "version": "초기판", "note": "음수환몽 PC-98 한글 패치 초기 업데이트" }
   ],
   "credits": [
-    { "role": "한글화", "name": "천수도인" }
+    { "role": "한글화", "name": "천수도인, 소울님" }
   ],
   "references": [
     { "type": "legacy-post", "url": "https://cafe.naver.com/koeimod/1034" }

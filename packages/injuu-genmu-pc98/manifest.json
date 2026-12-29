@@ -1,8 +1,8 @@
 {
   "format": "folder-patch-v1",
   "game": "음수환몽",
-  "patchVersion": "2026.12.28",
-  "createdAt": "2026-12-28T02:24:49.575Z",
+  "patchVersion": "2026.12.29",
+  "createdAt": "2026-12-29T00:00:00+09:00",
   "targets": [
     {
       "path": "GENM.EXE",
@@ -10,7 +10,7 @@
       "originalSize": 148625,
       "patchedSize": 148625,
       "originalSha256": "3cddf782ed4a589a9011c394962a84e0bb20f39d168a52dc0fff4b0f74b4aa81",
-      "patchedSha256": "55ff3a475ac4dd926814980588185643b52095567847253874d246c4207c547e"
+      "patchedSha256": "56e977a370747416813749661a38415c0fd2a604f05b24c57e3647e911146e0e"
     },
     {
       "path": "GENM1.NSX",
@@ -26,7 +26,14 @@
       "originalSize": 1234293,
       "patchedSize": 1233914,
       "originalSha256": "354a72cfc274aee4c1c25430fff5510746209b632630f651270533a6ba6c4e1e",
-      "patchedSha256": "4e78d4ddec8aab992a306668aaa5a3fe06683536d0502367fb14e65194c513c6"
+      "patchedSha256": "4e78d4ddec8aab992a306668aaa5a3fe06683536d0502367fb14e65194c513c6",
+      "sourceVariants": [
+        {
+          "originalSize": 1234316,
+          "originalSha256": "4d5e4f2f310aa09c4103223706313ceaf972b40294e4efe4b226807916324b16",
+          "patch": "patches/GENM2.NSX.alternate.xdelta"
+        }
+      ]
     }
   ],
   "sharedAssets": [
