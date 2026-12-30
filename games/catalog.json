@@ -1,5 +1,23 @@
 [
   {
+    "id": "crusher-joe-pc98",
+    "title": "크러셔 조 - 환락 행성의 음모",
+    "originalTitle": "クラッシャージョウ ~ 歓楽惑星の陰謀",
+    "englishTitle": "Crusher Joe - Kanraku Wakusei no Inbou",
+    "developer": "Family Soft",
+    "platform": "PC-98",
+    "genre": "전략 시뮬레이션",
+    "year": "1994",
+    "release": "1994-10-07",
+    "version": "2026.12.30",
+    "date": "2026.12.30",
+    "status": "배포 중",
+    "palette": "blue",
+    "mark": "CJ",
+    "cover": "games/crusher-joe-pc98/images/cover.png",
+    "data": "games/crusher-joe-pc98/game.json"
+  },
+  {
     "id": "injuu-genmu-2-pc98",
     "title": "음수환몽2 - 브레인 버스트!!",
     "originalTitle": "淫獣幻夢2 ~ Brain Burst!!",

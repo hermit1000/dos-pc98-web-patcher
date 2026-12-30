@@ -1,0 +1,669 @@
+{
+  "format": "folder-patch-v1",
+  "game": "크러셔 조 - 환락 행성의 음모",
+  "patchVersion": "2026.12.30",
+  "createdAt": "2026-12-30T06:14:15.728Z",
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "CJ_CONF.DAG",
+      "patch": "patches/CJ_CONF.DAG.xdelta",
+      "originalSize": 20126,
+      "patchedSize": 19865,
+      "originalSha256": "537349398d415a9531062d0b3868fe19f99c77dd5e910ef572a2dbbcd3a36df4",
+      "patchedSha256": "34e6d9fb6f5a74d7451668f8e5459b56eba8764d3886ddc81dd5dec3cd028032"
+    },
+    {
+      "path": "CJ_CONF.GKL",
+      "patch": "patches/CJ_CONF.GKL.xdelta",
+      "originalSize": 2019,
+      "patchedSize": 2019,
+      "originalSha256": "7240310d6c43b7d5302e011be55f1773a16d628ac069d57bd62c0d6529f11666",
+      "patchedSha256": "a677b02d29a5c1936c556e0cb4a847fc5ad7ed8545e28a9d3a98630f07c29ef7"
+    },
+    {
+      "path": "CJ_OPEN.DAG",
+      "patch": "patches/CJ_OPEN.DAG.xdelta",
+      "originalSize": 15437,
+      "patchedSize": 15361,
+      "originalSha256": "f405fde84c9e13d66fe7ab78fc7ded2210923bf8a7a4cfa8018997668b9cf88e",
+      "patchedSha256": "299208c2b8eeb583bd228a07600c6fa08d105ce7778c3be16c270453dab5ea70"
+    },
+    {
+      "path": "CJ_OPEN.GKL",
+      "patch": "patches/CJ_OPEN.GKL.xdelta",
+      "originalSize": 243,
+      "patchedSize": 243,
+      "originalSha256": "296cf3b6406e516cf0ca03421e8a3761c328ca5f4d88d65aa6684d6affd91cf7",
+      "patchedSha256": "c05576edb23650592398fe3974ea75c5e14bdec20f3b65457b6590265ff0d286"
+    },
+    {
+      "path": "CJ_SC01A.DAG",
+      "patch": "patches/CJ_SC01A.DAG.xdelta",
+      "originalSize": 18241,
+      "patchedSize": 16752,
+      "originalSha256": "8625214570611377d3bf9f0d61861196695cbdc9f599921a8bddb74f53e74e08",
+      "patchedSha256": "7a5fe48e61d6d70e4e12afd09f0b83a842f6e9bf22c3c3be347d938fd3395e67"
+    },
+    {
+      "path": "CJ_SC01A.GKL",
+      "patch": "patches/CJ_SC01A.GKL.xdelta",
+      "originalSize": 207,
+      "patchedSize": 207,
+      "originalSha256": "11c38899877bfa9429786b5551094938d8c2a857105b4cc65c5f11ae1e35fff5",
+      "patchedSha256": "15d4dd38bb43e59cc5b02b56f49deeac04c4aa459f009a37fcd113473236685d"
+    },
+    {
+      "path": "CJ_SC01B.DAG",
+      "patch": "patches/CJ_SC01B.DAG.xdelta",
+      "originalSize": 6668,
+      "patchedSize": 6570,
+      "originalSha256": "dc4c8ea27ad3857185013f0e145d83c70bfb4f21af1afbf345dc2d751cd84461",
+      "patchedSha256": "dd39e6f11ea1bea1d0f83a604885408abb0f0d08009740db7c88d22cd0187be5"
+    },
+    {
+      "path": "CJ_SC01B.GKL",
+      "patch": "patches/CJ_SC01B.GKL.xdelta",
+      "originalSize": 201,
+      "patchedSize": 201,
+      "originalSha256": "dc4273eb2cebed61ff22a7ca3fa6d3ed684d571dc32ba1a43067aa715a85bf32",
+      "patchedSha256": "5313a28e9ae9015f446c76726b55b5bab7b1e8b8cb7e0b551f30605ef68bc88a"
+    },
+    {
+      "path": "CJ_SC01C.DAG",
+      "patch": "patches/CJ_SC01C.DAG.xdelta",
+      "originalSize": 6960,
+      "patchedSize": 6558,
+      "originalSha256": "e316c1a976f168922bcd506ccdf412a1c9fb1c0e4e049060d19177ff11a2b9a4",
+      "patchedSha256": "8f34b8ac89cbc13a4e31e47a5036f8bda2acfb486031d3c1efcaa2f1a0b04a17"
+    },
+    {
+      "path": "CJ_SC01C.GKL",
+      "patch": "patches/CJ_SC01C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "5ba81aa6238d39e5c97436c1ad600308d71a477aba4f259ce5026f8d86c98a93",
+      "patchedSha256": "234e1fe0e63b19a3af4613f3ab5a9c6e44a0780ae186db270387c1a6295ca2e7"
+    },
+    {
+      "path": "CJ_SC02A.DAG",
+      "patch": "patches/CJ_SC02A.DAG.xdelta",
+      "originalSize": 18896,
+      "patchedSize": 17656,
+      "originalSha256": "8918af354db8c08507498a8441b494a8b2e284cf32acc34bb26eac4c888d6794",
+      "patchedSha256": "ec031bf89f0487359bc37b17d2eb2b40218bccf4349009a5d9773678bcb406c4"
+    },
+    {
+      "path": "CJ_SC02A.GKL",
+      "patch": "patches/CJ_SC02A.GKL.xdelta",
+      "originalSize": 195,
+      "patchedSize": 195,
+      "originalSha256": "625b17541bf00cfa2417140a48bd67893fdc3a52b7737e40a4b5b21016e34d84",
+      "patchedSha256": "6ea150bc2f3c78daed1aad3dc2e3ae87b1cbc214bbb5f10d5a70e4b9dae0dac8"
+    },
+    {
+      "path": "CJ_SC02B.DAG",
+      "patch": "patches/CJ_SC02B.DAG.xdelta",
+      "originalSize": 4920,
+      "patchedSize": 4888,
+      "originalSha256": "a9b640892e250ec7deddb632a091ddd1f67c5aea9f90f9b8cf770e330fcd7020",
+      "patchedSha256": "893b0b44a2f48447ea950efff7b383720d3bcc7c1373ad6da8381c52230a8dbe"
+    },
+    {
+      "path": "CJ_SC02B.GKL",
+      "patch": "patches/CJ_SC02B.GKL.xdelta",
+      "originalSize": 148,
+      "patchedSize": 148,
+      "originalSha256": "74fc60be5bbbd397c15e59f6599125181029e10890c4d68e6a8001131e5bbf2e",
+      "patchedSha256": "829c151a10b57802982dd59e6a7b7f7228de40d3c9f832267e02cca323ccace6"
+    },
+    {
+      "path": "CJ_SC02C.DAG",
+      "patch": "patches/CJ_SC02C.DAG.xdelta",
+      "originalSize": 6709,
+      "patchedSize": 6432,
+      "originalSha256": "1d109ee5974c9e032dcbde390a87f9fc94a2d7cb650c7a85b2048cb672753256",
+      "patchedSha256": "cc8cbc70de7581d337ed756a38484d334785f0a66b7938d92b6b2ddba22da3b2"
+    },
+    {
+      "path": "CJ_SC02C.GKL",
+      "patch": "patches/CJ_SC02C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "dcdea161a1ecb938e3319907be19e5e16478928c2936a7be111e3e2706beceb9",
+      "patchedSha256": "603a7e7f1cd5c6ba47d1a8b73a6cbd3d6eaf29b3b90a4d767ee3ec73cef5d35e"
+    },
+    {
+      "path": "CJ_SC03A.DAG",
+      "patch": "patches/CJ_SC03A.DAG.xdelta",
+      "originalSize": 9535,
+      "patchedSize": 8908,
+      "originalSha256": "090b66cf086ea0e1607df6c6d27b0149e179564b75725cf05469a4ba535f4757",
+      "patchedSha256": "2a680adc7e31c43756ebe4db366d4d16570f2bc07c9267069e160ac0e2fc57af"
+    },
+    {
+      "path": "CJ_SC03A.GKL",
+      "patch": "patches/CJ_SC03A.GKL.xdelta",
+      "originalSize": 87,
+      "patchedSize": 87,
+      "originalSha256": "fcd32cf74c10b2d95653f8787747a123e03bcc767eee2fd2c972f8cc4646dd22",
+      "patchedSha256": "c574c01d3ea8ff1ed5d557eb8581194e95a0d7092dd099571d550c7cfb5d84f9"
+    },
+    {
+      "path": "CJ_SC03B.DAG",
+      "patch": "patches/CJ_SC03B.DAG.xdelta",
+      "originalSize": 4499,
+      "patchedSize": 4470,
+      "originalSha256": "189c73de9842ae179fd6ee2e5356bbbc8716f480fce8992d65e5c225e1838090",
+      "patchedSha256": "49159fcad769a2e2b028a742a4fba96148063e0d34bdfeff3041831d359ac94b"
+    },
+    {
+      "path": "CJ_SC03B.GKL",
+      "patch": "patches/CJ_SC03B.GKL.xdelta",
+      "originalSize": 190,
+      "patchedSize": 190,
+      "originalSha256": "b2d43c6e6b79d88ce3d4771744c47793c46431b380cee4becb9e5530d50da026",
+      "patchedSha256": "fbb32bd314bf6f23d5a638bad5ba6542fdbcac9a001ec22e08a4b8c7f2cde408"
+    },
+    {
+      "path": "CJ_SC03C.DAG",
+      "patch": "patches/CJ_SC03C.DAG.xdelta",
+      "originalSize": 7434,
+      "patchedSize": 7126,
+      "originalSha256": "afd00149a42884f20a5ea8c62e103ddbab188c29cd371b348df2d6f035153920",
+      "patchedSha256": "1f7de891d4cde8a1661e9452005143c6f50098364c3faf69b1339979e4e35027"
+    },
+    {
+      "path": "CJ_SC03C.GKL",
+      "patch": "patches/CJ_SC03C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "d83230c8ce8b403033ddbc6f1a504eacb9beac9be988eae75d145fcf5c711e14",
+      "patchedSha256": "8904b7410718a5afe3bf6290168098ba291c8ba982f2f243e07878e7ab583934"
+    },
+    {
+      "path": "CJ_SC04A.DAG",
+      "patch": "patches/CJ_SC04A.DAG.xdelta",
+      "originalSize": 15838,
+      "patchedSize": 15027,
+      "originalSha256": "a14a1b96e59a77e15cbff6510d4936cd3907a5f99228c3e866eb860be13456d1",
+      "patchedSha256": "8e8859e34fa0643461abdb42b8486b00002bbe33a83b7ddfa22bd9c06d67a5f3"
+    },
+    {
+      "path": "CJ_SC04A.GKL",
+      "patch": "patches/CJ_SC04A.GKL.xdelta",
+      "originalSize": 159,
+      "patchedSize": 159,
+      "originalSha256": "eb7a71e2a5c9c0d53fdac80b73128014c363e2d09ea690979d03030c859f075a",
+      "patchedSha256": "c91602471dca114296ac79bfc2e91e0ef574c27c15297db3895449ea1a7d8ea0"
+    },
+    {
+      "path": "CJ_SC04B.DAG",
+      "patch": "patches/CJ_SC04B.DAG.xdelta",
+      "originalSize": 4749,
+      "patchedSize": 4716,
+      "originalSha256": "6a5a022a19d39b3d193d8a87d149b7a416882c1409c799b2e865ed6d8bedad5f",
+      "patchedSha256": "c450ef20118a8697e4a78287d8618728d87a098e207337b2cf926569c277e966"
+    },
+    {
+      "path": "CJ_SC04B.GKL",
+      "patch": "patches/CJ_SC04B.GKL.xdelta",
+      "originalSize": 148,
+      "patchedSize": 148,
+      "originalSha256": "76ec189927731fae1e78f68123950c59abd0d8124ee1323306f05ec2b4b8fae6",
+      "patchedSha256": "0d879958d52162ea4fe7a4be247a8e0cb73e1583f8c4f2776e6a8059b20c2ee3"
+    },
+    {
+      "path": "CJ_SC04C.DAG",
+      "patch": "patches/CJ_SC04C.DAG.xdelta",
+      "originalSize": 5573,
+      "patchedSize": 5420,
+      "originalSha256": "c3eb18eabc13ea01ab36be2e78575fab09305eb08334aa4b0317f3660ac8700c",
+      "patchedSha256": "7c598efd51d1f1d6219b075a0833cfd7dc9093cee62333eb890df9c0862c2126"
+    },
+    {
+      "path": "CJ_SC04C.GKL",
+      "patch": "patches/CJ_SC04C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "94f9eaf7bd36b48155ba4fe0bb1df9a709bd142bc1fc498118ad97a06e3d670d",
+      "patchedSha256": "46e8121df05190049084d67d6930321cb340fef059574f95cbc8c1a7b8fc6f3b"
+    },
+    {
+      "path": "CJ_SC05A.DAG",
+      "patch": "patches/CJ_SC05A.DAG.xdelta",
+      "originalSize": 4063,
+      "patchedSize": 3805,
+      "originalSha256": "0665c46bcaf554454452465f1262f7fb051b025cd1d7b20f44d647458a35c9c1",
+      "patchedSha256": "41b3a174a8ff133df55627002d064d2d6c9d47fe5722ca3a9fee14a4fa811357"
+    },
+    {
+      "path": "CJ_SC05A.GKL",
+      "patch": "patches/CJ_SC05A.GKL.xdelta",
+      "originalSize": 87,
+      "patchedSize": 87,
+      "originalSha256": "d38c14386e855d8e61d63d099c74529d6bcaa086eba5fb1602b473f3abf5f544",
+      "patchedSha256": "9ee75c489a0816fe1ee6186b449c7acdcdf7992dc68b13d327d7b6e150f9e31b"
+    },
+    {
+      "path": "CJ_SC05B.DAG",
+      "patch": "patches/CJ_SC05B.DAG.xdelta",
+      "originalSize": 6671,
+      "patchedSize": 6556,
+      "originalSha256": "55e293774568d257908ac3316812439b2e2fd1e2e08676b5e2b06dc4f566a33b",
+      "patchedSha256": "caafe548a3aa20afc4241abffd35c2c2269d5b2079673f36bad818559dcfc282"
+    },
+    {
+      "path": "CJ_SC05B.GKL",
+      "patch": "patches/CJ_SC05B.GKL.xdelta",
+      "originalSize": 190,
+      "patchedSize": 190,
+      "originalSha256": "d6c76b345bee8e51ea6cd419ed7075a6781dc0ba441aa8bc19cda48e08a64238",
+      "patchedSha256": "e49001011473d8881effd500cabba6196b3848992c2bb46dc983c5f4de920baf"
+    },
+    {
+      "path": "CJ_SC05C.DAG",
+      "patch": "patches/CJ_SC05C.DAG.xdelta",
+      "originalSize": 5060,
+      "patchedSize": 4922,
+      "originalSha256": "6a372a7e57ba1337bff87d41f8ce80624ba46d551fa85f0288ec629a50cdc444",
+      "patchedSha256": "c50187f53a2a99992bd2f345ea38be6933bfc6ca17a6b9b7e806b6f12290b1c2"
+    },
+    {
+      "path": "CJ_SC05C.GKL",
+      "patch": "patches/CJ_SC05C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "4c942417e802563d916802019dedbd331ad96c971e5cefe34499839ee9abb55e",
+      "patchedSha256": "c2a341a543ea838ce5ab57f54558a9ad325ed6cec0d32c852ced23c1d45447a5"
+    },
+    {
+      "path": "CJ_SC07A.DAG",
+      "patch": "patches/CJ_SC07A.DAG.xdelta",
+      "originalSize": 9531,
+      "patchedSize": 8923,
+      "originalSha256": "a89bab1818adf142fc2e011c4181a09d3d6fd64e1fc1734197de55db5f22e9b4",
+      "patchedSha256": "dc6467c708e7ec929271171790bb7064e7869172a02b8623b3fee12deaa08442"
+    },
+    {
+      "path": "CJ_SC07A.GKL",
+      "patch": "patches/CJ_SC07A.GKL.xdelta",
+      "originalSize": 159,
+      "patchedSize": 159,
+      "originalSha256": "0d6750559023d15b40125552ac00343e9d37299d016153ed27941c2f0e636027",
+      "patchedSha256": "d844044a511ed78232b91cf0b3c274252b7a90508d3ad7846547f417248ddea6"
+    },
+    {
+      "path": "CJ_SC07B.DAG",
+      "patch": "patches/CJ_SC07B.DAG.xdelta",
+      "originalSize": 7854,
+      "patchedSize": 7671,
+      "originalSha256": "1ae35e6dca80c9da9a7f4d87e18a9ad59673da736373b87862b2baeb00e6c618",
+      "patchedSha256": "4737e2561a185fcc8da6e73dfa57d5617014819e750f9829686d80905b8d3e36"
+    },
+    {
+      "path": "CJ_SC07B.GKL",
+      "patch": "patches/CJ_SC07B.GKL.xdelta",
+      "originalSize": 190,
+      "patchedSize": 190,
+      "originalSha256": "22f5ccd7542343f6f466808a0bf0ee142025fc1265730e800442d0c1014bfd9c",
+      "patchedSha256": "e6756e66156c5044e9b7c81e64094d111c838ac06179deaccdecfb0f2f9a228f"
+    },
+    {
+      "path": "CJ_SC07C.DAG",
+      "patch": "patches/CJ_SC07C.DAG.xdelta",
+      "originalSize": 10033,
+      "patchedSize": 9466,
+      "originalSha256": "13068e6b00374d212f226233b95f4d99cde533afeed767e198164fb0228946a5",
+      "patchedSha256": "e865440517a1e7a1491b0bb19ea6b41705a1b3ec89b3802daf5f040fccd6ff5b"
+    },
+    {
+      "path": "CJ_SC07C.GKL",
+      "patch": "patches/CJ_SC07C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "aaa1b92cc8e5e66b1468c58dfdc888c1b8554d2577ebe6a98f9532dce0fe337b",
+      "patchedSha256": "e169e30828836fe9f124eeafbd89a0d96e151d06d210a5c8c62dd3dca83451cd"
+    },
+    {
+      "path": "CJ_SC08A.DAG",
+      "patch": "patches/CJ_SC08A.DAG.xdelta",
+      "originalSize": 6211,
+      "patchedSize": 5863,
+      "originalSha256": "702056e9e3de12f596a02fd54372064b07e3d84673549d7b7a3b8a76534fd59f",
+      "patchedSha256": "46290654537c703c44236899c7b6cad1868fe6882d6ac957cbe679edf81b12d7"
+    },
+    {
+      "path": "CJ_SC08A.GKL",
+      "patch": "patches/CJ_SC08A.GKL.xdelta",
+      "originalSize": 87,
+      "patchedSize": 87,
+      "originalSha256": "495ed4e23c50ec9f9900aef5aaded68ca53bf10ee0b4a892da8e7720527bd086",
+      "patchedSha256": "2ccb6f1c74d0e7826764e21fce70751ba5acf91ae3876c5218a3f9a94af2b471"
+    },
+    {
+      "path": "CJ_SC08B.DAG",
+      "patch": "patches/CJ_SC08B.DAG.xdelta",
+      "originalSize": 4738,
+      "patchedSize": 4707,
+      "originalSha256": "9b0fdaaa8011bd20558696c1b583229b179ed7ac377a6bb360aaf953a187ae51",
+      "patchedSha256": "717dcc957d8193de5b59d7a35538eb89d8b19a6749fabd52e62ded43dceea4ae"
+    },
+    {
+      "path": "CJ_SC08B.GKL",
+      "patch": "patches/CJ_SC08B.GKL.xdelta",
+      "originalSize": 148,
+      "patchedSize": 148,
+      "originalSha256": "a2d68002b2b03a6dba4c56e2bb68ff129ac3da211d7105c55c05c49f293ff775",
+      "patchedSha256": "dd0e36585362b6584ef97c7508213f90a5a4c9eaa7d0c6ef3991ca7276e8a494"
+    },
+    {
+      "path": "CJ_SC08C.DAG",
+      "patch": "patches/CJ_SC08C.DAG.xdelta",
+      "originalSize": 6724,
+      "patchedSize": 6491,
+      "originalSha256": "9bf1c3b49381a4a6b267984f014b1855015b57e391ee22e1999d3b453fe1e8f8",
+      "patchedSha256": "6774a9e3dd6b7930df69ef52233aba64ee27095e30116db36c809587d677285f"
+    },
+    {
+      "path": "CJ_SC08C.GKL",
+      "patch": "patches/CJ_SC08C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "1405fb6771b5fb7bbb200944b4ac7fb2132f013ecfb0e20118b428c3b71307ae",
+      "patchedSha256": "450d15a3d295b76cafd3c48c6feb987c0868629a37b627564d0a33ac97217eaf"
+    },
+    {
+      "path": "CJ_SC10A.DAG",
+      "patch": "patches/CJ_SC10A.DAG.xdelta",
+      "originalSize": 2796,
+      "patchedSize": 2727,
+      "originalSha256": "eff8479a30d92fec8b41815c0b1988c54c01c0fb9402db077d4828b9520b4f02",
+      "patchedSha256": "3af1436d8958259cbb2b667270204ca7baa759b69f0f710832f0953dd9deb294"
+    },
+    {
+      "path": "CJ_SC10A.GKL",
+      "patch": "patches/CJ_SC10A.GKL.xdelta",
+      "originalSize": 87,
+      "patchedSize": 87,
+      "originalSha256": "61e1e27a634a7c8c59c536234897efadded96d41da71981027e668a6799276bb",
+      "patchedSha256": "729b7c028fed46fe15190527c6b603fcdccf65a5dced1dc865fc7d3bcf1c9fbf"
+    },
+    {
+      "path": "CJ_SC10B.DAG",
+      "patch": "patches/CJ_SC10B.DAG.xdelta",
+      "originalSize": 7191,
+      "patchedSize": 7066,
+      "originalSha256": "58ff580dc4c0fb6c1950000c3727063c035920aa11810555b0b32e0f19b5af99",
+      "patchedSha256": "11ef18bfd273bd08f19514bea65a8e91402df1adb523c479e6f990a7a82c1f4e"
+    },
+    {
+      "path": "CJ_SC10B.GKL",
+      "patch": "patches/CJ_SC10B.GKL.xdelta",
+      "originalSize": 190,
+      "patchedSize": 190,
+      "originalSha256": "81fc375f929503f87bee0cf81a72bdb98bc655de7ecf4191c66c6d0350b9d3c1",
+      "patchedSha256": "cd251b04d5d7d6de575c0ef51fbfcee98879624dc4bc4e9a5c8baae8889142fe"
+    },
+    {
+      "path": "CJ_SC10C.DAG",
+      "patch": "patches/CJ_SC10C.DAG.xdelta",
+      "originalSize": 6873,
+      "patchedSize": 6545,
+      "originalSha256": "a1b102a3c1208822d8af9c9776a7b800342aa871078a2af93c8eda908d264b00",
+      "patchedSha256": "c2e34aa09ea2a1174d56045941e11b5faf726126215ce637c16966bee705a93d"
+    },
+    {
+      "path": "CJ_SC10C.GKL",
+      "patch": "patches/CJ_SC10C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "62a3da0ba8bb41d381850dd27dc0556aedd8f99320cb8a4606fa4762ff46cff3",
+      "patchedSha256": "49ca5483cef9544682eee238e305487501a9ec33fa24c4d8e2f3a2b146470ddb"
+    },
+    {
+      "path": "CJ_SC11A.DAG",
+      "patch": "patches/CJ_SC11A.DAG.xdelta",
+      "originalSize": 5773,
+      "patchedSize": 5439,
+      "originalSha256": "a8f73fa4d5c372891d707529c230d645525ff8120c77dd6e0d962cb2c6690e0b",
+      "patchedSha256": "e7b9da6496ae607a95e9c9e4e69cda0d8cde6d2eda2628dbe88f7992236f861b"
+    },
+    {
+      "path": "CJ_SC11A.GKL",
+      "patch": "patches/CJ_SC11A.GKL.xdelta",
+      "originalSize": 87,
+      "patchedSize": 87,
+      "originalSha256": "8a0e3fd3cedb6419482c6264740f63aeb582f6e501c33c60c2154b3f853113cc",
+      "patchedSha256": "21243da7eb233e5fc48b5d8aaedc9293fc080735d92b4400fba489e288a5de3a"
+    },
+    {
+      "path": "CJ_SC11B.DAG",
+      "patch": "patches/CJ_SC11B.DAG.xdelta",
+      "originalSize": 6710,
+      "patchedSize": 6678,
+      "originalSha256": "175bd99d5c4d88b54d1f854a7eaab2e18ba74e8a16b321998e5fd25472e9b29d",
+      "patchedSha256": "96329d64cd069b13ee8cbd5ff056c1a67e30a93f5e589fa803feaf77b06cf4c4"
+    },
+    {
+      "path": "CJ_SC11B.GKL",
+      "patch": "patches/CJ_SC11B.GKL.xdelta",
+      "originalSize": 218,
+      "patchedSize": 218,
+      "originalSha256": "88c3408dd170e1115f8c52f9624eb22317cc25a4397323232f44460de7d56963",
+      "patchedSha256": "0b93cdca2fb5c1f3505558060a1fd6efbbc3aa107c2a96cc4f5597c04b89794a"
+    },
+    {
+      "path": "CJ_SC11C.DAG",
+      "patch": "patches/CJ_SC11C.DAG.xdelta",
+      "originalSize": 4021,
+      "patchedSize": 3969,
+      "originalSha256": "ed07a31258c2fc9d339f174e144dbab6dfd95ba8860ca4c41d783b08cc4a43e8",
+      "patchedSha256": "1346256797eec339569f8172cb25028ed87d098d106cb89ab03e92027fa69f9a"
+    },
+    {
+      "path": "CJ_SC11C.GKL",
+      "patch": "patches/CJ_SC11C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "8171244906327b69c9f94308d1128bd21663ea9fabd136eac8ea20e859a6f287",
+      "patchedSha256": "d66ef22b9774db413eb2d824ec0ee74b4e0df3f1c50ee78ddaefd6655c142527"
+    },
+    {
+      "path": "CJ_SC12A.DAG",
+      "patch": "patches/CJ_SC12A.DAG.xdelta",
+      "originalSize": 5562,
+      "patchedSize": 5209,
+      "originalSha256": "3f038866c203628544f3333d875e67f1e98e6cb50f5156a4853e181917b0a3dc",
+      "patchedSha256": "a75a7deef017b7e5f2e6c134a467eaf8b4d9384e7278b192f4141e030c88933b"
+    },
+    {
+      "path": "CJ_SC12A.GKL",
+      "patch": "patches/CJ_SC12A.GKL.xdelta",
+      "originalSize": 87,
+      "patchedSize": 87,
+      "originalSha256": "ebd7af0c5fcb59e84c6d326290bd36bb0bda54350a799a2b64d156a5dce8040c",
+      "patchedSha256": "d7a9a7f584538f812fcf36522a88878ecadb1179b3a8abc5563e55d04c65d74e"
+    },
+    {
+      "path": "CJ_SC12B.DAG",
+      "patch": "patches/CJ_SC12B.DAG.xdelta",
+      "originalSize": 7117,
+      "patchedSize": 7018,
+      "originalSha256": "e5fbc683ee8b545dee75776e4d14b7f3ed532e051801bcebdd887f26724dc1f7",
+      "patchedSha256": "1780fd70a9a9f73fb5ca75f167445b0e5fd3f763bcf5f79d65e3587d23a64c52"
+    },
+    {
+      "path": "CJ_SC12B.GKL",
+      "patch": "patches/CJ_SC12B.GKL.xdelta",
+      "originalSize": 190,
+      "patchedSize": 190,
+      "originalSha256": "7bdcab8c409cdc644c1209ed3d4576e97b1e65d3ee71656226358a7517a3bce3",
+      "patchedSha256": "2bf29cf5abc539acab3cb6f55b0ef37d14a688453058b735c52737b89309380b"
+    },
+    {
+      "path": "CJ_SC12C.DAG",
+      "patch": "patches/CJ_SC12C.DAG.xdelta",
+      "originalSize": 8274,
+      "patchedSize": 7835,
+      "originalSha256": "142c8b071f25b07aeb56184779e16dddee3b0b5fb42f7fec9a59ab4c5271496a",
+      "patchedSha256": "d4fbbc44851393635f3172b32f731a45b33c5a4af54902c4a13c93a7415dee40"
+    },
+    {
+      "path": "CJ_SC12C.GKL",
+      "patch": "patches/CJ_SC12C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "c244b59bf541703f002bdaf727a3e104418e207c679db2e85647a77ec6f550f8",
+      "patchedSha256": "73ab72dbf19b0081bfa7fad78edaedcb6696885d3f374ff274d36827fc43e490"
+    },
+    {
+      "path": "CJ_SC14B.DAG",
+      "patch": "patches/CJ_SC14B.DAG.xdelta",
+      "originalSize": 9736,
+      "patchedSize": 9368,
+      "originalSha256": "84082104f400449704da503635225414b598d5af900d26a91ef6890aa3b65398",
+      "patchedSha256": "cecd1054f78f425ca22e24e1901782cdd543a083454906f669ade0147ff7d5ce"
+    },
+    {
+      "path": "CJ_SC14B.GKL",
+      "patch": "patches/CJ_SC14B.GKL.xdelta",
+      "originalSize": 190,
+      "patchedSize": 190,
+      "originalSha256": "e0951f522652874e7413fe48f0cc3bcabce1685bf95bcd72ad09bde4fbcde17f",
+      "patchedSha256": "5015051fd83db6f8a4b0e62ef6b659777c236f3ae485b1cde9be3471b2596ccd"
+    },
+    {
+      "path": "CJ_SC14C.DAG",
+      "patch": "patches/CJ_SC14C.DAG.xdelta",
+      "originalSize": 5092,
+      "patchedSize": 4963,
+      "originalSha256": "f95bb14b4338ae90ee1f910c67b79c66b52701fb556a08ee3124268b1532e461",
+      "patchedSha256": "d63a037983a0cdf430f00dce9d0a5692a6b4cbe3eb4b98f36a33c5743afc1690"
+    },
+    {
+      "path": "CJ_SC14C.GKL",
+      "patch": "patches/CJ_SC14C.GKL.xdelta",
+      "originalSize": 171,
+      "patchedSize": 171,
+      "originalSha256": "d71d9e4ee08cf43118f98cc0925f1b4bb6fdb86770e40a85d6fa03347123459d",
+      "patchedSha256": "d2de44ea55e70a3045b39c95f2c3a4412ec56faa9a935aa2a08b43128b7ba6ad"
+    },
+    {
+      "path": "CJ_SC15A.DAG",
+      "patch": "patches/CJ_SC15A.DAG.xdelta",
+      "originalSize": 3636,
+      "patchedSize": 3445,
+      "originalSha256": "9825b548646d52792eff00a0aadad37d6d411ed228ef8af1db99dbe38baf9ece",
+      "patchedSha256": "fc9b880416d74e7a0b79f1b9d66cd7890f3b8ac43f93aa0607ea6df7039e1328"
+    },
+    {
+      "path": "CJ_SC15A.GKL",
+      "patch": "patches/CJ_SC15A.GKL.xdelta",
+      "originalSize": 87,
+      "patchedSize": 87,
+      "originalSha256": "518bceec5317417de9e3e6afa2d5088070d760c3883d8be04b5dbcf95b306ba4",
+      "patchedSha256": "68d3bd2e9586802161b869729a1f8f00d36794ceaeb410eb38febf939fc468a1"
+    },
+    {
+      "path": "CJ_SC15B.DAG",
+      "patch": "patches/CJ_SC15B.DAG.xdelta",
+      "originalSize": 5364,
+      "patchedSize": 5340,
+      "originalSha256": "8998c68452f636092b7d1b517a6d30eaa7d55706eb0481a5e2a27c0a6564b75a",
+      "patchedSha256": "157b13ff42adf07e56d72f4112ec3f4967fc4e6e25b502e6eb354de78633efb5"
+    },
+    {
+      "path": "CJ_SC15B.GKL",
+      "patch": "patches/CJ_SC15B.GKL.xdelta",
+      "originalSize": 190,
+      "patchedSize": 190,
+      "originalSha256": "a37bab4ab9867e96ea1ae935ee01926fc681e676ef11d462326ccd0a14356823",
+      "patchedSha256": "227fdfcb22cd92155523f9f6ab480efa1f14889e7c8d5840dee86dcadc5ac101"
+    },
+    {
+      "path": "CJ_SC15C.DAG",
+      "patch": "patches/CJ_SC15C.DAG.xdelta",
+      "originalSize": 27495,
+      "patchedSize": 26573,
+      "originalSha256": "42182e6ea2ddbdd913423003d4100a8027e3316d8e8172ce43111de75abdf864",
+      "patchedSha256": "8f01594a223696a0717aea48d55c7153454d79b3dce9dee14dca33a48bdf3d0e"
+    },
+    {
+      "path": "CJ_SC15C.GKL",
+      "patch": "patches/CJ_SC15C.GKL.xdelta",
+      "originalSize": 66,
+      "patchedSize": 66,
+      "originalSha256": "a7bbce87bcef594a5643d19286dd2f932777139aedccc10cb0cdfdb0130f7da5",
+      "patchedSha256": "d482ab8f405763a6ed5468e9d111fc761981c9c21e6d76f117aa3959151a0946"
+    },
+    {
+      "path": "CJXSD.EXE",
+      "patch": "patches/CJXSD.EXE.xdelta",
+      "originalSize": 45940,
+      "patchedSize": 104720,
+      "originalSha256": "8b1fe7d010cb035f250fcf31b3ccad318a59aa8c86a1a8cb9150bb5659dc5ce2",
+      "patchedSha256": "4916e4c383824a00d1fd0a50991343df33db9e9ccae659efaca5dc394240b0e2"
+    },
+    {
+      "path": "FULL_CNF.GKG",
+      "patch": "patches/FULL_CNF.GKG.xdelta",
+      "originalSize": 23547,
+      "patchedSize": 40057,
+      "originalSha256": "51f9d2731d72ae6b8ff7f484c906c467793fe944f83291ccc6a5b737c8267ee4",
+      "patchedSha256": "fa0c97b996d5b482b8433724cd7750c42eb29c360e5b6e2bd2e6417f043290a8"
+    },
+    {
+      "path": "FULL_TT2.GKG",
+      "patch": "patches/FULL_TT2.GKG.xdelta",
+      "originalSize": 7133,
+      "patchedSize": 11407,
+      "originalSha256": "d46e642042a9fd0b230b41f11a03955ecbd99edccf11f7ee94a17520e65f66dd",
+      "patchedSha256": "2548f3ff605c96ec828f87469a1471e2e692f1b3714933c4287f1d428f229e48"
+    },
+    {
+      "path": "MBACK.GKG",
+      "patch": "patches/MBACK.GKG.xdelta",
+      "originalSize": 24356,
+      "patchedSize": 43159,
+      "originalSha256": "c9be4f60867fe05e80264584cc75a6cc1ea7f2f418a29882b50c1f58c61dea35",
+      "patchedSha256": "35debd69fbb32798b93fd6de4365aedd77e95aec9bf5330c4cfa4ab71d8aa2ff"
+    },
+    {
+      "path": "MISSION.DAG",
+      "patch": "patches/MISSION.DAG.xdelta",
+      "originalSize": 22359,
+      "patchedSize": 21791,
+      "originalSha256": "e990544bc932f91237053a219907da29e294db9f9ec4c6df90065d5dcbdf83c6",
+      "patchedSha256": "930765807a9f4b6faeeb78663fccb4a2c82e71c12851d880f2bd7b2e807a1e6e"
+    },
+    {
+      "path": "MISSION.GKL",
+      "patch": "patches/MISSION.GKL.xdelta",
+      "originalSize": 1525,
+      "patchedSize": 1525,
+      "originalSha256": "de5240ce432617834d7a570969c29d1e5934aa564ac4873eaffbe58d520922fa",
+      "patchedSha256": "096da3a5bfe270117c7441ab1e4a35f11f85159f386724608b518a1b720d78b3"
+    },
+    {
+      "path": "NOCOPY.GKG",
+      "patch": "patches/NOCOPY.GKG.xdelta",
+      "originalSize": 7709,
+      "patchedSize": 12850,
+      "originalSha256": "329c62997f5f42dbf7993b86484a00b036412a257e8451beff1ef7699ab5300c",
+      "patchedSha256": "0afc32f0f9b29f6fc45eedd145c97693ed99aad87593ada9bc46faaf874d575b"
+    }
+  ]
+}

@@ -22,6 +22,21 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 크러셔 조 - 환락 행성의 음모 HDI 및 직접 파일 패치
+
+`crusher-joe-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.
+지원 원본은 `Family Soft/Crusher Joe - Kanraku Wakusei no Inbou/Crusher Joe - Kanraku Wakusei no Inbou [HD]`이며
+HDI의 `CJ` 폴더에서 `CJXSD.EXE`와 대사·그래픽 데이터 등 81개 변경 파일을 검사하고 패치한다.
+배포 버전은 `2026.12.30`이며 PC-98 공용 폰트와 캡처 5장을 사용한다.
+
+```powershell
+node test/crusher-joe-hdi.js C:\work_han\workspace1
+```
+
+81개 패치 결과와 한글판 일치, 원본 폴더 377개 파일과 HDI 일치, 나머지 339개
+HDI 파일 및 원본 보존을 검증한다. 확인용 ZIP은 `.tmp/crusher-joe-patched.zip`이다.
+에뮬레이터 실행은 별도 확인한다.
+
 ### 음수환몽2 - 브레인 버스트!! HDI 및 직접 파일 패치
 
 `injuu-genmu-2-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.

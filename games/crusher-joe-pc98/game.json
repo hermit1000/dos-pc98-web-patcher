@@ -1,0 +1,52 @@
+{
+  "id": "crusher-joe-pc98",
+  "title": "크러셔 조 - 환락 행성의 음모",
+  "koreanTitle": "크러셔 조 - 환락 행성의 음모",
+  "originalTitle": "クラッシャージョウ ~ 歓楽惑星の陰謀",
+  "englishTitle": "Crusher Joe - Kanraku Wakusei no Inbou",
+  "developer": "Family Soft",
+  "platform": "PC-98",
+  "genre": "전략 시뮬레이션",
+  "year": "1994",
+  "release": "1994-10-07",
+  "version": "2026.12.30",
+  "date": "2026.12.30",
+  "original": "일본어 HD",
+  "status": "배포 중",
+  "files": 81,
+  "patchModes": ["hdi", "files"],
+  "description": "PC-98용 크러셔 조 - 환락 행성의 음모 한글 패치입니다.",
+  "story": "Family Soft의 전략 시뮬레이션 게임 크러셔 조 - 환락 행성의 음모를 한글화했습니다. 원본 HDI의 CJ 폴더에서 실행 파일과 대사·그래픽 데이터 등 81개 변경 파일을 검사해 패치합니다. 한글 표시를 위해 PC-98 공용 ThinDungGeunMo 폰트를 함께 제공합니다.",
+  "folderGuide": "직접 파일 패치는 수정하지 않은 원본 게임 파일이 들어 있는 CJ 폴더를 선택하세요. HDI 패치는 원본 HDI 한 개를 선택하거나 끌어다 놓으세요.",
+  "installSteps": [
+    "1번 HDI 패치는 원본 HDI 한 개를 선택하거나 끌어다 놓습니다. 내부 게임 파일을 검사해 패치된 새 HDI와 공용 폰트를 ZIP으로 제공합니다. 원본 이미지는 변경되지 않습니다.",
+    "2번 직접 파일 패치는 원본 게임 폴더를 선택합니다. 결과 ZIP의 게임 파일과 KPATCH.TXT를 원본 게임 폴더에 복사하세요. 적용 전 원본을 백업하세요.",
+    "함께 제공되는 ThinDungGeunMo.bmp를 에뮬레이터의 폰트 설정에서 선택합니다. HDI 방식은 ZIP에 담긴 새 HDI로 실행하세요."
+  ],
+  "verifiedOriginals": [
+    {
+      "label": "Family Soft/Crusher Joe - Kanraku Wakusei no Inbou/Crusher Joe - Kanraku Wakusei no Inbou [HD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    { "src": "games/crusher-joe-pc98/images/cover.png", "alt": "크러셔 조 - 환락 행성의 음모 한글 타이틀 화면", "caption": "한글 타이틀 화면" },
+    { "src": "games/crusher-joe-pc98/images/screen-2.png", "alt": "크러셔 조 - 환락 행성의 음모 오프닝 인물 소개 화면", "caption": "오프닝 인물 소개" },
+    { "src": "games/crusher-joe-pc98/images/screen-3.png", "alt": "크러셔 조 - 환락 행성의 음모 조와 알핀의 대화 화면", "caption": "대화 화면" },
+    { "src": "games/crusher-joe-pc98/images/screen-4.png", "alt": "크러셔 조 - 환락 행성의 음모 장비 및 아이템 화면", "caption": "장비 및 아이템" },
+    { "src": "games/crusher-joe-pc98/images/screen-5.png", "alt": "크러셔 조 - 환락 행성의 음모 전술 맵과 대사 화면", "caption": "전술 맵 및 대사" }
+  ],
+  "history": [
+    { "date": "2026.12.30", "version": "초기판", "note": "크러셔 조 - 환락 행성의 음모 PC-98 한글 패치 초기 업데이트" }
+  ],
+  "credits": [
+    { "role": "한글화", "name": "천수도인" }
+  ],
+  "references": [
+    { "type": "legacy-post", "url": "https://cafe.naver.com/koeimod/1042" }
+  ],
+  "palette": "blue",
+  "mark": "CJ",
+  "cover": "games/crusher-joe-pc98/images/cover.png",
+  "package": "packages/crusher-joe-pc98/manifest.json"
+}
