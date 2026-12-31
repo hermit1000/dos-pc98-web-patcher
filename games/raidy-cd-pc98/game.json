@@ -1,0 +1,56 @@
+{
+  "id": "raidy-cd-pc98",
+  "title": "번개의 전사 라이디 (CD판)",
+  "koreanTitle": "번개의 전사 라이디 (CD판)",
+  "originalTitle": "雷の戦士ライディ",
+  "englishTitle": "Ikazuchi no Senshi Raidy",
+  "developer": "ZyX",
+  "platform": "PC-98",
+  "genre": "던전 RPG",
+  "year": "1994",
+  "release": "1994-09-20",
+  "version": "2027.01.01",
+  "date": "2027.01.01",
+  "original": "일본어 CD판",
+  "status": "배포 중",
+  "files": 3,
+  "patchModes": ["hdi"],
+  "description": "PC-98용 번개의 전사 라이디 CD판 한글 패치입니다. FD·CD 이미지는 넣지 말고 HDI 파일만 선택하면 됩니다.",
+  "story": "ZyX의 던전 RPG 번개의 전사 라이디 CD판을 한글화했습니다. CD판은 모든 대화에 음성을 지원하며, 기존 게임에서 음성 모드일 때 텍스트가 출력되지 않는 문제를 함께 수정해 음성 재생 시 텍스트도 표시되도록 개선했습니다. CD판이지만 패치 시에는 FD나 CD 이미지를 함께 넣을 필요 없이 원본 HDI 파일만 넣으면 됩니다. 원본 CD판 HDI의 LAIDI 폴더에서 MOG, ZSD, ZVA21.EXE 3개 파일을 검사해 패치하며, 한글 표시를 위해 PC-98 공용 ThinDungGeunMo 폰트를 함께 제공합니다.",
+  "folderGuide": "※ CD판이지만 FD·CD 이미지는 넣지 말고 원본 CD판 HDI 파일 한 개만 선택하거나 끌어다 놓으세요. 내부 게임 파일 3개만 검사·패치하며, CD 이미지는 패치하지 않고 실행 시 원본 그대로 연결해 사용합니다.",
+  "installSteps": [
+    "1번 HDI 패치에서 원본 CD판 HDI 파일 한 개만 선택하거나 끌어다 놓습니다. FD나 CD 이미지는 패치에 넣지 않아도 되며, 원본 이미지는 변경되지 않습니다.",
+    "실행 방법(Neko Project 기준): FD(부팅 디스크)는 FDD1, 패치된 새 HDI는 IDE #0, 원본 CD 이미지는 IDE #2에 연결하세요.",
+    "함께 제공되는 ThinDungGeunMo.bmp를 에뮬레이터의 폰트 설정에서 선택하세요."
+  ],
+  "verifiedOriginals": [
+    {
+      "label": "ZyX/Ikazuchi no Senshi Raidy/Ikazuchi no Senshi Raidy (CD version) [HD]",
+      "hashVerified": true
+    },
+    {
+      "label": "ZyX/Ikazuchi no Senshi Raidy/Ikazuchi no Senshi Raidy [CD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    { "src": "games/raidy-pc98/images/cover.png", "alt": "번개의 전사 라이디 한글 타이틀 화면", "caption": "한글 타이틀 화면" },
+    { "src": "games/raidy-pc98/images/screen-2.png", "alt": "번개의 전사 라이디 도입부 대사 화면", "caption": "도입부 대사" },
+    { "src": "games/raidy-pc98/images/screen-3.png", "alt": "번개의 전사 라이디 던전 전투 화면", "caption": "던전 전투" },
+    { "src": "games/raidy-pc98/images/screen-4.png", "alt": "번개의 전사 라이디 보스 이벤트 화면", "caption": "이벤트 화면" },
+    { "src": "games/raidy-pc98/images/screen-5.png", "alt": "번개의 전사 라이디 엔딩 대사 화면", "caption": "진행 장면" }
+  ],
+  "history": [
+    { "date": "2027.01.01", "version": "CD판 초기판", "note": "번개의 전사 라이디 PC-98 CD판 한글 패치 초기 업데이트 (음성 모드 텍스트 출력 수정 반영)" }
+  ],
+  "credits": [
+    { "role": "한글화", "name": "천수도인" }
+  ],
+  "references": [
+    { "type": "legacy-post", "url": "https://cafe.naver.com/koeimod/1044" }
+  ],
+  "palette": "amber",
+  "mark": "RD CD",
+  "cover": "games/raidy-pc98/images/cover.png",
+  "package": "packages/raidy-cd-pc98/manifest.json"
+}

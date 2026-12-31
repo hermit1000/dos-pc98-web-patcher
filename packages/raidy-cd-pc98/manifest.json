@@ -1,0 +1,45 @@
+{
+  "format": "folder-patch-v1",
+  "game": "번개의 전사 라이디 (CD판)",
+  "patchVersion": "2027.01.01",
+  "createdAt": "2026-12-31T16:31:02.237Z",
+  "sharedAssets": [
+    {
+      "id": "thin-dunggeunmo-font",
+      "type": "emulator-font",
+      "name": "ThinDungGeunMo",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
+      "fileName": "ThinDungGeunMo.bmp",
+      "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
+      "size": 524350,
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
+      "required": true
+    }
+  ],
+  "targets": [
+    {
+      "path": "MOG",
+      "patch": "patches/MOG.xdelta",
+      "originalSize": 3704692,
+      "patchedSize": 3778796,
+      "originalSha256": "b55dfc373fcdd43236aed2e9c689c142bd7836ca8728ec5ad604242a941a74c3",
+      "patchedSha256": "4ab1d4a6e26b7ef6a5d920fcd8b215f8c592a3b940ccca5d06372c2dc5858c2e"
+    },
+    {
+      "path": "ZSD",
+      "patch": "patches/ZSD.xdelta",
+      "originalSize": 221130,
+      "patchedSize": 322138,
+      "originalSha256": "6193f9d8a7526a7e686ee1df10378dab37f8965342e5215798870390146aeb54",
+      "patchedSha256": "ab9f34b7e11b9bf166482e1090b6b3a619e1ef6769e78dbdc3adff31862bdf00"
+    },
+    {
+      "path": "ZVA21.EXE",
+      "patch": "patches/ZVA21.EXE.xdelta",
+      "originalSize": 51036,
+      "patchedSize": 51036,
+      "originalSha256": "35f780c42aa25a77964891b0bc446339ac4e659171e2fbde9cd31e7ee640fa3d",
+      "patchedSha256": "c1cf96eea787ca7cefcd970d0c068a3c4848c25a75f4065917afb93c4d5b1e32"
+    }
+  ]
+}

@@ -22,6 +22,23 @@ PC-98과 IBM PC용 한국어 패치를 브라우저에서 적용하는 GitHub Pa
 
 ## 로컬 실행
 
+### 번개의 전사 라이디 FD판·CD판 HDI 패치
+
+`raidy-pc98`(일반/FD판)과 `raidy-cd-pc98`(CD판)은 모두 1번 HDI → HDI 패치만 제공한다.
+- FD판: `ZyX/Ikazuchi no Senshi Raidy/Ikazuchi no Senshi Raidy (FD version) [HD]`의 `LAIDI` 폴더에서 `MOG00`, `ZSD00`, `ZVA.EXE` 3개 파일을 검사하고 패치한다.
+- CD판: `ZyX/Ikazuchi no Senshi Raidy/Ikazuchi no Senshi Raidy (CD version) [HD]`의 `LAIDI` 폴더에서 `MOG`, `ZSD`, `ZVA21.EXE` 3개 파일을 검사하고 패치한다. CD 이미지는 패치하지 않으며, 음성 모드 시 텍스트가 출력되도록 수정했다.
+- CD판 실행(Neko Project 기준): FD는 `FDD1`, 패치된 새 HDI는 `IDE #0`, 원본 CD는 `IDE #2`에 연결한다.
+배포 버전은 `2027.01.01`이며 PC-98 공용 폰트와 캡처 5장을 두 페이지에서 함께 사용한다.
+
+```powershell
+node test/raidy-hdi.js C:\work_han\workspace4 .tmp\raidy-src
+```
+
+두 번째 인수는 원본 FD/CD HD ZIP에서 추출한 HDI가 들어 있는 폴더다.
+각 3개 패치 결과와 한글판 일치, 원본 폴더(FD 23개·CD 11개)와 HDI 일치,
+나머지 HDI 파일 및 원본 보존을 검증한다. 확인용 ZIP은 `.tmp/raidy-patched.zip`,
+`.tmp/raidy-cd-patched.zip`이며 에뮬레이터 실행은 별도 확인한다.
+
 ### 크러셔 조 - 환락 행성의 음모 HDI 및 직접 파일 패치
 
 `crusher-joe-pc98`는 1번 HDI → HDI와 2번 직접 파일 패치를 제공한다.

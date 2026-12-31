@@ -1,0 +1,52 @@
+{
+  "id": "raidy-pc98",
+  "title": "번개의 전사 라이디",
+  "koreanTitle": "번개의 전사 라이디",
+  "originalTitle": "雷の戦士ライディ",
+  "englishTitle": "Ikazuchi no Senshi Raidy",
+  "developer": "ZyX",
+  "platform": "PC-98",
+  "genre": "던전 RPG",
+  "year": "1994",
+  "release": "1994-09-20",
+  "version": "2027.01.01",
+  "date": "2027.01.01",
+  "original": "일본어 HD",
+  "status": "배포 중",
+  "files": 3,
+  "patchModes": ["hdi"],
+  "description": "PC-98용 번개의 전사 라이디 한글 패치입니다.",
+  "story": "ZyX의 던전 RPG 번개의 전사 라이디를 한글화했습니다. 원본 FD판 HDI의 LAIDI 폴더에서 MOG00, ZSD00, ZVA.EXE 3개 파일을 검사해 패치하며, 한글 표시를 위해 PC-98 공용 ThinDungGeunMo 폰트를 함께 제공합니다.",
+  "folderGuide": "원본 FD판 HDI 한 개를 선택하거나 끌어다 놓으면 내부 파일을 검사해 패치된 새 HDI와 공용 폰트를 ZIP으로 제공합니다.",
+  "installSteps": [
+    "1번 HDI 패치에서 원본 FD판 HDI 한 개를 선택하거나 끌어다 놓습니다. 원본 이미지는 변경되지 않습니다.",
+    "ZIP을 풀고 새 HDI를 에뮬레이터에 연결해 실행합니다.",
+    "함께 제공되는 ThinDungGeunMo.bmp를 에뮬레이터의 폰트 설정에서 선택하세요."
+  ],
+  "verifiedOriginals": [
+    {
+      "label": "ZyX/Ikazuchi no Senshi Raidy/Ikazuchi no Senshi Raidy (FD version) [HD]",
+      "hashVerified": true
+    }
+  ],
+  "screenshots": [
+    { "src": "games/raidy-pc98/images/cover.png", "alt": "번개의 전사 라이디 한글 타이틀 화면", "caption": "한글 타이틀 화면" },
+    { "src": "games/raidy-pc98/images/screen-2.png", "alt": "번개의 전사 라이디 도입부 대사 화면", "caption": "도입부 대사" },
+    { "src": "games/raidy-pc98/images/screen-3.png", "alt": "번개의 전사 라이디 던전 전투 화면", "caption": "던전 전투" },
+    { "src": "games/raidy-pc98/images/screen-4.png", "alt": "번개의 전사 라이디 보스 이벤트 화면", "caption": "이벤트 화면" },
+    { "src": "games/raidy-pc98/images/screen-5.png", "alt": "번개의 전사 라이디 엔딩 대사 화면", "caption": "진행 장면" }
+  ],
+  "history": [
+    { "date": "2027.01.01", "version": "초기판", "note": "번개의 전사 라이디 PC-98 한글 패치 초기 업데이트" }
+  ],
+  "credits": [
+    { "role": "한글화", "name": "천수도인" }
+  ],
+  "references": [
+    { "type": "legacy-post", "url": "https://cafe.naver.com/koeimod/1044" }
+  ],
+  "palette": "amber",
+  "mark": "RD",
+  "cover": "games/raidy-pc98/images/cover.png",
+  "package": "packages/raidy-pc98/manifest.json"
+}
