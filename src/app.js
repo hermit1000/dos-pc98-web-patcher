@@ -277,6 +277,7 @@ async function initializeDetail() {
   document.querySelector('#existing-hdi-option').hidden = !modes.includes('hdi');
   document.querySelector('#direct-file-option').hidden = !modes.includes('files');
   document.querySelector('#fd-patch-option').hidden = !modes.includes('fd') || !game.fdPackage;
+  if (game.hdiPatchGuide) document.querySelector('#hdi-patch-guide').textContent = game.hdiPatchGuide;
   if (game.filePatchTitle) document.querySelector('#direct-file-option .patch-mode-title').textContent = game.filePatchTitle;
   if (game.filePatchGuide) document.querySelector('#file-patch-guide').textContent = game.filePatchGuide;
   const installInputs = [document.querySelector('#install-folder-input')];
