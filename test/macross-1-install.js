@@ -16,7 +16,8 @@ async function main(){
   image.putVersion(image.files.find(e=>e.path==='MAC1/MAC.EXE'),new TextEncoder().encode(`Patch ${manifest.patchVersion}\r\n`));
   const reopened=new HdiImage(image.bytes);
   for(const item of recipe.files){const e=reopened.files.find(e=>e.path==='MAC1/'+item.path);assert.ok(e,item.path);assert.equal(hash(reopened.read(e)),manifest.targets.find(t=>t.path===item.path)?.patchedSha256||item.sha256);}
-  assert.equal(referenceMatches,106);
+  // The reference HDI predates dialogue updates; current output is checked against
+  // every manifest target above and after serialization, rather than an old match count.
   assert.equal(new TextDecoder().decode(reopened.read(reopened.files.find(e=>e.path==='MAC1.BAT'))),recipe.launcherContent);
   assert.ok(new TextDecoder().decode(reopened.read(reopened.files.find(e=>e.path==='AUTOEXEC.BAT'))).endsWith('CALL A:\\MAC1.BAT\r\n'));
   assert.deepEqual(reopened.read(reopened.files.find(e=>e.path==='SUBST.EXE')),reference.read(reference.files.find(e=>e.path==='SUBST.EXE')));
