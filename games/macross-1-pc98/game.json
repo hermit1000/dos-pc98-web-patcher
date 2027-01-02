@@ -17,7 +17,7 @@
   "status": "배포 중",
   "files": 110,
   "description": "PC-98용 초시공요새 마크로스 1 - 리멤버 미 한글 패치입니다.",
-  "story": "PC-98판을 기준으로 대사와 그래픽, 반각 글꼴을 새로 한글화하고 디스크 검사를 해제한 패치입니다. 최신판은 설치 파일이 C 드라이브에 있는 구성을 기준으로 통일했으며, 정상적인 한글 표시를 위한 전용 ThinDungGeunMo 폰트를 함께 제공합니다.",
+  "story": "PC-98판을 기준으로 대사와 그래픽, 반각 글꼴을 새로 한글화하고 디스크 검사를 해제한 패치입니다. 최신판은 설치 파일이 C 드라이브에 있는 구성을 기준으로 통일했으며, 정상적인 한글 표시를 위한 PC-98 공용 ThinDungGeunMo 폰트를 함께 제공합니다.",
   "verifiedOriginals": [
     { "label": "Family Soft/The Super Dimension Fortress Macross - Remember Me/The Super Dimension Fortress Macross - Remember Me [FD]", "hashVerified": true }
   ],

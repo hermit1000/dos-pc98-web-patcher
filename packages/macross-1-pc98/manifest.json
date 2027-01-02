@@ -5,14 +5,14 @@
   "createdAt": "2027-01-03T00:00:00+09:00",
   "sharedAssets": [
     {
-      "id": "macross1-thin-dunggeunmo-font",
+      "id": "thin-dunggeunmo-font",
       "type": "emulator-font",
       "name": "ThinDungGeunMo",
-      "source": "assets/fonts/source/macross1-ThinDungGeunMo.bmp",
+      "source": "assets/fonts/source/ThinDungGeunMo.bmp",
       "fileName": "ThinDungGeunMo.bmp",
       "outputPath": "_emulator-font/ThinDungGeunMo.bmp",
       "size": 524350,
-      "sha256": "22968ed3a6a25b1f7676b4487d7b38efa17614b45c99f7fdcced3df66995a4a9",
+      "sha256": "b0fc30bcabe4c2385b364fbb8d71356127a9e8c3224d9ff0adc0496687ffb0ad",
       "required": true
     }
   ],
